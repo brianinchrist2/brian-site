@@ -1,0 +1,122 @@
+{
+ "preface": {
+  "ol": 6,
+  "en": 6,
+  "mode": "order"
+ },
+ "keywords": {
+  "ol": 0,
+  "en": 0,
+  "mode": "order"
+ },
+ "introduction": {
+  "ol": 9,
+  "en": 10,
+  "mode": "NEEDS-MT"
+ },
+ "chapter01": {
+  "ol": 14,
+  "en": 14,
+  "mode": "order"
+ },
+ "chapter02": {
+  "ol": 19,
+  "en": 19,
+  "mode": "order"
+ },
+ "chapter03": {
+  "ol": 10,
+  "en": 10,
+  "mode": "order"
+ },
+ "chapter04": {
+  "ol": 15,
+  "en": 15,
+  "mode": "order"
+ },
+ "chapter05": {
+  "ol": 12,
+  "en": 12,
+  "mode": "order"
+ },
+ "chapter06": {
+  "ol": 19,
+  "en": 19,
+  "mode": "order"
+ },
+ "chapter07": {
+  "ol": 29,
+  "en": 29,
+  "mode": "order"
+ },
+ "chapter08": {
+  "ol": 19,
+  "en": 19,
+  "mode": "order"
+ },
+ "chapter09": {
+  "ol": 19,
+  "en": 19,
+  "mode": "order"
+ },
+ "chapter10": {
+  "ol": 12,
+  "en": 12,
+  "mode": "order"
+ },
+ "chapter11": {
+  "ol": 5,
+  "en": 5,
+  "mode": "order"
+ },
+ "chapter12": {
+  "ol": 9,
+  "en": 9,
+  "mode": "order"
+ },
+ "chapter13": {
+  "ol": 8,
+  "en": 8,
+  "mode": "order"
+ },
+ "chapter14": {
+  "ol": 20,
+  "en": 20,
+  "mode": "order"
+ },
+ "chapter15": {
+  "ol": 23,
+  "en": 23,
+  "mode": "order"
+ },
+ "chapter16": {
+  "ol": 23,
+  "en": 23,
+  "mode": "order"
+ },
+ "chapter17": {
+  "ol": 13,
+  "en": 13,
+  "mode": "order"
+ },
+ "chapter18": {
+  "ol": 15,
+  "en": 15,
+  "mode": "order"
+ },
+ "conclusion": {
+  "ol": 5,
+  "en": 6,
+  "mode": "NEEDS-MT"
+ },
+ "appendix": {
+  "ol": 6,
+  "en": 7,
+  "mode": "NEEDS-MT"
+ },
+ "guide": {
+  "ol": 135,
+  "en": 136,
+  "mode": "NEEDS-MT"
+ }
+}

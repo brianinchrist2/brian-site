@@ -1,0 +1,46 @@
+{
+ "title": "str",
+ "parts": [
+  8,
+  {
+   "title": "str",
+   "chapters": [
+    3,
+    {
+     "id": "str",
+     "title": "str",
+     "kicker": "str",
+     "href": "str",
+     "summary": "str",
+     "outline": [
+      6,
+      {
+       "level": "int",
+       "text": "str"
+      }
+     ],
+     "scriptures": [
+      0
+     ],
+     "keyTerms": [
+      3,
+      "str"
+     ],
+     "questions": {
+      "guided": [
+       4,
+       "str"
+      ],
+      "exploratory": [
+       4,
+       "str"
+      ],
+      "practical": [
+       0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

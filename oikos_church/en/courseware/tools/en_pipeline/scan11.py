@@ -1,0 +1,10 @@
+z = open('oikos_church/zh/book2/guide.html', encoding='utf-8').read()
+a0 = z.find('<article')
+a1 = z.find('</article>')
+body = z[z.find('>', a0) + 1:a1]
+print(repr(body[:700]))
+print('...OL...-cause')
+i = body.find('<ol>')
+print(repr(body[i - 200:i + 600]))
+print('...TAIL...')
+print(repr(body[-600:]))
