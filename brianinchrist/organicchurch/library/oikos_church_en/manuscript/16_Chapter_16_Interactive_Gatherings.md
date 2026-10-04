@@ -44,41 +44,41 @@ The author offers a methodological cross-reference here. The three-level criteri
 
 Beyond theological reasons, we must reexamine the difference between "sermon" and "dialogue" from the perspective of church development strategy. The difficulty of multiplication in the modern church is largely because we have raised the communication threshold too high, and we have confused the fundamental purpose of the gathering.
 
-### 1. 专业主义的瓶颈：希腊修辞术的残留
+### 1. The Bottleneck of Professionalism: The Residue of Greek Rhetoric
 
-现代教会的发展模式陷入了一个自己制造的瓶颈：以培养"专业传道人"为核心，将教会的增长完全系于是否能找到更多有恩赐的讲员。这导致了严重的技能错位。
+The modern church's development model is caught in a bottleneck of its own making: centering everything on training "professional preachers" and staking the church's growth entirely on finding more gifted speakers. This has produced a grave mismatch of gifts.
 
-神学院中最核心的课程之一是"讲道学"(Homiletics)。笔者要指出一个许多人从未注意过的事实：讲道学的本质是解经学与希腊演讲术(修辞学)的结合。其中强调的 Logos(逻辑论证)、Ethos(讲员权威)和 Pathos(情感感染)，直接来源于亚里士多德的修辞学著作。这套技术在公共宣讲中有其价值，但当它被不加反思地移植为信徒聚会的默认模式时，就产生了一个严重的后果：我们将"带领教会"与"做讲道"画上了等号，从而人为地制造了一个极高的门槛，排除了 99% 的普通信徒参与聚会核心环节的可能性。
+One of the core courses in seminary is "homiletics." The author must point out a fact many have never noticed: homiletics is at bottom a union of hermeneutics with Greek rhetoric. Its stock-in-trade—*logos* (logical argument), *ethos* (the speaker's authority), *pathos* (emotional appeal)—comes straight out of Aristotle's rhetoric. The technique has its place in public proclamation, but transplanted without reflection as the default mode of believers' gatherings, it has one grave consequence: we equate "leading a church" with "preaching sermons," manufacturing an artificially high threshold that bars 99 percent of ordinary believers from the central part of the gathering.
 
-保罗本人对这种"修辞依赖"的态度是明确而警惕的。他在哥林多前书 2:4 划清了界限："我说的话、讲的道，不是用智慧委婉的言语(peithos，即当时希腊修辞术的说服技巧)，乃是用圣灵和大能的明证。"值得注意的是，保罗并非反对"智慧"本身——他在 2:6 说"在完全人中我们也讲智慧"——他反对的是依赖修辞技巧来说服人，以免人的信心建立在演说家的口才而非神的大能上。
+Paul's own attitude toward this "rhetoric-dependence" is clear and wary. In 1 Corinthians 2:4 he draws the line: "my speech and my message were not in plausible words of wisdom" (*peithos*—the persuasive technique of Greek rhetoric in that day) "but in demonstration of the Spirit and of power." Note that Paul does not oppose "wisdom" as such—in 2:6 he says "yet among the mature we do impart wisdom"—he opposes securing persuasion through rhetorical technique, lest people's faith rest on the orator's eloquence rather than on God's power.
 
-还有一个值得深思的"沉默的证据"：整本新约圣经中，没有任何关于现代讲道学——如何构建一篇三点式讲章、如何设计引言和结论、如何运用修辞技巧——的提示。使徒们从未教导长老如何"写讲章"，因为他们的聚会并非围绕一篇完美的演讲展开。当我们将"讲道"定为带领教会的标准，我们就在无意中把教会的可倍增性牢牢地钉死在了"专业讲员"这个极度稀缺的资源上。
+There is also a "silent evidence" worth pondering: nowhere in the New Testament is there anything resembling modern homiletics—how to build a three-point sermon, how to frame introduction and conclusion, how to deploy rhetorical devices. The apostles never taught elders how to "write sermons," because their gatherings were never organized around a polished speech. When we fix "preaching" as the standard for leading a church, we unwittingly nail the church's reproducibility to the desperately scarce resource of "professional speakers." 
 
-笔者在这里必须作一个重要的平衡性澄清。我们并非否定"权威性教导"的价值。在奠定根基、纠正偏差或传递系统性真理时，确实需要使徒性或教师性的权柄话语。然而，"有必要"不等于"每周必须如此"。系统性、长篇幅的单向教导更适合在学房(如保罗在推喇奴学房的教导，徒 19：9)、特会或专门的装备课程中进行。但在家聚会这一核心场景中，我们必须回归互动，否则"身体"的功能就被"课堂"取代了。
+An important balancing clarification is needed here. We do not deny the value of "authoritative teaching." In laying foundations, correcting deviations, or conveying systematic truth, apostolic or didactic authoritative words are truly needed. Yet "needed" does not mean "needed every week." Systematic, extended one-way teaching belongs better in a school (like Paul's teaching in the hall of Tyrannus, Acts 19:9), in conferences, or in dedicated equipping courses. But in the home gathering—the core scene—we must return to interaction, or the function of the "body" will be replaced by the "classroom." 
 
-### 2. 场景的混淆：布道(Kerygma)与教导(Didache)的错位
+### 2. Confused Settings: The Displacement of Proclamation (*Kerygma*) and Teaching (*Didache*)
 
-现代聚会模式的另一个深层变异，是将每一次信徒聚会都变成了针对慕道友的布道会。
+A second deep mutation of the modern gathering pattern is the turning of every believers' meeting into an evangelistic rally for seekers.
 
-笔者要先肯定布道的价值。Kerygma(宣讲/布道)是扩展神国度的利器。教会绝对需要布道会，需要公开地、有权柄地向世界宣告福音，呼召人悔改。没有布道，就没有新生命的诞生。耶稣和使徒的大部分公开"讲道"都发生在公共场合——会堂、山坡、广场或所罗门廊下——对象通常是混合人群，包括反对者、好奇者和跟随者。
+The author affirms the value of proclamation first. *Kerygma* (proclamation/evangelism) is the Kingdom's sharp weapon for expansion. The church absolutely needs evangelistic meetings—public, authoritative announcements of the gospel to the world, calling people to repentance. Without proclamation there are no new lives. Most of the public "preaching" of Jesus and the apostles happened in public places—synagogues, hillsides, plazas, Solomon's portico—before mixed crowds of opponents, the curious, and followers.
 
-但笔者要指出一个关键的区分：在新约中，没有任何证据显示使徒将这种针对公众的单向宣讲，作为信徒内部聚会(如"七日的第一日"掰饼聚会)的固定程序。这是两个不同的场景，服务两个不同的目的。Kerygma 针对未信者，目的是呼召悔改，发生场景是公共空间。Didache(教导)与 Allelon(彼此)针对信徒，目的是生命成熟，发生场景是 Oikos。
+But the author must mark a decisive distinction: nowhere in the New Testament is there evidence that the apostles fixed this one-way public proclamation as the standing program of believers' inner gatherings (such as the "first day of the week" breaking-of-bread meeting). These are two different settings serving two different ends. *Kerygma* is for unbelievers, aiming at the call to repentance, set in public space. *Didache* (teaching) and *allelon* (one another) are for believers, aiming at the maturation of life, set in the Oikos.
 
-现代教会的错误在于，将原本属于"广场"的布道模式，硬生生地搬进了属于"家人"的"客厅"，并将其变成了敬拜的核心环节。这种错位的代价是巨大的：如果每周聚会都是为了"吸引慕道友"而设计的浅显信息，信徒的生命将长期处于"婴儿期"，无法在真理的深水区互动成长。家聚会的本质应当是家人的餐桌对话，而不是对外的推销演讲。我们不应为了迁就慕道友，而将每周惯常的信徒聚会永久性地变成布道会。
+The modern church's error is dragging the proclamation mode that belongs to the "plaza" into the "living room" that belongs to the "family," and installing it as the core of worship. The cost of this displacement is enormous: if every weekly gathering is designed as a seeker-sensitive, elementary message, believers' lives will remain in "infancy" indefinitely, never growing through interaction in the deep waters of truth. The home gathering is at heart a family table conversation, not an outward sales pitch. We should not, to accommodate seekers, permanently turn the believers' regular weekly gathering into an evangelistic rally.
 
-### 3. 语言学见证：Dialegomai——使徒时代的沟通常态
+### 3. The Linguistic Witness: *Dialegomai*—The Communication Norm of the Apostolic Age
 
-如果有人问"使徒时代的聚会沟通究竟长什么样"，新约希腊文本身就给出了明确的答案。
+If anyone asks what communication in apostolic-age gatherings actually looked like, the Greek text of the New Testament itself gives a plain answer.
 
-希腊文动词διαλέγομαι(dialegomai)在新约中出现了 13 次。这个词正是英文 Dialogue(对话)的词根。它的核心含义不是"单向演讲"，而是"互动式的讨论、推理、辩论和交谈"，暗示了双向的交流，允许提问和回应。
+The Greek verb διαλέγομαι (*dialegomai*) occurs 13 times in the New Testament. The word is the root of the English "dialogue." Its core sense is not "one-way speech" but "interactive discussion, reasoning, debate, and conversation," implying two-way exchange, with questions and responses allowed.
 
-仔细查考使徒行传，我们会发现 dialegomai 是保罗教导的默认模式，而非偶一为之。在帖撒罗尼迦(徒 17：2)，保罗与他们 dialegomai；在雅典(徒 17：17)，他在会堂和市上与人 dialegomai；在哥林多(徒 18：4)，每逢安息日他都 dialegomai；在以弗所(徒 19：8-9)，他在推喇奴的学房 dialegomai 了两年之久。
+Tracing Acts closely, we find *dialegomai* was Paul's default mode of teaching, not an occasional device. At Thessalonica (Acts 17:2) Paul "reasoned with them"; at Athens (Acts 17:17) he "reasoned" in the synagogue and in the marketplace; at Corinth (Acts 18:4) he "reasoned" every Sabbath; at Ephesus (Acts 19:8-9) he carried on *dialegomai* in the hall of Tyrannus for two full years.
 
-最著名的例子是使徒行传 20：7。保罗在特罗亚的聚会中"与他们讲论"(dialegomai)。中文和合本使用"讲论"二字，容易被现代读者误解为类似主日讲道的单向演讲。但原文正是 dialegomai——互动式的双向对话。这强有力地证明，即使是保罗这样的大使徒，在最后一次与教会辞别的重要时刻，他所采用的教导形式依然是互动式的双向交流，而非独白。如果保罗在如此重要的场合都选择对话而非独白，那么我们有什么理由在每周的信徒聚会中坚持单向讲道呢？
+The most famous instance is Acts 20:7. At Troas Paul "talked with them" (*dialegomai*). The Chinese Union Version's rendering "jianglun" easily misleads modern readers into hearing a one-way Sunday-sermon-like address. But the original is *dialegomai*—interactive two-way dialogue. This powerfully proves that even an apostle of Paul's stature, at a farewell moment of such weight with the church, still taught in interactive dialogue rather than monologue. If Paul chose dialogue over monologue on an occasion of such gravity, what reason have we for insisting on one-way preaching at every weekly gathering of believers?
 
-在新约中，针对信徒造就的主要沟通方式并非现代意义上的"讲道"，而是"对话"(Dialogue)。这个结论不是主观推测，而是新约原文词汇本身的明确见证。
+In the New Testament, the primary mode of communication for the edification of believers is not "preaching" in the modern sense but "dialogue." This conclusion is no subjective conjecture but the plain witness of the New Testament vocabulary itself.
 
-## 三、引导的艺术：在圣灵里驾驭对话
+## III. The Art of Guidance: Steering Dialogue in the Spirit
 
 Achieving this kind of "orderly dialogue" requires introducing the art of guidance at the mechanism level. For believers accustomed to "passive listening," learning to speak is a significant hurdle. Therefore, the leader must transform—from "lecturer" to "spiritual midwife."
 
@@ -114,7 +114,7 @@ The author uses a medical analogy to illustrate two completely different strateg
 
 The first is the "sterile room" model, the default approach of traditional churches. It creates a sterile environment through "prohibiting believers from speaking" and "clerical monopoly"—only certified speakers may speak; all teaching content is filtered by the pastor. This model can indeed maintain doctrinal "purity" in the short term, but it has a serious side effect: believers' theological immunity severely degenerates. Like a child raised in a sterile room, once he leaves that controlled environment and faces the various germs of the outside world, he has almost no resistance. This is why many believers who have listened to sermons in large churches for ten years are easily shaken once they enter society and face secular thought or winds of false teaching—because their "truth antibodies" have never been trained in actual combat.
 
-The second is the "herd immunity" model, Paul's approach. Paul requires in 1 Corinthians 14:29 that "the others weigh what is said" (*Diakrino*). The original meaning of this word is "to discern, examine, judge." Paul means: when someone prophesies in the gathering, the others are to examine and discern his words on the spot. This is a surprising design—Paul does not appoint a "review committee" to do behind-the-scenes doctrinal审查; he has the entire congregation engage in real-time truth discernment during the public gathering. When an erroneous view is presented in the gathering and publicly corrected by other members based on Scripture, it acts like a "vaccination," stimulating the whole body to produce "truth antibodies." Truth that has passed through this kind of实战 testing has true vitality.
+The second is the "herd immunity" model, Paul's approach. Paul requires in 1 Corinthians 14:29 that "the others weigh what is said" (*Diakrino*). The original meaning of this word is "to discern, examine, judge." Paul means: when someone prophesies in the gathering, the others are to examine and discern his words on the spot. This is a surprising design—Paul does not appoint a "review committee" to do behind-the-scenes doctrinal review; he has the entire congregation engage in real-time truth discernment during the public gathering. When an erroneous view is presented in the gathering and publicly corrected by other members based on Scripture, it acts like a "vaccination," stimulating the whole body to produce "truth antibodies." Truth that has passed through this kind of real-world testing has true vitality.
 
 ### 3. Safety Mechanism: Apostolic Calibration
 

@@ -74,27 +74,27 @@ To prevent the love feast from degenerating into an ordinary potluck, we need to
 
 Even at home, we should have clear prayer and declaration before the meal, setting this meal apart for the Lord. The dining table must not only have casual conversation; it must have the word of Jesus flowing through it—sharing of Scripture, testimonies of God's work during the week, openness about real struggles in life. Whether before, during, or after the meal, there must be a moment when everyone pauses to solemnly examine, break bread, and lift the cup. This practice of "implanting the profoundly sacred into the extremely ordinary through intentionality" is the essence of the incarnation—God did not appear in the clouds, but was born in a manger; Christ did not institute communion in the temple, but in an upper room of an ordinary home. When we break bread in a kitchen filled with cooking smells, we are participating in this mystery of the incarnation.
 
-## 四、爱宴的伦理：圣洁的盟约生活与文化救赎
+## IV. The Ethics of the Love Feast: Holy Covenant Life and Cultural Redemption
 
-恢复爱宴，必须同时恢复爱宴的伦理。这不仅是对保罗教导的回应，更是对当下文化的救赎。
+Recovering the love feast demands recovering the ethics of the love feast together with it. This answers not only Paul's teaching but redeems the culture of our day.
 
-### 1. "彼此等待"的颠覆性
+### 1. The Subversiveness of "Waiting for One Another"
 
-保罗的命令看似简单："你们聚会吃的时候，要彼此等待。"(林前 11：33)这看似是一个基本的社交礼仪，实则蕴含了深刻的十字架神学。
+Paul's command looks simple: "So then, my brothers, when you come together to eat, wait for one another" (1 Cor 11:33). What seems basic table manners carries a profound theology of the cross.
 
-Wayne Meeks 在其研究中描述了当时罗马社会的宴会文化。在那个严格的等级社会中，富有的赞助人(Patron)与贫穷的被庇护人(Client)在宴席上是绝对分隔的：富人在餐厅(Triclinium)里吃精美的食物，穷人在院子(Atrium)里吃粗粝的面包；富人先到先吃，穷人来了只能吃剩下的。保罗在哥林多前书 11：21-22 所责备的，正是这种罗马宴会习俗对教会聚餐的入侵："因为吃的时候，各人先吃自己的饭，甚至这个饥饿，那个酒醉。"
+Wayne Meeks describes the banquet culture of Roman society in his research. In that rigidly stratified society, wealthy patrons (Patron) and poor clients (Client) were absolutely separated at table: the rich ate fine food in the dining room (*triclinium*), the poor ate coarse bread in the courtyard (*atrium*); the rich arrived first and ate first, and the poor who came late got only leftovers. What Paul rebukes in 1 Corinthians 11:21-22 is precisely the invasion of the church's common meal by this Roman banquet custom: "For in eating, each one goes ahead with his own meal. One goes hungry, another gets drunk." 
 
-因此，保罗命令的"彼此等待"，是当时社会中对既有阶级秩序最彻底的非暴力颠覆。它宣告：基督的身体优先于罗马的社会等级。一个罗马贵族必须忍着饥饿等待一个迟到的奴隶，然后与这个奴隶同坐一桌、同吃一饭——这在罗马社会是不可想象的。但在基督的身体里，这不仅是可能的，而且是必须的。"等待"是反效率的，是反肉体的，是舍己的。它无声地宣告："在基督里，我们是平等的；你的需求比我的食欲更重要。"
+Paul's command to "wait for one another" was thus the most thorough nonviolent subversion of the standing class order in that society. It declares: the body of Christ outranks the social hierarchy of Rome. A Roman nobleman must endure hunger waiting for a late-arriving slave, then sit at one table with that slave and eat one meal—unthinkable in Roman society. But in the body of Christ it is not only possible, it is required. "Waiting" is anti-efficiency, anti-flesh, self-denying. It silently declares: "In Christ we are equals; your need matters more than my appetite." 
 
-### 2. 当代应用：对"酒桌文化"的救赎
+### 2. Contemporary Application: Redeeming "Banquet Culture"
 
-这种颠覆性的力量在今日中国社会同样具有雷霆万钧的力量。中国的"酒桌"往往是权力、面子和等级的演练场——座次有严格的讲究，敬酒有明确的顺序，谁先举杯、谁先动筷、谁坐上位、谁陪末座，每一个细节都在无声地宣告等级秩序。
+This subversive power carries thunderous force in Chinese society today. The Chinese "banquet table" is often a rehearsal ground for power, face, and hierarchy—strict codes for seating order and toasting sequence: who lifts the cup first, who touches chopsticks first, who takes the seat of honor, who sits at the far end, every detail silently announcing rank.
 
-家教会的餐桌必须是对这种文化的救赎。在这里没有"首位"，领袖不是坐在上位等着被服事，而是像耶稣一样束腰，做服事众人的人(路 22：27)。当桌上摆满美食，但还有一位肢体因加班没到时，十几个人忍受着饥饿感，看着食物不动筷子——这十几分钟的饥饿，是我们为"身体"的完整性所付出的微小却神圣的代价。它无声地宣告："你在我们中间很重要，你的缺席让我们无法完整。"这不是一句漂亮的口号，而是十几个饥肠辘辘的人用他们的等待所做的真实宣告。
+The household church's table must redeem this culture. Here there is no "seat of honor"; the leader does not sit enthroned waiting to be served, but like Jesus girds himself to serve all (Luke 22:27). When the table is laden yet one member is still working overtime, and a dozen people endure their hunger, eyes on the food, chopsticks unmoved—those dozen minutes of hunger are the small yet sacred price we pay for the wholeness of the "body." It silently declares: "You matter among us; without you we are incomplete." This is no pretty slogan but the true declaration of a dozen hungry people with their waiting.
 
-## 五、盟约与横向神学：餐桌作为"福音试金石"
+## V. Covenant and Horizontal Theology: The Table as the "Touchstone of the Gospel"
 
-在古代世界乃至今日世界，共餐都具有深刻的社会学含义。它远不只是一项生理行为，而是检验我们信仰真实性的终极试纸。
+In the ancient world, and in today's world, eating together carries deep sociological meaning. It is far more than a physiological act; it is the ultimate litmus test of whether our faith is real.
 
 ### 1. The Anthropological Depth of Shared Meals: Peace Offering and Life Sharing
 

@@ -113,7 +113,7 @@ Exploratory Questions
 (Stance response) After reading this chapter, a faithful pastor of a large-auditorium church says: "I understand the problem, but changing the structure is too hard and the cost is too great. What I can do is make my preaching more powerful and inspire the congregation to participate more." Based on the chapter's concluding claim about the "ontological revolution," evaluate this pastor's response: does the "solution" he proposes touch the root of the disease? How would you respond to him?
 ### This Week's Practice Challenge
 
-## Chapter Two: Searching for the Blueprint—"The Pattern Shown on the Mountain" as a Hermeneutical Key
+## Chapter 2: Searching for the Blueprint—"The Pattern Shown on the Mountain" as a Hermeneutical Key
 ### Chapter Overview
 This chapter takes Exodus 25:40—"See that you make them after the pattern shown to you on the mountain"—as the hermeneutical key of the whole book, arguing that the building of the church must be faithful to God's revelation rather than to human invention. The author traces the historical trajectory of "the pattern," which evolves from the material dimension of the Old Testament (the dimensions of stone and brick, the shapes of the vessels) to the dimension of life and relationship in the New Testament (Oikos, Koinonia, Oikonomia), arguing that this evolution is an elevation, not an abandonment. The chapter's core methodological contribution is its proposal of a "threefold test"—the authority of explicit teaching, the signals of repetition and universality, and the overall trajectory of redemptive history—as a verifiable framework for deriving normative claims from biblical descriptions. The chapter also exposes the crux of the "paradigm split" in the modern church: doctrine comes from the New Testament, while structure comes from the Old Testament, even from pagan Greco-Roman culture—using the single-preacher model to show how "supplementing" can in effect "abolish" a biblical command.
 ### Key Scriptures
@@ -144,7 +144,7 @@ Exploratory Questions
 (Analyzing consequences) This chapter warns that "the most dangerous traditions are those with a displacement function"—traditions that nominally supplement, but in effect abolish, biblical commands. Give an example from the church practices you know of that might belong to this category, and analyze how its "displacement function" quietly operates in practice.
 ### This Week's Practice Challenge
 
-## Chapter Three: God's Plan and Mission—The Grand Narrative of the One Kingdom
+## Chapter 3: God's Plan and Mission—The Grand Narrative of the One Kingdom
 ### Chapter Overview
 From the standpoint of biblical theology, this chapter overturns the "salvation-centeredness" popular in contemporary evangelicalism, arguing that God has never had two plans: redemption exists to restore the Kingdom plan of creation, not to replace it. Genesis 1:28—"Be fruitful and multiply, fill the earth and subdue it"—is God's most original Kingdom mission, and the Great Commission of Matthew 28:19 is the spiritual upgrade of that same mission. Drawing on the missiologists Newbigin and Bosch, the author argues that mission is not "one thing the church does," but the very essence of the church's existence; and citing the archaeologist Snyder's evidence, he shows that the early church's deliberate choice of households rather than temples for three full centuries before Constantine was itself moving in the direction of God's plan. Revelation 21:22—"I saw no temple in the city"—is the end-times theological declaration: the household is the ultimate form of God's dwelling place, and the temple is nothing more than scaffolding along the way.
 ### Key Scriptures
@@ -182,7 +182,7 @@ This chapter argues from four dimensions that "Oikos is not one of the many opti
 • Genesis 18:19 — "For I have chosen him, that he may command his children and his household after him to keep the way of the Lord" (Oikos as the smallest operational unit for the transmission of faith)
 • Deuteronomy 6:6-7 — "and talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise" (the round-the-clock prototype of family discipleship)
 • 2 Timothy 1:5 — "a faith that dwelt first in your grandmother Lois and your mother Eunice" (a New Testament example of the intergenerational discipleship chain)
-### Topic One: Is the Family God's Original Design or an Alternative?
+### Theme One: Is the Family God's Original Design or an Alternative?
 Guiding Questions
 1.
 This chapter argues that Oikos "precedes all religious institutions in time." Please explain this claim from the following three angles: (a) from the Genesis account of human origins; (b) from the purpose of God's election of Abraham (Gen 18:19); (c) from the fact that the Old Testament temple itself was named "a house of prayer for all peoples."
@@ -193,7 +193,7 @@ Exploratory Questions
 (Experiential Reflection) This chapter argues that the "sit in your house, walk by the way, lie down, and rise up" of Deuteronomy 6 is the primary scene of faith transmission. In your own history of faith formation, which of your deepest spiritual influences came from the living example of family / spiritual parents, and which came from classroom-style teaching? What is the ratio between the two? What insight does this give you into the nature of discipleship?
 2.
 (Position Response) Someone says: "Daniel's viability was a special personal gift and cannot serve as a universal principle of discipleship; moreover, modern Christian parents vary widely in the depth of their faith, so making the family chiefly responsible for discipleship is unrealistic." Please respond to these two objections one by one on the basis of this chapter's argument.
-### Topic Two: Addition and Multiplication — The Fate of Two Kinds of Growth
+### Theme Two: Addition and Multiplication — The Fate of Two Kinds of Growth
 Guiding Questions
 1.
 This chapter distinguishes the core differences between the two expansion logics. Please explain, on three levels, the fundamental difference between the "meeting-hall model (addition)" and the "spiritual family model (multiplication)": (a) What core resource does each depend on? (b) What is the "basic unit" of each, and why does this difference determine the mode of growth? (c) Over a long timescale, what structural bottleneck does each face?
@@ -204,7 +204,7 @@ Exploratory Questions
 (Scenario Exercise) Suppose a city church with three hundred members decides to spend five years gradually restructuring itself into a network of fifteen to twenty Oikos, and no longer maintains a single meeting point. Please extrapolate: what are the greatest challenges that might appear in the first, third, and fifth years respectively? Which year is the most critical turning point?
 2.
 (Consequence Analysis) This chapter points out that the cost structure of the meeting-hall model will inevitably end in "maintenance overwhelming expansion." In the church situations you know, what is the earliest signal you have observed of this phenomenon arising? When a church begins to prioritize protecting "the operation of the machine" over the multiplication of disciples, which specific patterns of decision-making change first?
-### Topic Three: The Starfish's Resilience — Survival under Persecution
+### Theme Three: The Starfish's Resilience — Survival under Persecution
 Guiding Questions
 1.
 This chapter uses the "spider and starfish" metaphor to describe the essential difference in structural resilience between the institutional church and the Oikos network. Please explain: where exactly is the spider's "fatal weakness"? How does the starfish's "holographic reproduction" mechanism operate? When this metaphor is applied to the church situation, what real-world scenario corresponds to "cutting off one of the starfish's legs"?
@@ -224,7 +224,7 @@ This chapter argues that Koinonia (the sharing of life) is far more than a "fell
 • Acts 4:34 — "there was not a needy person among them" (the substantive fulfillment in the Pentecost church of the promise of Deuteronomy 15:4)
 • 2 Corinthians 8:4 — the churches of Macedonia "begging us earnestly for the favor of taking part in the relief of the saints" (the macro outer circulation of Koinonia)
 • 1 John 4:20 — "If anyone says, 'I love God,' and hates his brother, he is a liar" (vertical fellowship and horizontal fellowship are inseparable)
-### Topic One: Is Koinonia a Fellowship Activity or a Complete Social Ecology?
+### Theme One: Is Koinonia a Fellowship Activity or a Complete Social Ecology?
 Guiding Questions
 1.
 This chapter points out that the modern church's understanding of Koinonia is "very shallow," and that there is a "startling distance" between this understanding and the full meaning of New Testament Koinonia. From which two angles does the author expose this distance? (a) From the angle of etymology and the exegesis of New Testament scholars; (b) from the angle of the linguistic connection between Koinonia and the sharing of material resources. Please explain separately what each angle reveals.
@@ -235,7 +235,7 @@ Exploratory Questions
 (Experiential Reflection) This chapter points out that the modern church has handed over education, welfare, justice, and economics — these social functions — entirely to the secular government and market institutions, leaving for itself only the domain of "religion/worship." Please compare with the church you belong to or know of: of these four functions that have been handed over, does your church still operate any one of them (even partially or informally)? Which one is most severely missing?
 2.
 (Consequence Analysis) This chapter says that the absence of Koinonia causes the believer's person to be "structurally cut in two" — declaring "Jesus is Lord" on Sunday, yet being dominated Monday through Saturday by a completely different value system. Have you observed this "split personality" concretely manifesting in yourself or in believers around you? How does it form gradually, and what is needed to truly heal it?
-### Topic Two: Is "Having All Things in Common" Feasible Today?
+### Theme Two: Is "Having All Things in Common" Feasible Today?
 Guiding Questions
 1.
 This chapter specifically analyzes the true meaning of "had all things in common" in Acts 2:44, distinguishing two common misreadings. Please explain: (a) why this phrase cannot be read as "institutional, coercive communism" (Peter's words to Ananias are the key evidence); (b) what it truly points to — what are the "two insights" the author proposes?
@@ -255,7 +255,7 @@ This chapter argues, along a theological trajectory that runs through all of Scr
 - Revelation 21:22 — "I saw no temple in the city, for the Lord God the Almighty and the Lamb are its temple"
 - 1 Peter 2:5 — "As you come to him... like living stones, are being built into a spiritual house"
 - John 4:21 — "The hour is coming when you will worship the Father neither on this mountain nor in Jerusalem"
-### Topic 1: Where Has God's Presence Gone Beyond Buildings?
+### Theme One: Where Has God's Presence Gone Beyond Buildings?
 Guiding Questions
 1.
 This chapter proposes that within redemptive history there is a "temple-less envelope structure." Please explain: (a) What common features do the beginning of redemptive history (the Garden of Eden) and its end (the New Jerusalem) share? (b) What is the theological position of the temple that appears between these two endpoints? What words does Hebrews use to describe the relationship between the Old Testament sanctuary and Christ?
@@ -266,7 +266,7 @@ Exploratory Questions
 (Experiential comparison) This chapter points out that when many churches today face external pressure, their first reaction is to use technical means (livestreaming, split service times) to "keep the old paradigm on life support," rather than seizing the opportunity to return to Oikos. Reflect on the church you attend or are familiar with: in recent years, when gatherings were restricted, did its main energy and resources go toward "maintaining the original model" or "exploring new forms"? What theological presuppositions does this choice reflect?
 2.
 (Consequence analysis) If "God's presence" has truly moved from buildings to the community of believers, what spiritual consequences will follow from continuing to pour large church resources (money, time, manpower) into the upkeep of meeting buildings and worship spaces? Do you think this kind of investment is itself a neutral choice, or does it carry theological directionality?
-### Topic 2: The Theological Meaning of the Temple's Destruction
+### Theme Two: The Theological Meaning of the Temple's Destruction
 Guiding Questions
 1.
 This chapter interprets the destruction of the temple in AD 70 as "the carrying out of the death sentence Jesus had already pronounced in John chapter 2." Please review: (a) What exactly did Jesus' declaration in John 2:19-21 point to? (b) On this basis, how does the author argue that the Roman army was only "the hammer in God's hand," rather than the true protagonist of this event?
@@ -286,7 +286,7 @@ This chapter begins with Roland Allen's classic challenge — why did Paul cover
 - 2 Timothy 2:2 — "What you have heard from me in the presence of many witnesses entrust to faithful men who will be able to teach others also"
 - Acts 20:32 — "And now I commend you to God and to the word of his grace, which is able to build you up"
 - 1 Peter 2:9 — "But you are a chosen race, a royal priesthood, a holy nation"
-### Topic 1: Paul's Fifteen Years vs. A Century of Modern Missions
+### Theme One: Paul's Fifteen Years vs. A Century of Modern Missions
 Guiding Questions
 1.
 This chapter introduces the three core genes of what Roland Allen called "The Way of Jesus and the Apostles" (TWJA). In your own words, explain: (a) How was "deafening trust in the indwelling Holy Spirit" embodied in Paul's practice (with reference to the example in Acts 14:23)? (b) How does this trust contrast with the "lengthy probationary periods" and "hierarchical supervision" of modern mission agencies?
@@ -297,7 +297,7 @@ Exploratory Questions
 (Experiential comparison) Reflect on your own faith journey: have you experienced a state in which "as long as the pastor or leader is present, everything is fine; but once he leaves, the group loses direction"? Do you think this dependence is deliberately created by the leader, naturally produced by those being led, or a structural inevitability?
 2.
 (Consequence analysis) If a church's leader truly practiced "divine absence" — actively and deliberately withdrawing from a mature small group or Oikos to let it stand on its own — where do you think the most likely resistance would come from in contemporary Chinese church culture: the leader's own psychology (the desire to be needed), or the congregation's expectations (dependence on stable authority)? How can this resistance be overcome?
-### Topic 2: The Opportunities and Guardrails of the Dandelion Model
+### Theme Two: The Opportunities and Guardrails of the Dandelion Model
 Guiding Questions
 1.
 This chapter contrasts the "satellite church model" with the "dandelion model." Please explain: (a) What is the operational logic of the satellite model? Why does the author say it "looks like multiplication, but is in substance still addition"? (b) What is the core point of the dandelion metaphor? In ecclesiological terms, what does each dandelion seed "carrying complete genes" correspond to?
@@ -308,7 +308,7 @@ Exploratory Questions
 (Scenario projection) Suppose a house gathering you belong to decides to "strike roots independently" from its current mother church and begin operating on its own. Based on this chapter's discussion of guardrails, what specific mechanisms would you recommend they establish to guard against the two risks of doctrinal drift and inner-circle exclusivity? In actual practice, which part of these mechanisms is the hardest to implement?
 2.
 (Position response) Some people say: "Livestreaming technology has already solved the problem of decentralization — through online sermons and unified curricula, scattered small groups can maintain doctrinal unity while still keeping the intimacy of small groups. Isn't this the best combination of the dandelion plus a central nervous system?" Based on this chapter's argument critiquing the satellite model, analyze which aspects of this view are insightful and which still fail to escape the logic of "extending the umbilical cord."
-### Topic 3: Who Multiplies? The Role Shift of the Laity
+### Theme Three: Who Multiplies? The Role Shift of the Laity
 Guiding Questions
 1.
 This chapter cites the research of the scholar R. Paul Stevens, pointing out that "the New Testament has no such word as 'laity' at all." Please explain: (a) What is the original meaning of the word λαός (laos) in the New Testament? How did the binary division of "clergy vs. laity" come into being in the course of church history? (b) How does the declaration of "a royal priesthood" in 1 Peter 2:9, theologically speaking, fundamentally overturn this binary division?
@@ -321,7 +321,7 @@ Exploratory Questions
 (Consequence analysis) If the "authority of ministry" of a church truly transferred from the hands of full-time staff into the hands of all believers, what concrete changes would this bring to the church's financial structure, pastors' self-perception, and the congregation's "consumer mentality" toward the church? Which of these changes do you think would be the most fundamental, and the most challenging?
 ### This Week's Practice Challenge
 
-## Chapter Eight: Oikonomia (Part 1): The Sacred Arrangement and Order of the Household of God
+## Chapter 8: Oikonomia (Part 1): The Sacred Arrangement and Order of the Household of God
 ### Chapter Overview
 This chapter begins with a critique of the "managerialism" of the contemporary church, pointing out how corporate tools such as KPI assessment, SWOT analysis, and OKR goal-setting have seeped into the church, quietly reducing the "household of God" to a "religious company." The author returns to the original meaning of the Greek word Oikonomia, uncovering its threefold dimension in Pauline theology: the cosmic-historical administration of the ages (Ephesians 1:10, all things united in Christ), the stewardship of the household and the blueprint for building (Ephesians 3:2, Paul entrusted to faithfully distribute his master's household goods), and the stage on which God's wisdom is displayed to the spiritual realm (Ephesians 3:9-10). It then takes the Old Testament Law as its prototype to argue that God's governance was never merely the management of souls, but the governance of the whole life of a people/nation. The ultimate purpose of Oikonomia is Unity and Holiness — the projection of the triune God's own being into His household.
 ### Key Scriptures
@@ -352,9 +352,9 @@ Exploratory Questions
 (Position response) Some say: "The church is also an organization made up of people. No matter how beautiful the theology, the reality is that it needs efficient management. Criticizing managerialism is idealism, and it doesn't apply to churches of more than a hundred people." Based on this chapter's argument, respond to this objection — especially the distinction this chapter draws between "the ultimate purpose of governance" and "reasonable concern for results."
 ### This Week's Practice Challenge
 
-## Chapter Nine: Oikonomia (Part 2): Leadership and Power Relations in the Household of God
+## Chapter 9: Oikonomia (Part 2): Leadership and Power Relations in the Household of God
 ### Chapter Overview
-This chapter takes up the theological blueprint of Chapter Eight and moves into the concrete interpersonal structures of governance. The author develops three core questions: who is qualified to govern (validation of life matters more than assessment of ability; the family is the testing ground, the church is the field of application), how to govern (returning from "administrator" to "spiritual father," replacing administrative commands with the imprint of life, with "He must increase, but I must decrease" as the ultimate orientation), and how to prevent the corruption of power (using covenant relationship as the soil, together with the four structural guardrails of a "limited authority" view: the boundary of the mediator, the boundary of function, the boundary of jurisdiction, and the mechanism of appeal). Finally, the chapter argues that house churches cannot exist in isolation but must be integrated into an "apostolic network" — a decentralized yet highly interconnected organism whose nervous system is mobile fellow workers, whose blood circulation is the sharing of resources, and whose mode of governance is letters and a father's heart.
+This chapter takes up the theological blueprint of Chapter 8 and moves into the concrete interpersonal structures of governance. The author develops three core questions: who is qualified to govern (validation of life matters more than assessment of ability; the family is the testing ground, the church is the field of application), how to govern (returning from "administrator" to "spiritual father," replacing administrative commands with the imprint of life, with "He must increase, but I must decrease" as the ultimate orientation), and how to prevent the corruption of power (using covenant relationship as the soil, together with the four structural guardrails of a "limited authority" view: the boundary of the mediator, the boundary of function, the boundary of jurisdiction, and the mechanism of appeal). Finally, the chapter argues that house churches cannot exist in isolation but must be integrated into an "apostolic network" — a decentralized yet highly interconnected organism whose nervous system is mobile fellow workers, whose blood circulation is the sharing of resources, and whose mode of governance is letters and a father's heart.
 ### Key Scriptures
 • 1 Timothy 3:5 — "If someone does not know how to manage his own household, how can he care for God's church?"
 • 1 Peter 5:2-3 — "not domineering over those in your charge, but being examples to the flock"
@@ -450,7 +450,7 @@ Exploratory Questions
 ### This Week's Practice Challenge
 This week, try once "dialogue within context" rather than "one-way teaching": find a brother or sister you are currently leading or walking alongside, and without rushing to give answers, take one real situation they are currently in, use questions to help them make their own spiritual judgment, and walk with them back to the Scriptures.
 
-## Chapter Twelve: The Principles of Discipleship—Returning to the Biblical Prototype
+## Chapter 12: The Principles of Discipleship—Returning to the Biblical Prototype
 ### Chapter Overview
 This chapter draws the classic principles of discipleship out of Scripture. Taking Deuteronomy 6 as its prototype (the exegesis of that prototype was completed in chapter four; this chapter only draws out its operational implications), it sums up four principles: the discipler's own life comes before the content of discipleship; teaching is "ground into" (*shanan*) rather than finished the moment it has been "talked through"; four life scenarios (sitting, walking, lying down, rising up) make all of life the stage for discipleship; and the father—not the religious expert—is the first executor. The chapter then anchors these principles in the practice of Jesus (being with precedes sending out, questions take the place of answers, immersive shared life) and of Paul (the "unity of teaching and example" witnessed in 2 Tim 3:10-11, in which *didaskalia* and *typos* are each indispensable). On this foundation, the chapter unfolds three further key inferences: the threefold progression of intimacy (commitment → trust → openness) determines the depth that discipleship can reach, and it can only be realized within a family-like covenant relationship; the principle of whole-person formation requires discipleship to cover every dimension of life, beyond the reach of a classroom; and the elders' primary role is to equip fathers rather than replace them, substituting "entrusting" (2 Tim 2:2) for "doing it for them."
 ### Key Scriptures
@@ -488,7 +488,7 @@ Exploratory Questions
 ### This Week's Practice Challenge
 This week, in one real life setting (at the dinner table, in the car, before bed), naturally talk about God's word once with your child or a spiritual child—without setting "class start" and "class end"; simply invite the other person into the same reality you experienced during your day.
 
-## Chapter Thirteen: The Goal of Discipleship—Discernment and Spiritual Reproduction
+## Chapter 13: The Goal of Discipleship—Discernment and Spiritual Reproduction
 ### Chapter Overview
 This chapter answers the origin question of discipleship: what, precisely, is it meant to produce? The author proposes two inseparable core goals. The first is inward-facing **discernment**—not the sum of knowledge, but the practical wisdom (*phronesis*) that discerns God's will in complex, competing situations; it can only be gained through long-term "practice" in actual situations, and through "careful weighing" of all teaching (1 Cor 14:29—where Paul, in the imperative, requires every listener to make an independent judgment) it becomes a cell of the church's corporate immune system; it is thus a thorough negation of "obedience equals maturity." The second is outward-facing **capacity for spiritual reproduction**—the "be fruitful and multiply" of the creation mandate and the "make disciples of all nations" of the redemption mandate are two promulgations of the same law of life; a mature disciple can not only discern, but can also transmit faith by example, moving from "being born" to "being able to give birth" (the four-generation transmission of 2 Tim 2:2), and is trained in the four areas of service, building up, expansion, and governance, prepared to be sent out to establish a new Oikos. The two goals are completely unified in purpose: discernment protects the purity of reproduction (the immune system), and reproduction verifies the maturity of discernment. Every Oikos is, in essence, both a training ground for discernment and a launchpad for reproduction.
 ### Key Scriptures
@@ -526,7 +526,7 @@ Exploratory Questions
 ### This Week's Practice Challenge
 This week do two small things: (1) regarding a specific decision you are facing, ask God "What is Your calling for me right now?" rather than "Please approve my decision"; (2) do one "act of love without a certificate" for someone weaker than you, and let no one know it was you.
 
-## Chapter Fourteen: The Transfer of the Altar: From "Worship Focus" to "Discipleship Equipping"
+## Chapter 14: The Transfer of the Altar: From "Worship Focus" to "Discipleship Equipping"
 ### Chapter Overview
 This chapter begins with a fundamental question: what, ultimately, is the purpose of the church's gatherings? The author points out that the deep crisis of the contemporary church lies in the way a "worship focus" has displaced a "discipleship focus" — the gathering itself has become the end, and believers have been structurally trained to be "religious consumers." The chapter first approaches from the theology of architecture, arguing that the "theater-style space" that has prevailed since the Constantinian era has fundamentally locked in the interpersonal distance between believers, making genuine openness of life nearly impossible; by contrast, the family "living room," as a space of "intimate distance," is the original form of the New Testament gathering (Acts 2:46). Second, the chapter turns to the role of leadership, contrasting two utterly different paradigms of shepherding — the "religious professional" and the "spiritual parent": the former performs a forty-minute show each week under the spotlight, while the latter, like Paul, "nourishes her children as a nursing mother," accompanying disciples in their growth in every scene of daily life. Finally, the chapter repositions baptism and church discipline as life-bearing "birth certificates" and "cleansing mechanisms," rather than administrative procedures or legal verdicts, presenting the complete picture of the altar's transfer from the platform to life itself.
 ### Key Scriptures
@@ -561,7 +561,7 @@ Exploratory Questions
 (Consequence Analysis) This chapter points out that "living-room theology" breaks the "sacred-secular dualism" — God is present not only in the magnificent temple, but also in everyday life filled with the smell of cooking oil and the cries of children. How does this perspective change your understanding of the question "which times and spaces are spiritual"?
 ### This Week's Practice Challenge
 
-## Chapter Fifteen: The Sacred Feast: The Original Face of the Lord's Supper and the Theology of the Table
+## Chapter 15: The Sacred Feast: The Original Face of the Lord's Supper and the Theology of the Table
 ### Chapter Overview
 This chapter argues that the house church's recovery of the "sacred feast" (Agape Feast) is not a mechanical imitation of the forms of the early church, but an organic recovery of a profound theological truth. The author first establishes the foundation of the feast from the vertical perspective of biblical theology: the genetic code of Christians' shared meals comes from the Passover rather than from Greek banquets, and every feast is a "dress rehearsal" for the wedding feast of the Lamb (Revelation 19); he also cites Gordon Fee's commentary to demonstrate that what Paul calls the "Lord's Supper" (Kyriakon Deipnon) refers to a real, full meal, rather than a five-minute symbolic ritual. Second, the chapter examines, from a horizontal theology, the process by which the Lord's Supper was historically abstracted: the ritualized "crumbs" stripped the feast of its two irreplaceable functions of breaking down class barriers and discovering fellow members of the Body. Third, the chapter addresses the question of "who has the right to break the bread," citing Luke 22:19 and 1 Peter 2:9 to refute the "clerical monopoly" view, and, through Fee's reinterpretation of "discerning the body," points out that the most essential element of the Lord's Supper is the mutual recognition of the community rather than individual introspection. Finally, the chapter positions the table as the "touchstone of the gospel" — citing the incident in which Paul rebuked Peter at Antioch for "walking not uprightly, not in line with the truth of the gospel," it argues that segregation at the table is a betrayal of the gospel.
 ### Key Scriptures
@@ -668,7 +668,7 @@ Exploratory Questions
 (Consequence analysis) This chapter points out that the apostolic network has the function of "turning local sacrifice into fuel for worldwide revival." If Chinese house churches face the next large-scale persecution in a networked state, compared with facing it in an isolated state, what differences in outcome are most likely?
 ### This Week's Practice Challenge
 
-## Chapter Eighteen: Functional Differentiation and Collaboration—The Realization of an Integral Kingdom Society
+## Chapter 18: Functional Differentiation and Collaboration—The Realization of an Integral Kingdom Society
 ### Chapter Overview
 This chapter addresses the question of functional wholeness in a house church network: a fifteen-person Oikos cannot by itself bear every social function—education, economics, welfare, justice—and yet a solution that seeks an "all-capable institution" would suffocate the organic vitality of the Oikos. The author introduces missiologist Ralph Winter's "two structures" theory—Modality (the organic unit, i.e., the Oikos) and Sodality (the mission-oriented specialized ministry)—arguing that the functional boundary between the two is an ontological one: the Oikos bears life functions that cannot be outsourced, while specialized ministries provide the professional support that exceeds the Oikos's capacity. At the same time, this chapter sets up an important theological guardrail: the social functions of the house church are the overflow effect of the strength of its internal circulation, not a political strategy of reaching outward to seize power.
 ### Key Scriptures

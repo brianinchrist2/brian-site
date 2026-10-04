@@ -2,7 +2,7 @@
 
 > The crisis lies not outside, but in our identity.
 
-Before we explore the theological reconstruction of the Family Church (Oikos Ecclesia), we must first undertake a difficult task—clearing away the historical debris that has accumulated upon contemporary ecclesiology. This task is difficult not because it demands advanced academic training, but because it requires us to admit: the real crisis of the contemporary church lies not outside, but within; not in a lack of resources or external pressure, but in a deeper and more hidden **Loss of Identity**.
+Before we explore the theological reconstruction of the Household Church (Oikos Ecclesia), we must first undertake a difficult task—clearing away the historical debris that has accumulated upon contemporary ecclesiology. This task is difficult not because it demands advanced academic training, but because it requires us to admit: the real crisis of the contemporary church lies not outside, but within; not in a lack of resources or external pressure, but in a deeper and more hidden **Loss of Identity**.
 
 The root cause of this loss is not complicated—we have, without realizing it, lost the **Pattern** revealed in the New Testament. Over two thousand years of history, the church has layer by layer replaced the apostolic spiritual blueprint with forms borrowed from pagan culture. We still use the biblical vocabulary—Ekklesia, Koinonia, Oikos—but our actual operating model runs a program utterly foreign to the New Testament. It is like a computer whose case still bears the label "New Testament," but whose operating system has been swapped for an entirely different version—outwardly everything looks the same, but inside a different world is running.
 
@@ -10,23 +10,23 @@ A word to the pastor reading this chapter: the diagnosis that follows is directe
 
 ## I. The Entanglement of Three Core Misunderstandings
 
-At the practical level, three common misunderstandings of the Family Church model exist. They appear independent of one another, but in reality they are intertwined, together forming a thick wall that hinders the church from returning to the New Testament norm. What makes these three misunderstandings especially difficult to see through is that they are not errors at the level of *definition*, but confusions at the level of *ontology*—we have mistaken "form" for "essence," and "vessel" for "content."
+At the practical level, three common misunderstandings of the Household Church model exist. They appear independent of one another, but in reality they are intertwined, together forming a thick wall that hinders the church from returning to the New Testament norm. What makes these three misunderstandings especially difficult to see through is that they are not errors at the level of *definition*, but confusions at the level of *ontology*—we have mistaken "form" for "essence," and "vessel" for "content."
 
 ### 1. The Space Myth: From "Relationship" to "Location"
 
-The most common misunderstanding is defining "House Church" simply as "a church that meets in a house." This definition appears harmless, but in fact it is deeply entangled in a bondage of location-thinking—it places the focus of ecclesial identity on *where* we gather rather than *who* we are. Once the focus is displaced in this way, the church's sense of being silently slides from a relational existence toward a material one.
+The most common misunderstanding is defining "Household Church" simply as "a church that meets in a house." This definition appears harmless, but in fact it is deeply entangled in a bondage of location-thinking—it places the focus of ecclesial identity on *where* we gather rather than *who* we are. Once the focus is displaced in this way, the church's sense of being silently slides from a relational existence toward a material one.
 
 This notion of equating the church with a building was repeatedly refuted in the New Testament. Not once in the entire New Testament is the word "Ekklesia" used to refer to a building—from beginning to end it refers to a people called out. Stephen declared before his martyrdom, "the Most High does not dwell in houses made by human hands" (Acts 7:48); the apostle Paul likewise affirmed to the philosophers in Athens that God "does not live in temples built by human hands" (Acts 17:24). These two declarations are not isolated rhetoric; together they **liberate** the Body of Christ from any physical space or man-made temple.
 
-Therefore, confining the definition of the church to a "location" constitutes a fundamental departure from the ontology of the church. The core of the Family Church has never been about "houses," but about "family." When we answer the question "What is the Family Church?" we are not answering a spatial question, but an identity question.
+Therefore, confining the definition of the church to a "location" constitutes a fundamental departure from the ontology of the church. The core of the Household Church has never been about "houses," but about "family." When we answer the question "What is the Household Church?" we are not answering a spatial question, but an identity question.
 
 ### 2. The Expediency Trap: Reading Plan A as Plan B
 
-The second misunderstanding is the view that the Family Church is merely an "expedient" for special circumstances—because we face persecution, lack funds, or have no land, we are "forced" to retreat into homes. The subtext of this mentality is unmistakably clear: once circumstances permit, we should "upgrade" to a "normal church" with a grand sanctuary.
+The second misunderstanding is the view that the Household Church is merely an "expedient" for special circumstances—because we face persecution, lack funds, or have no land, we are "forced" to retreat into homes. The subtext of this mentality is unmistakably clear: once circumstances permit, we should "upgrade" to a "normal church" with a grand sanctuary.
 
 This view severely underestimates the wisdom of God and fundamentally misreads the facts of the New Testament. The Book of Acts shows clearly that even during periods of relative freedom, when there was no persecution, the early church actively chose to break bread in homes. Acts 2:46 records that believers broke bread "in the temple courts and from house to house"; Acts 20:20 records Paul's ministry as taking place "publicly and from house to house." This was not a matter of expediency; it was an **active theological choice**.
 
-To reinterpret this active theological choice as "forced compromise" is to mistake God's Plan A for Plan B. Under this mindset, the Family Church is reduced to a transitional form, a temporary arrangement to be discarded once the environment returns to "normal." But the Bible never depicts the Family Church as transitional—it depicts it as the norm. The Family Church is not God's contingency plan; it is His original design for conquering the world.
+To reinterpret this active theological choice as "forced compromise" is to mistake God's Plan A for Plan B. Under this mindset, the Household Church is reduced to a transitional form, a temporary arrangement to be discarded once the environment returns to "normal." But the Bible never depicts the Household Church as transitional—it depicts it as the norm. The Household Church is not God's contingency plan; it is His original design for conquering the world.
 
 ### 3. The Arrogance of Evolutionism: Mistaking Degeneration for Maturity
 
@@ -96,7 +96,7 @@ Similar stories play out in different versions across different congregations in
 
 ### 2. The Forgotten Rural Believers
 
-In sharp contrast to the physical prosperity of urban churches is the "forgotten" plight of Christians in China's vast rural areas. The wave of urbanization has drawn large numbers of young believers and economic resources away from the countryside, leaving rural churches increasingly萎缩 and creating a severe vacuum in local spiritual care.
+In sharp contrast to the physical prosperity of urban churches is the "forgotten" plight of Christians in China's vast rural areas. The wave of urbanization has drawn large numbers of young believers and economic resources away from the countryside, leaving rural churches steadily shrinking and creating a severe vacuum in local spiritual care.
 
 Similar situations exist in many rural areas. Some once-vibrant house gatherings have fallen into a severe pastoral vacuum because their core leaders have either passed away or moved to the cities, while the younger generation is mostly working in other provinces. The elderly believers who remain are still faithful, but they themselves have received no systematic Bible training and have no spiritual fathers or mothers providing ongoing pastoral care. Their "sermons" sometimes come only from audio recordings downloaded on their phones—sermons by urban pastors they have never met. This phenomenon itself reflects a deep structural dilemma: **rural churches are being reduced to the spiritual appendages of large urban churches.**
 
