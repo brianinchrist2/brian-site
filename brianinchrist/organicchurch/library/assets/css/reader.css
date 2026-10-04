@@ -1649,6 +1649,22 @@ body.rdr-dragging {
 .rdr-auth-user { font-size: 13px; color: var(--rdr-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #rdr-auth-row button { background: transparent; color: var(--rdr-accent); border: 1px solid var(--rdr-border); }
 
+/* ---- 课件作答同步状态：钉在课件栏底部；未同步的作答框用虚线（与批注"未同步"一致） ---- */
+.rdr-cw-sync {
+  position: sticky; bottom: 0; margin: 0; padding: 8px 12px;
+  border-top: 1px solid var(--rdr-border); background: var(--rdr-surface);
+  font-family: var(--rdr-font-ui); font-size: 13px; line-height: 1.6; color: var(--rdr-muted);
+}
+.rdr-cw-sync.is-saved { color: var(--rdr-olive-ink); }
+.rdr-cw-sync.is-offline, .rdr-cw-sync.is-auth, .rdr-cw-sync.is-error {
+  color: var(--rdr-accent-ink); box-shadow: inset 3px 0 0 var(--rdr-accent);
+}
+.rdr-cw-sync-login {
+  margin-left: 8px; padding: 2px 10px; border: 1px solid var(--rdr-accent); border-radius: 999px;
+  background: transparent; color: var(--rdr-accent); font: inherit; cursor: pointer;
+}
+.rdr-cw-answer-input.rdr-cw-unsynced { border-style: dashed; }
+
 /* ── 小节深链：#锚点 命中后短暂高亮，便于确认落点（reader.js jumpToHash） ── */
 .rdr-chapter-body h2, .rdr-chapter-body h3, .rdr-chapter-body h4 { scroll-margin-top: 24px; }
 .rdr-chapter-body .rdr-anchor-hit {

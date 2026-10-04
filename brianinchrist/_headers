@@ -1,0 +1,17 @@
+# Cloudflare Pages 自定义响应头（P1-3 防御纵深，2026-10-04）
+#
+# CSP 只给阅读器页：library/index.html、lectures/mindmap.html 等页面有内联脚本，套上会被拦。
+# script-src 里的 sha256 是 reader.html 中那段内联"主题预应用"脚本的哈希——改动那段脚本（含空白）必须同步更新，
+# 否则浏览器会拦下它（只造成首屏主题闪烁，不影响阅读）。重新计算：
+#   python3 -c "import re,hashlib,base64;s=open('brianinchrist/organicchurch/library/reader.html',encoding='utf-8').read();print(base64.b64encode(hashlib.sha256(re.search(r'<script>(.*?)</script>',s,re.S).group(1).encode()).digest()).decode())"
+# reader.html 会被 Pages 308 到无扩展名路径，两种写法都列上。
+
+/organicchurch/library/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/organicchurch/library/reader
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-3o4xpoUNnDKBYxOElhfxZqhHTCJSCiCtQqNxkNPEnnI='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/organicchurch/library/reader.html
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-3o4xpoUNnDKBYxOElhfxZqhHTCJSCiCtQqNxkNPEnnI='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'

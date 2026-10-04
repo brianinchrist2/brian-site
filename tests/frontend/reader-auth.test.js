@@ -110,11 +110,21 @@ describe('ReaderAuth getProfile / logout', () => {
     });
   });
 
-  it('getProfile clears the token when the profile request is unauthorized', async () => {
+  // P1-2：资料接口失败不再清 token（过期令牌里的账号 id 还要用来找回未同步的课件草稿），只有 logout() 清
+  it('getProfile returns null but keeps the token when the profile request is unauthorized', async () => {
     globalThis.fetch = vi.fn(async () => okJson({ error: 'Unauthorized' }, 401));
     window.ReaderAuth.setToken('t-expired');
     expect(await window.ReaderAuth.getProfile()).toBeNull();
-    expect(window.ReaderAuth.getToken()).toBeNull();
+    expect(window.ReaderAuth.getToken()).toBe('t-expired');
+  });
+
+  it('getProfile keeps the token on a 5xx or a network error', async () => {
+    window.ReaderAuth.setToken('t-ok');
+    globalThis.fetch = vi.fn(async () => okJson({ error: 'Internal server error' }, 500));
+    expect(await window.ReaderAuth.getProfile()).toBeNull();
+    globalThis.fetch = vi.fn(async () => { throw new TypeError('Failed to fetch'); });
+    expect(await window.ReaderAuth.getProfile()).toBeNull();
+    expect(window.ReaderAuth.getToken()).toBe('t-ok');
   });
 
   it('logout clears the token and fires logout callbacks', () => {

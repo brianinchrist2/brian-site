@@ -16,11 +16,12 @@ describe('migration 015-courseware-notes.sql', () => {
   it('enforces unique(user_id, book_id, chapter_id, question_type, question_index)', async () => {
     const db = await setupTestDB(MIGRATIONS);
     await db.prepare("INSERT INTO users (id, email, nickname, password_hash, salt, roles) VALUES ('u1','a@b.c','A','h','s','[\"student\"]')").run();
-    const insert = () => db.prepare(
+    // 两次插入用不同主键：拒绝第二条的只能是复合 UNIQUE，而不是 PK 冲突
+    const insert = (id) => db.prepare(
       "INSERT INTO courseware_notes (id, user_id, book_id, chapter_id, question_type, question_index, content) VALUES (?,?,?,?,?,?,?)"
-    ).bind(`n1`,'u1','lg','introduction','guided',0,'x').run();
-    await insert();
-    await expect(insert()).rejects.toThrow();
+    ).bind(id,'u1','lg','introduction','guided',0,'x').run();
+    await insert('n1');
+    await expect(insert('n2')).rejects.toThrow(/UNIQUE constraint failed: courseware_notes\.user_id/);
   });
 
   it('cascades delete on user', async () => {

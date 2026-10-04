@@ -46,8 +46,11 @@ describe('courseware notes API', () => {
 
   it('upserts on repeated PUT (same key updates, no duplicate)', async () => {
     const db = await seed();
-    const body = { book: 'lg', chapter: 'introduction', question_type: 'guided', question_index: 0, content: 'v2' };
-    await onRequestPut(await makeCtx(db, 'PUT', 'http://x/api/courseware/notes', body, 'u1'));
+    const body = { book: 'lg', chapter: 'introduction', question_type: 'guided', question_index: 0, content: 'v1' };
+    const first = await onRequestPut(await makeCtx(db, 'PUT', 'http://x/api/courseware/notes', body, 'u1'));
+    expect(first.status).toBe(200);
+    const second = await onRequestPut(await makeCtx(db, 'PUT', 'http://x/api/courseware/notes', { ...body, content: 'v2' }, 'u1'));
+    expect(second.status).toBe(200);
     const get = await onRequestGet(await makeCtx(db, 'GET', 'http://x/api/courseware/notes?book=lg&chapter=introduction', null, 'u1'));
     const data = await get.json();
     expect(data.notes).toHaveLength(1);

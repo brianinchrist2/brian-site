@@ -8,6 +8,7 @@
 <title>在线读书</title>
 
 <!-- Theme pre-apply: must run before CSS paint to avoid theme flash -->
+<!-- CSP：brianinchrist/_headers 按这段内联脚本的 sha256 放行；改动脚本内容（含空白）必须同步更新那里的哈希 -->
 <script>
 (function () {
   try {
@@ -30,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="assets/css/reader.css?v=3">
+<link rel="stylesheet" href="assets/css/reader.css?v=4">
 </head>
 <body>
 
@@ -139,9 +140,10 @@
 
   </div>
 
-  <script src="assets/js/reader-auth.js?v=1"></script>
+  <script src="assets/js/reader-auth.js?v=2"></script>
   <script src="assets/js/reader-annotations.js?v=4"></script>
   <script src="assets/js/marked.min.js"></script>
-  <script src="assets/js/reader.js?v=1"></script>
+  <script src="assets/js/purify.min.js"></script>
+  <script src="assets/js/reader.js?v=2"></script>
 </body>
 </html>

@@ -13,12 +13,14 @@
   function clearToken() { try { localStorage.removeItem(TOKEN_KEY); } catch (e) {} }
   function isLoggedIn() { return !!getToken(); }
 
+  // 失败（401 / 5xx / 离线）一律只返回 null，不清 token：服务器一次 5xx 不能把读者踢下线，
+  // 过期令牌里的账号 id 还要用来找回未同步的课件草稿与批注。只有 logout() 清 token，重新登录会覆盖它。
   async function getProfile() {
     var token = getToken();
     if (!token) return null;
     try {
       var res = await fetch('/api/user/profile', { headers: { Authorization: 'Bearer ' + token } });
-      if (!res.ok) { clearToken(); return null; }
+      if (!res.ok) return null;
       return await res.json();
     } catch (e) { return null; }
   }

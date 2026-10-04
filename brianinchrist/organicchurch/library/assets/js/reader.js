@@ -28,8 +28,16 @@
     font: FONT_DEFAULT,
     measure: MEASURE_DEFAULT,
     coursewareData: null,  // parsed courseware.json
-    coursewareReady: null  // promise resolving when courseware.json is loaded
+    coursewareReady: null, // promise resolving when courseware.json is loaded
+    coursewareError: null  // courseware.json 加载失败的错误（面板显示"加载失败 + 重试"）
   };
+
+  // 书目白名单：?book= 只接受 library/ 下真实存在的书（新增书目时同步这里）。
+  // 名单外的值一律不发请求——否则 ?book=https://外站/x 会把外站的 manifest 和 MD 拉进来渲染（P1-3）。
+  var KNOWN_BOOKS = ['oikos_church', 'oikos_church_en', 'lordship_gospel'];
+  function isKnownBook(id) {
+    return typeof id === 'string' && /^[a-z0-9_]+$/.test(id) && KNOWN_BOOKS.indexOf(id) !== -1;
+  }
 
   // ---- 课件登录门禁 + 用户笔记 ----
   var AUTH = window.ReaderAuth;
@@ -37,14 +45,57 @@
     return '/api/courseware/notes?book=' + encodeURIComponent(state.bookId || 'lordship_gospel') +
       '&chapter=' + encodeURIComponent(chapter);
   }
+  /* 本地草稿 = 还没同步到服务器的作答：PUT 成功且发送期间没有新编辑才删。
+     键按 账号 + 书 + 章 + 题 分区（三本书的章节 id 大量重名）；值为
+     { v: 文本, ts: 本地编辑序号, sh: 编辑时已知的服务器内容哈希（未知为 null）}。
+     sh 用来判断"服务器在这次编辑之后有没有被别处改过"，不依赖两端时钟。
+     旧版本的键不带书名、值是纯文本：读到时迁入当前书，按"未同步、比服务器新"处理。 */
   function draftKey(userId, chapter, qtype, index) {
+    return 'cw_draft_' + userId + '_' + state.bookId + '_' + chapter + '_' + qtype + '_' + index;
+  }
+  function legacyDraftKey(userId, chapter, qtype, index) {
     return 'cw_draft_' + userId + '_' + chapter + '_' + qtype + '_' + index;
   }
   function clearDraft(userId, chapter, qtype, index) {
     try { localStorage.removeItem(draftKey(userId, chapter, qtype, index)); } catch (e) {}
   }
+  function saveDraft(userId, chapter, qtype, index, d) {
+    try { localStorage.setItem(draftKey(userId, chapter, qtype, index), JSON.stringify(d)); return true; } catch (e) { return false; }
+  }
   function loadDraft(userId, chapter, qtype, index) {
-    try { return localStorage.getItem(draftKey(userId, chapter, qtype, index)) || ""; } catch (e) { return ""; }
+    try {
+      var raw = localStorage.getItem(draftKey(userId, chapter, qtype, index));
+      if (raw != null) {
+        var d = JSON.parse(raw);
+        if (d && typeof d.v === 'string') return { v: d.v, ts: Number(d.ts) || 0, sh: typeof d.sh === 'string' ? d.sh : null };
+      }
+      var legacy = localStorage.getItem(legacyDraftKey(userId, chapter, qtype, index));
+      if (legacy) {
+        var m = { v: legacy, ts: 0, sh: null };
+        if (saveDraft(userId, chapter, qtype, index, m)) localStorage.removeItem(legacyDraftKey(userId, chapter, qtype, index));
+        return m;
+      }
+    } catch (e) { /* 损坏的草稿当作没有 */ }
+    return null;
+  }
+  var lastDraftTs = 0;
+  function draftTick() { lastDraftTs = Math.max(Date.now(), lastDraftTs + 1); return lastDraftTs; }
+  function textHash(s) {   // FNV-1a，只用来比较"是不是同一份服务器内容"
+    var h = 0x811c9dc5;
+    for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); }
+    return (h >>> 0).toString(36);
+  }
+  /* 账号 id 取 JWT payload.sub（signin.js 签发，与 profile 的 user.id 相同）。同步解码、不验签、不看过期：
+     只用来给本地草稿分区，所以 profile 请求慢、失败或令牌已过期时，作答照样能存到正确的账号名下。 */
+  function jwtSub(token) {
+    try {
+      var p = String(token).split('.')[1];
+      if (!p) return null;
+      p = p.replace(/-/g, '+').replace(/_/g, '/');
+      while (p.length % 4) p += '=';
+      var payload = JSON.parse(atob(p));
+      return payload && payload.sub != null && payload.sub !== '' ? String(payload.sub) : null;
+    } catch (e) { return null; }
   }
 
   function qs(sel) { return document.querySelector(sel); }
@@ -80,9 +131,14 @@
     return -1;
   }
 
-  // Render markdown via vendored marked, with a plain-text fallback.
+  // Render markdown via vendored marked, sanitized by vendored DOMPurify (marked 不净化原始 HTML，P1-3).
+  // 任一库缺失时退回纯文本，绝不把未净化的 HTML 交给 innerHTML。
   function renderMarkdown(md) {
-    if (window.marked && typeof window.marked.parse === 'function') return window.marked.parse(md);
+    var purify = window.DOMPurify;
+    if (window.marked && typeof window.marked.parse === 'function' &&
+        purify && purify.isSupported && typeof purify.sanitize === 'function') {
+      return purify.sanitize(window.marked.parse(md));
+    }
     return '<pre>' + escapeHtml(md) + '</pre>';
   }
   // First line of every chapter file is "# 标题" — split the title off.
@@ -397,6 +453,7 @@
         if (btn.hasAttribute('disabled') || !href) { event.preventDefault(); return; }
         event.preventDefault();
         saveScroll();
+        flushCoursewareBeforeLeave();
         window.location.href = href;
       });
     });
@@ -424,6 +481,7 @@
       if (btn && !btn.hasAttribute('disabled') && btn.getAttribute('href')) {
         event.preventDefault();
         saveScroll();
+        flushCoursewareBeforeLeave();
         window.location.href = btn.getAttribute('href');
       }
     });
@@ -733,7 +791,18 @@
   }
 
   function answersKey(cwId) { return 'courseware_answers_' + cwId; }
-  function progressKey() { return 'courseware_progress'; }
+  // 完成标记按 书 + 账号 分区（P3-1）。旧的全局键 'courseware_progress' 会在三本书的同名章节、
+  // 同设备的不同账号之间串，独立课件页（storage.js）也用这个键名；新键还没写过时从旧键继承，旧键本身不动。
+  function progressKey() {
+    var uid = jwtSub(AUTH.getToken());
+    return 'courseware_progress_' + state.bookId + (uid ? '_' + uid : '');
+  }
+  function readProgress() {
+    var done = readJson(progressKey(), null);
+    if (Array.isArray(done)) return done;
+    var legacy = readJson('courseware_progress', []);
+    return Array.isArray(legacy) ? legacy.slice() : [];
+  }
 
   function readJson(key, fallback) {
     try {
@@ -745,6 +814,7 @@
   function renderCourseware(cwId) {
     var panel = qs('#rdr-cw-content');
     if (!panel) return;
+    stopCoursewareSync();
     if (!AUTH.isLoggedIn()) {
       panel.innerHTML =
         '<div class="rdr-cw-lock">' +
@@ -760,6 +830,18 @@
       });
       return;
     }
+    if (!state.coursewareData && state.coursewareError) {   // 加载失败 ≠ 本章没有课件（P3-2）
+      panel.innerHTML =
+        '<div class="rdr-cw-empty"><div class="rdr-cw-empty-title">课件加载失败</div>' +
+        '<p>可能是网络问题，课件内容暂时没有取到。</p>' +
+        '<button type="button" class="rdr-cw-lock-btn" id="rdr-cw-retry-btn">重试</button></div>';
+      var retryBtn = panel.querySelector('#rdr-cw-retry-btn');
+      if (retryBtn) retryBtn.addEventListener('click', function () {
+        retryBtn.disabled = true;
+        loadCoursewareData().then(function () { renderCourseware(cwId); });
+      });
+      return;
+    }
     var chapter = findCoursewareChapter(state.coursewareData, cwId);
     if (!chapter) {
       panel.innerHTML =
@@ -768,7 +850,7 @@
       return;
     }
     var savedLocal = {};   // 已登录后端为准；不读跨用户的旧 courseware_answers 键
-    var done = readJson(progressKey(), []);
+    var done = readProgress();
     var doneFlag = done.indexOf(cwId) !== -1;
     var html = '';
 
@@ -819,60 +901,247 @@
     html += '<button class="rdr-cw-btn-done" type="button" data-cw="' + escapeHtml(cwId) + '" aria-pressed="' +
       (doneFlag ? 'true' : 'false') + '">' + (doneFlag ? '已标记完成' : '标记本章完成') + '</button>';
     html += '</section>';
+    html += '<p class="rdr-cw-sync" role="status" aria-live="polite" hidden></p>';
 
     panel.innerHTML = html;
-    AUTH.getProfile().then(function (profile) {
-      var user = profile && profile.user;
-      if (!user) return;
-      function fillDraft() {
-        panel.querySelectorAll('.rdr-cw-answer-input').forEach(function (input) {
-          var qt = input.getAttribute('data-qtype');
-          var qi = input.getAttribute('data-index');
-          var draft = loadDraft(user.id, cwId, qt, qi);
-          if (draft) input.value = draft;
-        });
-      }
-      fetch(notesUrl(cwId), { headers: { Authorization: 'Bearer ' + AUTH.getToken() } })
-        .then(function (r) { return r.ok ? r.json() : { notes: [] }; })
-        .then(function (data) {
-          var byKey = {};
-          (data.notes || []).forEach(function (n) { byKey[n.question_type + ':' + n.question_index] = n.content; });
-          panel.querySelectorAll('.rdr-cw-answer-input').forEach(function (input) {
-            var qt = input.getAttribute('data-qtype');
-            var qi = input.getAttribute('data-index');
-            var server = byKey[qt + ':' + qi];
-            if (typeof server === 'string' && server !== '') {
-              input.value = server;
-              clearDraft(user.id, cwId, qt, qi);
-            }
-          });
-        })
-        .catch(fillDraft);
-      var timers = {};
-      panel.querySelectorAll('.rdr-cw-answer-input').forEach(function (input) {
-        var qt = input.getAttribute('data-qtype');
-        var qi = input.getAttribute('data-index');
-        input.addEventListener('input', function () {
-          try { localStorage.setItem(draftKey(user.id, cwId, qt, qi), input.value); } catch (e) {}
-        });
-        input.addEventListener('change', function () {
-          var text = input.value;
-          var key = qt + ':' + qi;
-          try { localStorage.setItem(draftKey(user.id, cwId, qt, qi), text); } catch (e) {}
-          clearTimeout(timers[key]);
-          timers[key] = setTimeout(function () {
-            fetch('/api/courseware/notes', {
-              method: 'PUT',
-              headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + AUTH.getToken() },
-              body: JSON.stringify({ book: state.bookId || 'lordship_gospel', chapter: cwId, question_type: qt, question_index: Number(qi), content: text }),
-            }).then(function (r) {
-              if (r.ok) clearDraft(user.id, cwId, qt, qi);
-            }).catch(function () { /* 保留草稿，下次 change 重试 */ });
-          }, 600);
+    mountCoursewareSync(cwId, panel);
+    bindCwMarkDone(cwId);
+  }
+
+  // ---------- 课件作答同步（P1-1 / P1-2）----------
+  // 每次输入先同步写本地草稿，停顿 CW_SAVE_DELAY 或失焦时 PUT；翻章、pagehide、切到后台时用 keepalive 冲刷。
+  // 本地草稿就是待发队列，所以随时离开页面，最坏也只是"下次打开本章再补发"。
+  // 失败分流：401/403 → 不清 token，提示重新登录；网络错误 / 5xx / 429 → 离线暂存并退避重试；
+  // 其余 4xx（如内容超长）→ 保留草稿，不再自动重试。
+  var CW_SAVE_DELAY = 1000;
+  var CW_RETRY = [5000, 15000, 30000, 60000];
+  var cwSync = null;   // 当前面板的同步上下文；面板重绘（登录/登出）时整体替换
+
+  function cwInputs(ctx) { return Array.prototype.slice.call(ctx.panel.querySelectorAll('.rdr-cw-answer-input')); }
+  function cwKey(input) { return input.getAttribute('data-qtype') + ':' + input.getAttribute('data-index'); }
+  function cwGet(ctx, input) {   // localStorage 写不进去（配额/隐私模式）时草稿暂存在内存里
+    return ctx.mem[cwKey(input)] ||
+      loadDraft(ctx.uid, ctx.cwId, input.getAttribute('data-qtype'), input.getAttribute('data-index'));
+  }
+  function cwPut(ctx, input, d) {
+    if (saveDraft(ctx.uid, ctx.cwId, input.getAttribute('data-qtype'), input.getAttribute('data-index'), d)) delete ctx.mem[cwKey(input)];
+    else ctx.mem[cwKey(input)] = d;
+  }
+  function cwDrop(ctx, input) {
+    delete ctx.mem[cwKey(input)];
+    clearDraft(ctx.uid, ctx.cwId, input.getAttribute('data-qtype'), input.getAttribute('data-index'));
+    input.classList.remove('rdr-cw-unsynced');
+  }
+
+  function cwStatus(ctx, kind) {
+    ctx.status = kind;
+    var el = ctx.panel.querySelector('.rdr-cw-sync');
+    if (!el) return;
+    var text = {
+      pending: '有未保存的修改…',
+      saving: '保存中…',
+      saved: '已保存',
+      offline: navigator.onLine === false ? '离线暂存：作答已存本地，联网后自动同步' : '暂时无法同步：作答已存本地，稍后自动重试',
+      auth: '登录已过期，草稿已存本地',
+      error: '有作答未能保存（可能内容过长），已保留在本地'
+    }[kind] || '';
+    el.className = 'rdr-cw-sync' + (kind ? ' is-' + kind : '');
+    el.textContent = text;
+    if (kind === 'auth') {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'rdr-cw-sync-login';
+      btn.textContent = '重新登录';
+      btn.addEventListener('click', function () {
+        AUTH.openLoginModal(function () {
+          renderCourseware(ctx.cwId);   // 新上下文会先合并服务器版本，再补发本地草稿
+          renderAuthRow();
         });
       });
+      el.appendChild(btn);
+    }
+    setVisible(el, !!text);
+  }
+
+  // 拉服务器作答并与本地草稿合并。本地胜出：本页刚输入过 / 草稿基于当前服务器内容（sh 一致）/
+  // 旧版草稿（sh 未知）；服务器在这次编辑之后被别处改过（sh 不一致）时按时间新者胜。
+  function cwLoad(ctx) {
+    return fetch(notesUrl(ctx.cwId), { headers: { Authorization: 'Bearer ' + AUTH.getToken() } }).then(function (r) {
+      if (r.status === 401 || r.status === 403) return 'auth';
+      if (!r.ok) return 'down';
+      return r.json().then(function (data) {
+        if (!data || !Array.isArray(data.notes)) return 'down';
+        if (cwSync !== ctx) return 'stale';
+        var byKey = {};
+        data.notes.forEach(function (n) { byKey[n.question_type + ':' + n.question_index] = n; });
+        cwInputs(ctx).forEach(function (input) {
+          var key = cwKey(input), n = byKey[key];
+          var server = n && typeof n.content === 'string' ? n.content : '';
+          ctx.known[key] = server;
+          var d = cwGet(ctx, input);
+          if (!d) { if (!ctx.touched[key]) input.value = server; return; }
+          if (d.v === server) { cwDrop(ctx, input); return; }
+          var localWins = ctx.touched[key] || d.sh === null || d.sh === textHash(server) ||
+            !(Date.parse(n && n.updated_at) > d.ts);
+          if (localWins) {
+            if (!ctx.touched[key]) input.value = d.v;
+            input.classList.add('rdr-cw-unsynced');
+          } else {
+            input.value = server;
+            cwDrop(ctx, input);
+          }
+        });
+        ctx.loaded = true;
+        return 'ok';
+      }, function () { return 'down'; });
+    }, function () { return 'down'; });
+  }
+  function cwEnsureLoaded(ctx) {
+    if (ctx.loaded) return Promise.resolve('ok');
+    if (!ctx.loading) ctx.loading = cwLoad(ctx).then(function (res) { ctx.loading = null; return res; });
+    return ctx.loading;
+  }
+
+  // PUT 一道题的当前草稿。同一题同时只发一个请求（新版本等在途的回来再发，保证服务器上是最后一版）；
+  // 离开页面时例外，keepalive 直接补发新版本。
+  function cwSend(ctx, input, keepalive) {
+    var key = cwKey(input), d = cwGet(ctx, input);
+    if (!d) return Promise.resolve('ok');
+    var fly = ctx.inflight[key];
+    if (fly && fly.ts === d.ts) return fly.p;
+    if (fly && !keepalive) { ctx.again = true; return fly.p; }
+    var body = JSON.stringify({ book: state.bookId, chapter: ctx.cwId, question_type: input.getAttribute('data-qtype'),
+      question_index: Number(input.getAttribute('data-index')), content: d.v });
+    var req;
+    try {
+      req = fetch('/api/courseware/notes', {
+        method: 'PUT',
+        keepalive: !!keepalive,
+        headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + AUTH.getToken() },
+        body: body
+      });
+    } catch (e) { req = Promise.reject(e); }
+    var entry = { ts: d.ts };
+    entry.p = req.then(function (r) {
+      if (r.status === 401 || r.status === 403) return 'auth';
+      if (r.status === 429 || r.status >= 500) return 'down';
+      if (!r.ok) return 'bad';
+      // 非 JSON 的 200（路由未部署、代理页）不算保存成功
+      return r.json().then(function (data) { return data && data.success ? 'ok' : 'down'; }, function () { return 'down'; });
+    }, function () { return 'down'; }).then(function (res) {
+      if (ctx.inflight[key] === entry) delete ctx.inflight[key];
+      if (res === 'ok') {
+        ctx.known[key] = d.v;
+        var cur = cwGet(ctx, input);
+        if (cur && cur.ts === d.ts && cur.v === d.v) cwDrop(ctx, input);
+        else if (cur) { cur.sh = textHash(d.v); cwPut(ctx, input, cur); ctx.again = true; }   // 发送期间又改过：以刚写入的版本为基准再发一轮
+      }
+      return res;
     });
-    bindCwMarkDone(cwId);
+    ctx.inflight[key] = entry;
+    return entry.p;
+  }
+
+  function cwFlush(ctx, keepalive) {
+    if (!ctx || !ctx.uid) return Promise.resolve();
+    clearTimeout(ctx.saveTimer); ctx.saveTimer = 0;
+    if (ctx.authFailed) return Promise.resolve();          // 等重新登录
+    if (!ctx.loaded) {
+      // 还没拿到服务器版本：先合并再发，避免盲写覆盖别处的修改。离开页面时来不及，草稿留在本地，下次打开本章再合并
+      if (keepalive) return Promise.resolve();
+      return cwEnsureLoaded(ctx).then(function (res) {
+        if (cwSync !== ctx) return;
+        if (res === 'ok') return cwFlush(ctx);
+        cwSettle(ctx, [res]);
+      });
+    }
+    var pending = cwInputs(ctx).filter(function (input) { return !!cwGet(ctx, input); });
+    if (!pending.length) {
+      if (ctx.status === 'pending' || ctx.status === 'saving') cwStatus(ctx, 'saved');
+      return Promise.resolve();
+    }
+    if (!keepalive) cwStatus(ctx, 'saving');
+    return Promise.all(pending.map(function (input) { return cwSend(ctx, input, keepalive); })).then(function (results) {
+      if (cwSync === ctx) cwSettle(ctx, results);
+    });
+  }
+
+  function cwSettle(ctx, results) {
+    if (results.indexOf('auth') !== -1) {
+      ctx.authFailed = true;
+      clearTimeout(ctx.retryTimer);
+      cwStatus(ctx, 'auth');
+      return;
+    }
+    if (results.indexOf('down') !== -1) {
+      cwStatus(ctx, 'offline');
+      clearTimeout(ctx.retryTimer);
+      ctx.retryTimer = setTimeout(function () {
+        ctx.retryTimer = 0;
+        if (cwSync === ctx) cwFlush(ctx);
+      }, CW_RETRY[Math.min(ctx.retryN++, CW_RETRY.length - 1)]);
+      return;
+    }
+    if (results.indexOf('bad') !== -1) { cwStatus(ctx, 'error'); return; }
+    ctx.retryN = 0;
+    if (ctx.again) { ctx.again = false; cwFlush(ctx); return; }
+    if (results.indexOf('ok') !== -1 && ctx.status !== 'pending') cwStatus(ctx, 'saved');
+  }
+
+  function cwStart(ctx) {
+    cwInputs(ctx).forEach(function (input) {
+      var key = cwKey(input);
+      var d = cwGet(ctx, input);
+      if (d) { input.value = d.v; input.classList.add('rdr-cw-unsynced'); }   // 离线也先看到自己写过的内容
+      input.addEventListener('input', function () {
+        if (cwSync !== ctx) return;
+        ctx.touched[key] = true;
+        var known = Object.prototype.hasOwnProperty.call(ctx.known, key) ? ctx.known[key] : null;
+        cwPut(ctx, input, { v: input.value, ts: draftTick(), sh: known == null ? null : textHash(known) });
+        input.classList.add('rdr-cw-unsynced');
+        if (!ctx.authFailed) cwStatus(ctx, 'pending');
+        clearTimeout(ctx.saveTimer);
+        ctx.saveTimer = setTimeout(function () { ctx.saveTimer = 0; cwFlush(ctx); }, CW_SAVE_DELAY);
+      });
+      input.addEventListener('change', function () { if (cwSync === ctx) cwFlush(ctx); });
+    });
+    cwFlush(ctx);   // 先拉服务器版本合并，再补发胜出的本地草稿
+  }
+
+  function mountCoursewareSync(cwId, panel) {
+    var ctx = cwSync = { cwId: cwId, panel: panel, uid: jwtSub(AUTH.getToken()), known: {}, touched: {}, mem: {},
+      inflight: {}, loaded: false, loading: null, authFailed: false, again: false, retryN: 0,
+      saveTimer: 0, retryTimer: 0, status: '' };
+    if (ctx.uid) { cwStart(ctx); return; }
+    // 非 JWT 令牌（本地 mock 等）：退回资料接口取账号 id
+    AUTH.getProfile().then(function (p) {
+      if (cwSync !== ctx) return;
+      ctx.uid = p && p.user && p.user.id != null ? String(p.user.id) : null;
+      if (ctx.uid) cwStart(ctx);
+      else { ctx.authFailed = true; cwStatus(ctx, 'auth'); }
+    });
+  }
+  function stopCoursewareSync() {
+    if (!cwSync) return;
+    clearTimeout(cwSync.saveTimer);
+    clearTimeout(cwSync.retryTimer);
+    cwSync = null;
+  }
+  // 翻章前调用：keepalive 请求在页面卸载后仍会发完
+  function flushCoursewareBeforeLeave() { if (cwSync) cwFlush(cwSync, true); }
+  function wireCoursewareSync() {
+    window.addEventListener('pagehide', flushCoursewareBeforeLeave);
+    document.addEventListener('visibilitychange', function () {
+      if (!cwSync) return;
+      if (document.visibilityState === 'hidden') cwFlush(cwSync, true);
+      else if (cwSync.status === 'offline') { cwSync.retryN = 0; cwFlush(cwSync); }
+    });
+    window.addEventListener('online', function () {
+      if (!cwSync || cwSync.authFailed) return;
+      clearTimeout(cwSync.retryTimer);
+      cwSync.retryN = 0;
+      cwFlush(cwSync);
+    });
   }
 
   function bindCwMarkDone(cwId) {
@@ -881,7 +1150,7 @@
     var btn = panel.querySelector('.rdr-cw-btn-done');
     if (!btn) return;
     btn.addEventListener('click', function () {
-      var done = readJson(progressKey(), []);
+      var done = readProgress();
       var idx = done.indexOf(cwId);
       var pressed;
       if (idx === -1) { done.push(cwId); pressed = true; }
@@ -912,19 +1181,30 @@
         '<p>当前书目未配置互动课件。</p></div>';
       return;
     }
+    loadCoursewareData();
+  }
+  function loadCoursewareData() {
+    state.coursewareError = null;
     state.coursewareReady = fetchCoursewareData(state.bookId)
-      .catch(function () { /* placeholder is rendered by renderCourseware */ });
+      .catch(function (err) { state.coursewareError = err || new Error('courseware load failed'); });
+    return state.coursewareReady;
   }
 
   async function init() {
     applySettings();
     renderAuthRow();
     wireStaticUi();
+    wireCoursewareSync();
     initLayout();
     var params = new URLSearchParams(window.location.search);
     state.bookId = params.get('book');
     if (!state.bookId) {
       renderError('缺少书目参数（?book=<id>）。请从书目页面进入阅读器。');
+      return;
+    }
+    if (!isKnownBook(state.bookId)) {
+      state.bookId = null;   // 不拿它拼任何 URL（含"返回书目"链接）
+      renderError('无法加载书目：未找到该书目。请从书目页面进入阅读器。');
       return;
     }
     try {
