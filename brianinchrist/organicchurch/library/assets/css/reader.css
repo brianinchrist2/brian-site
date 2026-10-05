@@ -424,6 +424,10 @@ body.rdr-settings-open #rdr-settings {
   border-left: 1px solid var(--rdr-border);
 }
 
+/* 英文书（reader.js 按 manifest.lang 设 <html lang>）：Light/Sepia/Dark/Olive 比两字中文宽，放开宽度上限 */
+html[lang="en"] .rdr-seg { max-width: none; }
+html[lang="en"] .rdr-seg button { padding: 7px 4px; }
+
 .rdr-seg button:hover {
   color: var(--rdr-accent-ink);
 }
@@ -1664,6 +1668,11 @@ body.rdr-dragging {
   background: transparent; color: var(--rdr-accent); font: inherit; cursor: pointer;
 }
 .rdr-cw-answer-input.rdr-cw-unsynced { border-style: dashed; }
+/* 题目已更新（P2-4）：作答写于题目修订之前，提示读者对照新题目看一下 */
+.rdr-cw-q-updated {
+  margin: 0 0 6px; padding-left: 8px; border-left: 3px solid var(--rdr-accent);
+  font-family: var(--rdr-font-ui); font-size: 12px; line-height: 1.6; color: var(--rdr-accent-ink);
+}
 
 /* ── 小节深链：#锚点 命中后短暂高亮，便于确认落点（reader.js jumpToHash） ── */
 .rdr-chapter-body h2, .rdr-chapter-body h3, .rdr-chapter-body h4 { scroll-margin-top: 24px; }

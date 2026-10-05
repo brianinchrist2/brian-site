@@ -20,7 +20,8 @@
   var BLOCK_SEL = 'p,li,h1,h2,h3,h4,h5,h6,pre,td,th,dt,dd,figcaption';   // 叶子块候选（§3.2）
   var HEAD_RE = /^h[1-6]$/;
   var COLORS = ['yellow', 'green', 'blue', 'pink', 'purple'];
-  var COLOR_LABEL = { yellow: '黄色', green: '绿色', blue: '蓝色', pink: '粉色', purple: '紫色' };
+  var COLOR_LABEL = { zh: { yellow: '黄色', green: '绿色', blue: '蓝色', pink: '粉色', purple: '紫色' },
+    en: { yellow: 'Yellow', green: 'Green', blue: 'Blue', pink: 'Pink', purple: 'Purple' } };
   var COLOR_OK = { yellow: 1, green: 1, blue: 1, pink: 1, purple: 1, none: 1 };
   var ID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
   var API = '/api/reader/annotations';
@@ -38,6 +39,182 @@
   var SAVE_DEBOUNCE = 800;     // 笔记输入防抖（§6.6）
   var UNDO_MS = 5000;          // 删除撤销窗口（§6.6）
   var BACKOFF = [5000, 15000, 45000, 120000];   // 5xx / 网络失败后的重试间隔
+
+  /* ── 界面文案（T1c）：按 manifest.lang 选表（en* → en，否则 zh；与 reader.js 同一判定）。zh 表与原文逐字一致。 */
+  var I18N = {
+    zh: {
+      authExpired: '登录已过期，标注已存本地；请重新登录后同步',
+      busy: '操作过于频繁，已存本地，稍后自动同步',
+      offlineToast: '当前离线，标注已存本地，联网后自动同步',
+      downToast: '服务暂不可用，标注已存本地，稍后自动重试',
+      limit: '标注数量已达上限，未保存',
+      cannotSync: '这条标注已无法同步，已移除',
+      badFormat: '标注格式有误，未能保存',
+      downPage: '服务暂不可用，这条标注暂时只保存在本页',
+      noStorage: '无法写入本地存储，这条标注暂时只保存在本页',
+      deletedN: '已删除 {n} 条',
+      deleted: '已删除',
+      undo: '撤销',
+      hlNotFound: '没有找到这条高亮（可能已被删除，或原文已修订）',
+      hlSignIn: '请先登录，再打开这条高亮',
+      acctUnknownKeep: '暂时无法确认账号，本地草稿已保留，稍后可在「我的笔记」里同步',
+      adoptAsk: '将 {n} 条未登录时的标注保存到当前账号？',
+      save: '保存',
+      ignore: '忽略',
+      highlight: '高亮',
+      highlightSuffix: '高亮',
+      noteBtn: '✎ 笔记',
+      addNote: '添加笔记',
+      attachHere: '挂到这里',
+      attachAria: '把这条笔记挂到选中的文字上',
+      delete: '删除',
+      tooLongSel: '选区过长（最多 {n} 字）',
+      sync_saving: '保存中…',
+      sync_saved: '已保存',
+      sync_offline: '离线，已存本地',
+      sync_draft: '本地草稿，尚未同步',
+      sync_guest: '未登录，仅存本机',
+      popAria: '高亮笔记',
+      noteOnly: '仅笔记',
+      noteOnlyAria: '仅笔记（无底色）',
+      deleteAria: '删除这条标注',
+      notePlaceholder: '写下你的笔记…',
+      noteAria: '笔记',
+      guestHint: '未登录：内容暂存在本机，登录后同步到账号。',
+      signIn: '登录',
+      fuzzyLoc: '原文已修订，位置待确认（可在「我的笔记」里确认）',
+      sectionPrefix: '所在小节：',
+      updatedPrefix: '更新于 ',
+      myNotes: '我的笔记',
+      closeMyNotes: '关闭我的笔记',
+      currentText: '现在的原文',
+      draftTag: '草稿',
+      unsyncedTag: '未同步',
+      goneTag: '原文已找不到',
+      revisedTag: '原文已修订',
+      confirmPos: '确认新位置',
+      relocate: '重新定位',
+      confirmPosAria: '确认这条标注的新位置',
+      relocAria: '为这条标注重新选择位置',
+      fuzzyGroup: '待确认 · {n}',
+      fuzzyHint: '这些高亮对应的原文已被修订，正文里以虚线标出了可能的新位置。确认后才会保存新位置；不对的话可以删除。',
+      orphanGroup: '无法定位 · {n}',
+      cleanAll: '全部清理',
+      orphanHint: '这些高亮对应的原文已被修订或删除，正文中不再显示；笔记内容仍保留在这里。',
+      loginPrompt: '登录后，你的高亮与笔记会保存到账号，并在各设备间同步。',
+      draftOnDevice: '本机有 {n} 条草稿，见「草稿」页签。',
+      emptyChapter: '本章还没有高亮。选中正文里的文字，就可以高亮或写笔记。',
+      loading: '加载中…',
+      bookLoadFailed: '全书笔记加载失败，当前只显示本章与待同步的内容。',
+      retry: '重试',
+      emptyBook: '这本书还没有高亮或笔记。',
+      otherChapters: '其它章节（{id}）',
+      draftsNotSynced: '{n} 条草稿尚未同步到当前账号',
+      saveToAccount: '保存到当前账号',
+      draftsLocalLogin: '{n} 条本地草稿，登录后同步',
+      tabChapter: '本章',
+      tabBook: '全书',
+      tabDraft: '草稿',
+      savedDrafts: '已把 {n} 条草稿保存到当前账号',
+      acctUnknownKept: '暂时无法确认账号，草稿已保留',
+      newPosTooLong: '新位置的文字过长（最多 {n} 字），请删除后重新选择',
+      posConfirmed: '已确认新位置',
+      relocMsg: '重新定位：请在正文里选中这条笔记要挂的新位置',
+      cancel: '取消',
+      relocated: '已重新定位'
+    },
+    en: {
+      authExpired: 'Your session has expired; annotations are saved on this device — sign in again to sync',
+      busy: 'Too many requests; saved on this device and will sync automatically later',
+      offlineToast: 'You are offline; annotations are saved on this device and will sync when you are back online',
+      downToast: 'Service unavailable; annotations are saved on this device and will be retried automatically',
+      limit: 'Annotation limit reached; not saved',
+      cannotSync: 'This annotation could not be synced and was removed',
+      badFormat: 'The annotation format is invalid; not saved',
+      downPage: 'Service unavailable; this annotation is only saved on this page for now',
+      noStorage: 'Could not write to local storage; this annotation is only saved on this page for now',
+      deletedN: function (v) { return 'Deleted ' + v.n + ' annotations'; },
+      deleted: 'Deleted',
+      undo: 'Undo',
+      hlNotFound: 'This highlight was not found (it may have been deleted, or the text was revised)',
+      hlSignIn: 'Sign in to open this highlight',
+      acctUnknownKeep: 'Could not confirm your account yet; local drafts were kept — you can sync them later from “My notes”',
+      adoptAsk: function (v) { return 'Save ' + v.n + (v.n === 1 ? ' annotation' : ' annotations') + ' created while signed out to the current account?'; },
+      save: 'Save',
+      ignore: 'Ignore',
+      highlight: 'Highlight',
+      highlightSuffix: ' highlight',
+      noteBtn: '✎ Note',
+      addNote: 'Add a note',
+      attachHere: 'Attach here',
+      attachAria: 'Attach this note to the selected text',
+      delete: 'Delete',
+      tooLongSel: 'Selection too long (max {n} characters)',
+      sync_saving: 'Saving…',
+      sync_saved: 'Saved',
+      sync_offline: 'Offline — saved on this device',
+      sync_draft: 'Local draft, not yet synced',
+      sync_guest: 'Not signed in — saved on this device only',
+      popAria: 'Highlight note',
+      noteOnly: 'Note only',
+      noteOnlyAria: 'Note only (no color)',
+      deleteAria: 'Delete this annotation',
+      notePlaceholder: 'Write your note…',
+      noteAria: 'Note',
+      guestHint: 'Not signed in: content is stored on this device and will sync to your account after you sign in.',
+      signIn: 'Sign in',
+      fuzzyLoc: 'The text was revised; position pending confirmation (confirm in “My notes”)',
+      sectionPrefix: 'Section: ',
+      updatedPrefix: 'Updated ',
+      myNotes: 'My notes',
+      closeMyNotes: 'Close my notes',
+      currentText: 'Current text',
+      draftTag: 'Draft',
+      unsyncedTag: 'Not synced',
+      goneTag: 'Text not found',
+      revisedTag: 'Text revised',
+      confirmPos: 'Confirm new position',
+      relocate: 'Relocate',
+      confirmPosAria: 'Confirm the new position of this annotation',
+      relocAria: 'Choose a new position for this annotation',
+      fuzzyGroup: 'Needs review · {n}',
+      fuzzyHint: 'The text these highlights refer to was revised. Dashed underlines in the book show possible new positions. The new position is saved only after you confirm it; if it looks wrong, you can delete the annotation.',
+      orphanGroup: 'Not found · {n}',
+      cleanAll: 'Clean up all',
+      orphanHint: 'The text these highlights refer to was revised or removed and is no longer shown in the book. The notes themselves are kept here.',
+      loginPrompt: 'Sign in to save your highlights and notes to your account and sync them across devices.',
+      draftOnDevice: function (v) { return v.n + (v.n === 1 ? ' draft' : ' drafts') + ' on this device — see the “Drafts” tab.'; },
+      emptyChapter: 'No highlights in this chapter yet. Select text in the book to highlight it or write a note.',
+      loading: 'Loading…',
+      bookLoadFailed: 'Failed to load notes for the whole book; showing this chapter and pending items only.',
+      retry: 'Retry',
+      emptyBook: 'No highlights or notes in this book yet.',
+      otherChapters: 'Other chapters ({id})',
+      draftsNotSynced: function (v) { return v.n + (v.n === 1 ? ' draft' : ' drafts') + ' not yet synced to the current account'; },
+      saveToAccount: 'Save to current account',
+      draftsLocalLogin: function (v) { return v.n + (v.n === 1 ? ' local draft' : ' local drafts') + ', sync after signing in'; },
+      tabChapter: 'Chapter',
+      tabBook: 'Book',
+      tabDraft: 'Drafts',
+      savedDrafts: function (v) { return 'Saved ' + v.n + (v.n === 1 ? ' draft' : ' drafts') + ' to the current account'; },
+      acctUnknownKept: 'Could not confirm the account; drafts were kept',
+      newPosTooLong: 'The new selection is too long (max {n} characters); delete it and select again',
+      posConfirmed: 'New position confirmed',
+      relocMsg: 'Relocate: select the new position in the text for this note',
+      cancel: 'Cancel',
+      relocated: 'Relocated'
+    }
+  };
+  var lang = 'zh';
+  function setLang(l) { lang = /^en(-|$)/i.test(String(l || '')) ? 'en' : 'zh'; }
+  function tr(key, vars) {
+    var s = (I18N[lang] || I18N.zh)[key];
+    if (s == null) s = I18N.zh[key];
+    if (s == null) return key;
+    if (typeof s === 'function') return s(vars || {});
+    return vars ? s.replace(/\{(\w+)\}/g, function (m, k) { return vars[k] != null ? String(vars[k]) : m; }) : s;
+  }
+  function colorLabel(c) { var m = COLOR_LABEL[lang] || COLOR_LABEL.zh; return m[c] || COLOR_LABEL.zh[c]; }
 
   var S = {
     bookId: null, chapter: null, manifest: null, body: null, onRendered: null,
@@ -697,7 +874,7 @@
     flagQueued();
     if (!S.authPrompted) {                                 // 每次会话只弹一次，避免重试期间反复弹窗
       S.authPrompted = true;
-      toast('登录已过期，标注已存本地；请重新登录后同步');
+      toast(tr('authExpired'));
       if (!S.loginBusy) openLogin();
     }
     return 'stop';
@@ -706,7 +883,7 @@
     S.failed = true;
     flagQueued();
     scheduleRetry(Math.max(1, retryAfter || 60) * 1000);
-    if (!S.failToast) { S.failToast = true; toast('操作过于频繁，已存本地，稍后自动同步'); }
+    if (!S.failToast) { S.failToast = true; toast(tr('busy')); }
     return 'stop';
   }
   function failDown() {
@@ -715,7 +892,7 @@
     scheduleRetry(BACKOFF[Math.min(S.retryN++, BACKOFF.length - 1)]);
     if (!S.failToast) {
       S.failToast = true;
-      toast(navigator.onLine === false ? '当前离线，标注已存本地，联网后自动同步' : '服务暂不可用，标注已存本地，稍后自动重试');
+      toast(navigator.onLine === false ? tr('offlineToast') : tr('downToast'));
     }
     return 'stop';
   }
@@ -745,9 +922,9 @@
       // 其余 4xx：客户端侧无法靠重试恢复，出队并按 §5.5 处理本地
       qDone(uid, id, e);
       if (!put) return 'ok';
-      if (r.status === 403) toast('标注数量已达上限，未保存');
-      else if (r.status === 404) toast('这条标注已无法同步，已移除');
-      else if (r.status === 400) { warn('PUT 400: ' + r.data.error); toast('标注格式有误，未能保存'); }
+      if (r.status === 403) toast(tr('limit'));
+      else if (r.status === 404) toast(tr('cannotSync'));
+      else if (r.status === 400) { warn('PUT 400: ' + r.data.error); toast(tr('badFormat')); }
       dropLocal(id);                                       // 404 / 410（已在别处删除）/ 400 / 403
       return 'ok';
     });
@@ -789,13 +966,13 @@
     resolveUid().then(function (uid) {
       if (uid) { enqueueAndFlush(a, delay); return; }
       a.unsynced = true; setMarkDraft(a.id, true);
-      toast('服务暂不可用，这条标注暂时只保存在本页');
+      toast(tr('downPage'));
     });
   }
   function enqueueAndFlush(a, delay) {
     if (!enqueuePut(a)) {                                  // localStorage 写不进去（配额/隐私模式）
       a.unsynced = true; setMarkDraft(a.id, true);
-      toast('无法写入本地存储，这条标注暂时只保存在本页');
+      toast(tr('noStorage'));
       return;
     }
     scheduleFlush(delay || 0);
@@ -832,8 +1009,8 @@
     S.undo.push(batch);
     batch.timer = setTimeout(function () { commitUndo(batch); }, UNDO_MS);
     render();
-    toast(list.length > 1 ? '已删除 ' + list.length + ' 条' : '已删除', [
-      { label: '撤销', run: function () { undoBatch(batch); } }
+    toast(list.length > 1 ? tr('deletedN', { n: list.length }) : tr('deleted'), [
+      { label: tr('undo'), run: function () { undoBatch(batch); } }
     ], UNDO_MS);
   }
 
@@ -934,7 +1111,7 @@
         if (/^#hl-/.test(h)) {                             // §3.8：高亮渲染晚于 reader.js 的 0/160/420ms 定位，此处补一次
           var ok = S.onRendered ? S.onRendered() : false;
           if (!ok && !document.getElementById(h.slice(1))) {
-            toast(loggedIn() ? '没有找到这条高亮（可能已被删除，或原文已修订）' : '请先登录，再打开这条高亮');
+            toast(loggedIn() ? tr('hlNotFound') : tr('hlSignIn'));
           }
         }
       }
@@ -958,7 +1135,7 @@
       S.authPrompted = false; S.failed = false; S.failToast = false; S.retryN = 0;
       var drafts = readGuest();
       var cur = drafts.filter(isCurrent), others = drafts.filter(function (d) { return !isCurrent(d); });
-      if (adoptDrafts(cur) < cur.length) toast('暂时无法确认账号，本地草稿已保留，稍后可在「我的笔记」里同步');
+      if (adoptDrafts(cur) < cur.length) toast(tr('acctUnknownKeep'));
       S.loginBusy = false;
       S.bookList = null;
       var open = S.afterLoginOpen;
@@ -967,9 +1144,9 @@
       return refresh().then(function () {
         if (open && marksOf(open).length) openPop(open);   // 登录前点的是"笔记"：登录后接着写
         if (others.length && !S.panelOpen) {               // 公用电脑防串号：其它章的草稿需用户确认
-          toast('将 ' + others.length + ' 条未登录时的标注保存到当前账号？', [
-            { label: '保存', run: function () { adoptDrafts(others); flush(); refresh(); } },
-            { label: '忽略', run: function () {} }
+          toast(tr('adoptAsk', { n: others.length }), [
+            { label: tr('save'), run: function () { adoptDrafts(others); flush(); refresh(); } },
+            { label: tr('ignore'), run: function () {} }
           ]);
         }
         renderPanel();
@@ -1047,22 +1224,22 @@
     var t = document.createElement('div');
     t.id = 'rdr-ann-toolbar';
     t.setAttribute('role', 'toolbar');
-    t.setAttribute('aria-label', '高亮');
+    t.setAttribute('aria-label', tr('highlight'));
     t.hidden = true;
     COLORS.forEach(function (c) {
-      var b = btn('rdr-ann-dot rdr-ann-dot-' + c, '', COLOR_LABEL[c] + '高亮');
+      var b = btn('rdr-ann-dot rdr-ann-dot-' + c, '', colorLabel(c) + tr('highlightSuffix'));
       b.setAttribute('data-color', c);
-      b.title = COLOR_LABEL[c];
+      b.title = colorLabel(c);
       t.appendChild(b);
     });
-    var note = btn('rdr-ann-note', '✎ 笔记', '添加笔记');     // 以 color:'none' 创建并打开笔记浮层；选区即已有高亮时直接打开它
+    var note = btn('rdr-ann-note', tr('noteBtn'), tr('addNote'));     // 以 color:'none' 创建并打开笔记浮层；选区即已有高亮时直接打开它
     note.setAttribute('data-act', 'note');
     t.appendChild(note);
-    var loc = btn('rdr-ann-loc', '挂到这里', '把这条笔记挂到选中的文字上');   // 仅"重新定位"模式显示（§3.7）
+    var loc = btn('rdr-ann-loc', tr('attachHere'), tr('attachAria'));   // 仅"重新定位"模式显示（§3.7）
     loc.setAttribute('data-act', 'relocate');
     loc.hidden = true;
     t.appendChild(loc);
-    var del = btn('rdr-ann-del', '删除');
+    var del = btn('rdr-ann-del', tr('delete'));
     del.setAttribute('data-act', 'delete');
     del.hidden = true;
     t.appendChild(del);
@@ -1140,7 +1317,7 @@
     var r = anchorFromRange(getModel(), range);
     if (!r || r.error) {
       hideToolbar();
-      if (r && r.error === 'long' && fromPointer) toast('选区过长（最多 ' + MAX_QUOTE + ' 字）');
+      if (r && r.error === 'long' && fromPointer) toast(tr('tooLongSel', { n: MAX_QUOTE }));
       return;
     }
     var existing = null;                                   // 区间与已有高亮完全相同：改为换色/删除（§4.4）
@@ -1252,37 +1429,36 @@
     if (!q[a.id]) return a.unsynced ? 'offline' : 'saved';
     return S.failed ? 'offline' : 'saving';
   }
-  var SYNC_TEXT = { saving: '保存中…', saved: '已保存', offline: '离线，已存本地', draft: '本地草稿，尚未同步', guest: '未登录，仅存本机' };
 
   function ensurePop() {
     if (S.pop) return S.pop;
     var p = mk('div');
     p.id = 'rdr-hl-pop';
     p.setAttribute('role', 'dialog');
-    p.setAttribute('aria-label', '高亮笔记');
+    p.setAttribute('aria-label', tr('popAria'));
     p.hidden = true;
     var head = mk('div', 'rdr-pop-head');
     COLORS.forEach(function (c) {
-      var b = btn('rdr-ann-dot rdr-ann-dot-' + c, '', COLOR_LABEL[c]);
+      var b = btn('rdr-ann-dot rdr-ann-dot-' + c, '', colorLabel(c));
       b.setAttribute('data-color', c);
-      b.title = COLOR_LABEL[c];
+      b.title = colorLabel(c);
       head.appendChild(b);
     });
-    var none = btn('rdr-pop-none', '仅笔记', '仅笔记（无底色）');
+    var none = btn('rdr-pop-none', tr('noteOnly'), tr('noteOnlyAria'));
     none.setAttribute('data-color', 'none');
     head.appendChild(none);
-    var del = btn('rdr-pop-del', '删除', '删除这条标注');
+    var del = btn('rdr-pop-del', tr('delete'), tr('deleteAria'));
     del.setAttribute('data-act', 'delete');
     head.appendChild(del);
     var ta = mk('textarea', 'rdr-pop-note');
-    ta.placeholder = '写下你的笔记…';
+    ta.placeholder = tr('notePlaceholder');
     ta.maxLength = 20000;                                  // 与后端 MAX_NOTE 一致
-    ta.setAttribute('aria-label', '笔记');
+    ta.setAttribute('aria-label', tr('noteAria'));
     var quote = mk('div', 'rdr-pop-quote');
     var loc = mk('div', 'rdr-pop-loc');
     var guest = mk('div', 'rdr-pop-guest');
-    guest.appendChild(mk('span', null, '未登录：内容暂存在本机，登录后同步到账号。'));
-    var lg = btn('rdr-pop-login', '登录');
+    guest.appendChild(mk('span', null, tr('guestHint')));
+    var lg = btn('rdr-pop-login', tr('signIn'));
     lg.setAttribute('data-act', 'login');
     guest.appendChild(lg);
     var foot = mk('div', 'rdr-pop-foot');
@@ -1319,7 +1495,7 @@
   function updatePopLoc(a) {                               // 所在小节；原文已修订（fuzzy）时改为提示去面板确认
     var loc = S.pop.querySelector('.rdr-pop-loc'), head = a.anchor && a.anchor.heading && a.anchor.heading.text;
     var fz = placedStatus(a.id) === 'fuzzy';
-    loc.textContent = fz ? '原文已修订，位置待确认（可在「我的笔记」里确认）' : head ? '所在小节：' + head : '';
+    loc.textContent = fz ? tr('fuzzyLoc') : head ? tr('sectionPrefix') + head : '';
     loc.hidden = !fz && !head;
   }
   function updatePopStatus() {
@@ -1327,11 +1503,11 @@
     var a = getItem(S.popId);
     if (!a) return;
     var st = syncState(a), el = S.pop.querySelector('.rdr-pop-sync');
-    el.textContent = SYNC_TEXT[st];
+    el.textContent = tr('sync_' + st);
     el.setAttribute('data-state', st);
     S.pop.querySelector('.rdr-pop-guest').hidden = st !== 'guest';
     var t = fmtTime(a.updated_at);
-    S.pop.querySelector('.rdr-pop-time').textContent = t ? '更新于 ' + t : '';
+    S.pop.querySelector('.rdr-pop-time').textContent = t ? tr('updatedPrefix') + t : '';
   }
 
   function onPopInput() {
@@ -1466,11 +1642,11 @@
     scrim.addEventListener('click', function () { closePanel(); });
     var p = mk('aside');
     p.id = 'rdr-notes-panel';
-    p.setAttribute('aria-label', '我的笔记');
+    p.setAttribute('aria-label', tr('myNotes'));
     p.setAttribute('aria-hidden', 'true');
     var head = mk('div', 'rdr-notes-head');
-    head.appendChild(mk('span', 'rdr-notes-title', '我的笔记'));
-    head.appendChild(btn('rdr-notes-close', '×', '关闭我的笔记'));
+    head.appendChild(mk('span', 'rdr-notes-title', tr('myNotes')));
+    head.appendChild(btn('rdr-notes-close', '×', tr('closeMyNotes')));
     var tabs = mk('div', 'rdr-notes-tabs');
     tabs.setAttribute('role', 'tablist');
     p.appendChild(head); p.appendChild(tabs); p.appendChild(mk('div', 'rdr-notes-body'));
@@ -1543,7 +1719,7 @@
     txt.appendChild(mk('span', 'rdr-note-quote', a.quote));
     if (o.fuzzy && o.newQuote) {                           // 待确认：并排给出正文里现在的对应文字，供用户判断是否确认
       var nq = mk('span', 'rdr-note-newq');
-      nq.appendChild(mk('span', 'rdr-note-newq-label', '现在的原文'));
+      nq.appendChild(mk('span', 'rdr-note-newq-label', tr('currentText')));
       nq.appendChild(mk('span', 'rdr-note-newq-text', o.newQuote));
       txt.appendChild(nq);
     }
@@ -1552,19 +1728,19 @@
     if (head) meta.push(head);
     var tm = fmtTime(a.updated_at);
     if (tm) meta.push(tm);
-    if (a.draft) meta.push('草稿');
-    else if (a.unsynced) meta.push('未同步');
-    if (o.orphan) meta.push('原文已找不到');
-    if (o.fuzzy) meta.push('原文已修订');
+    if (a.draft) meta.push(tr('draftTag'));
+    else if (a.unsynced) meta.push(tr('unsyncedTag'));
+    if (o.orphan) meta.push(tr('goneTag'));
+    if (o.fuzzy) meta.push(tr('revisedTag'));
     txt.appendChild(mk('span', 'rdr-note-meta', meta.join(' · ')));
     main.appendChild(txt);
     li.appendChild(main);
-    var del = btn('rdr-note-del', '删除', '删除这条标注');
+    var del = btn('rdr-note-del', tr('delete'), tr('deleteAria'));
     del.setAttribute('data-act', 'del');
     del.setAttribute('data-id', a.id);
     if (o.orphan || o.fuzzy) {                             // 一列操作：待确认 → 确认新位置；无法定位 → 重新定位；都可删除
       var acts = mk('div', 'rdr-note-acts');
-      var go = btn('rdr-note-act', o.fuzzy ? '确认新位置' : '重新定位', o.fuzzy ? '确认这条标注的新位置' : '为这条标注重新选择位置');
+      var go = btn('rdr-note-act', o.fuzzy ? tr('confirmPos') : tr('relocate'), o.fuzzy ? tr('confirmPosAria') : tr('relocAria'));
       go.setAttribute('data-act', o.fuzzy ? 'confirm' : 'reloc');
       go.setAttribute('data-id', a.id);
       acts.appendChild(go);
@@ -1581,8 +1757,8 @@
   function appendFuzzy(parent, fuzzies) {                  // 待确认（§3.7）：正文里以虚线标出可能的新位置，确认后才回写
     if (!fuzzies.length) return;
     var sec = mk('div', 'rdr-notes-fuzzy');
-    sec.appendChild(mk('div', 'rdr-notes-group is-fuzzy', '待确认 · ' + fuzzies.length));
-    sec.appendChild(mk('p', 'rdr-notes-hint', '这些高亮对应的原文已被修订，正文里以虚线标出了可能的新位置。确认后才会保存新位置；不对的话可以删除。'));
+    sec.appendChild(mk('div', 'rdr-notes-group is-fuzzy', tr('fuzzyGroup', { n: fuzzies.length })));
+    sec.appendChild(mk('p', 'rdr-notes-hint', tr('fuzzyHint')));
     var ul = mk('ul', 'rdr-note-list');
     fuzzies.forEach(function (a) {
       var rec = placedRec(a.id);
@@ -1595,12 +1771,12 @@
     if (!orphans.length) return;
     var sec = mk('div', 'rdr-notes-orphans');
     var h = mk('div', 'rdr-notes-group is-orphan');
-    h.appendChild(mk('span', null, '无法定位 · ' + orphans.length));
-    var clean = btn('rdr-notes-clean', '全部清理');
+    h.appendChild(mk('span', null, tr('orphanGroup', { n: orphans.length })));
+    var clean = btn('rdr-notes-clean', tr('cleanAll'));
     clean.setAttribute('data-act', 'clean-orphans');
     h.appendChild(clean);
     sec.appendChild(h);
-    sec.appendChild(mk('p', 'rdr-notes-hint', '这些高亮对应的原文已被修订或删除，正文中不再显示；笔记内容仍保留在这里。'));
+    sec.appendChild(mk('p', 'rdr-notes-hint', tr('orphanHint')));
     appendList(sec, orphans, { orphan: true });
     parent.appendChild(sec);
   }
@@ -1615,9 +1791,9 @@
 
   function buildLoginPrompt(body, nDraft) {
     var box = mk('div', 'rdr-notes-empty');
-    box.appendChild(mk('p', null, '登录后，你的高亮与笔记会保存到账号，并在各设备间同步。'));
-    if (nDraft) box.appendChild(mk('p', 'rdr-notes-hint', '本机有 ' + nDraft + ' 条草稿，见「草稿」页签。'));
-    var b = btn('rdr-notes-login', '登录');
+    box.appendChild(mk('p', null, tr('loginPrompt')));
+    if (nDraft) box.appendChild(mk('p', 'rdr-notes-hint', tr('draftOnDevice', { n: nDraft })));
+    var b = btn('rdr-notes-login', tr('signIn'));
     b.setAttribute('data-act', 'login');
     box.appendChild(b);
     body.appendChild(box);
@@ -1625,7 +1801,7 @@
   function buildChapterTab(body) {
     var items = S.server.slice().sort(byPos);
     if (!items.length) {
-      body.appendChild(mk('p', 'rdr-notes-empty', '本章还没有高亮。选中正文里的文字，就可以高亮或写笔记。'));
+      body.appendChild(mk('p', 'rdr-notes-empty', tr('emptyChapter')));
       return;
     }
     var sp = splitByStatus(items);
@@ -1634,23 +1810,23 @@
     appendOrphans(body, sp.orphan);
   }
   function buildBookTab(body) {
-    if (S.bookState === 'loading' && !S.bookList) { body.appendChild(mk('p', 'rdr-notes-empty', '加载中…')); return; }
+    if (S.bookState === 'loading' && !S.bookList) { body.appendChild(mk('p', 'rdr-notes-empty', tr('loading'))); return; }
     var items = (S.bookList || []).filter(function (a) { return !isCurrentChapter(a); });
     if (S.chapter) items = items.concat(S.server);         // 本章以内存状态为准（含孤儿判定）
     if (S.bookState === 'error') {
       var err = mk('div', 'rdr-notes-banner');
-      err.appendChild(mk('span', null, '全书笔记加载失败，当前只显示本章与待同步的内容。'));
-      var rb = btn('rdr-notes-retry', '重试');
+      err.appendChild(mk('span', null, tr('bookLoadFailed')));
+      var rb = btn('rdr-notes-retry', tr('retry'));
       rb.setAttribute('data-act', 'retry-book');
       err.appendChild(rb);
       body.appendChild(err);
     }
-    if (!items.length) { body.appendChild(mk('p', 'rdr-notes-empty', '这本书还没有高亮或笔记。')); return; }
+    if (!items.length) { body.appendChild(mk('p', 'rdr-notes-empty', tr('emptyBook'))); return; }
     var groups = {}, order = [];
     items.forEach(function (a) { (groups[a.chapter] = groups[a.chapter] || []).push(a); });
     chapterList().forEach(function (c) { if (groups[c.id]) order.push({ id: c.id, title: c.title }); });
     Object.keys(groups).sort().forEach(function (id) {     // manifest 里已找不到的章节放最后
-      if (!order.some(function (o) { return o.id === id; })) order.push({ id: id, title: '其它章节（' + id + '）' });
+      if (!order.some(function (o) { return o.id === id; })) order.push({ id: id, title: tr('otherChapters', { id: id }) });
     });
     order.forEach(function (g) {
       var list = groups[g.id].sort(byPos);
@@ -1664,12 +1840,12 @@
   function buildDraftTab(body, drafts) {
     var bar = mk('div', 'rdr-notes-banner'), b;
     if (loggedIn()) {
-      bar.appendChild(mk('span', null, drafts.length + ' 条草稿尚未同步到当前账号'));
-      b = btn('rdr-notes-adopt', '保存到当前账号');
+      bar.appendChild(mk('span', null, tr('draftsNotSynced', { n: drafts.length })));
+      b = btn('rdr-notes-adopt', tr('saveToAccount'));
       b.setAttribute('data-act', 'adopt');
     } else {
-      bar.appendChild(mk('span', null, drafts.length + ' 条本地草稿，登录后同步'));
-      b = btn('rdr-notes-login', '登录');
+      bar.appendChild(mk('span', null, tr('draftsLocalLogin', { n: drafts.length })));
+      b = btn('rdr-notes-login', tr('signIn'));
       b.setAttribute('data-act', 'login');
     }
     bar.appendChild(b);
@@ -1678,7 +1854,7 @@
     drafts.forEach(function (d) { (groups[d.chapter] = groups[d.chapter] || []).push(draftToItem(d)); });
     chapterList().forEach(function (c) { if (groups[c.id]) order.push({ id: c.id, title: c.title }); });
     Object.keys(groups).sort().forEach(function (id) {
-      if (!order.some(function (o) { return o.id === id; })) order.push({ id: id, title: '其它章节（' + id + '）' });
+      if (!order.some(function (o) { return o.id === id; })) order.push({ id: id, title: tr('otherChapters', { id: id }) });
     });
     order.forEach(function (g) {
       var list = groups[g.id].sort(byPos);
@@ -1695,7 +1871,7 @@
     S.panelTab = tab;
     var tabs = S.panel.querySelector('.rdr-notes-tabs');
     tabs.textContent = '';
-    [['chapter', '本章'], ['book', '全书'], ['draft', '草稿' + (drafts.length ? ' (' + drafts.length + ')' : '')]].forEach(function (t) {
+    [['chapter', tr('tabChapter')], ['book', tr('tabBook')], ['draft', tr('tabDraft') + (drafts.length ? ' (' + drafts.length + ')' : '')]].forEach(function (t) {
       if ((t[0] === 'chapter' && !S.chapter) || (t[0] === 'draft' && !drafts.length)) return;
       var b = btn('rdr-notes-tab' + (t[0] === tab ? ' is-active' : ''), t[1]);
       b.setAttribute('role', 'tab');
@@ -1722,7 +1898,7 @@
   // 同章：改 hash 为 #hl-<id> 再调用 reader.js 的 jumpToHash（replaceState 不触发 hashchange，所以手动调）
   function gotoHighlight(id) {
     try { history.replaceState(null, '', '#hl-' + id); } catch (e) { window.location.hash = 'hl-' + id; return; }
-    if (S.onRendered && !S.onRendered()) toast('没有找到这条高亮（可能已被删除，或原文已修订）');
+    if (S.onRendered && !S.onRendered()) toast(tr('hlNotFound'));
   }
 
   function onPanelClick(e) {
@@ -1744,7 +1920,7 @@
       else if (name === 'adopt') {
         var n = adoptDrafts(bookDrafts());
         flush(); refresh();
-        toast(n ? '已把 ' + n + ' 条草稿保存到当前账号' : '暂时无法确认账号，草稿已保留');
+        toast(n ? tr('savedDrafts', { n: n }) : tr('acctUnknownKept'));
         renderPanel();
       } else if (name === 'clean-orphans') {
         removeItems(S.server.filter(function (a) { return placedStatus(a.id) === 'orphan'; }));
@@ -1848,13 +2024,13 @@
     var rec = placedRec(id), a = findAny(id);
     if (!rec || rec.status !== 'fuzzy' || !a) return;
     var r = anchorAt(getModel(), rec.s, rec.e);
-    if (r.quote.length > MAX_QUOTE) { toast('新位置的文字过长（最多 ' + MAX_QUOTE + ' 字），请删除后重新选择'); return; }
+    if (r.quote.length > MAX_QUOTE) { toast(tr('newPosTooLong', { n: MAX_QUOTE })); return; }
     a.quote = r.quote;
     a.anchor = r.anchor;
     a.updated_at = nowISO();
     persist(a, 0);
     render();
-    toast('已确认新位置');
+    toast(tr('posConfirmed'));
   }
 
   // 孤儿 → "重新定位"：收起面板，横幅提示在正文选一段新文字；工具条只剩"挂到这里"，点后 PUT 同一 id（新 quote/anchor）
@@ -1864,9 +2040,9 @@
     b.id = 'rdr-ann-reloc';
     b.setAttribute('role', 'status');
     b.hidden = true;
-    b.appendChild(mk('span', 'rdr-reloc-msg', '重新定位：请在正文里选中这条笔记要挂的新位置'));
+    b.appendChild(mk('span', 'rdr-reloc-msg', tr('relocMsg')));
     b.appendChild(mk('span', 'rdr-reloc-quote'));
-    var c = btn('rdr-reloc-cancel', '取消');
+    var c = btn('rdr-reloc-cancel', tr('cancel'));
     c.addEventListener('click', cancelRelocate);
     b.appendChild(c);
     document.body.appendChild(b);
@@ -1905,7 +2081,7 @@
     a.updated_at = nowISO();
     persist(a, 0);
     render();
-    toast('已重新定位');
+    toast(tr('relocated'));
   }
 
   /* ── 10. 入口 ──────────────────────────────────────────────────────── */
@@ -1928,6 +2104,7 @@
         S.bookId = opts.bookId || null;
         S.chapter = opts.chapter || null;
         S.manifest = opts.manifest || null;               // 全书面板按 manifest 顺序分章
+        setLang(S.manifest && S.manifest.lang);           // T1c：批注 UI 语言（en* → en，否则 zh）
         S.body = opts.body || null;
         S.onRendered = typeof opts.onRendered === 'function' ? opts.onRendered : null;
         S.server = []; S.model = null; S.placed = []; S.rendered = false;
@@ -1944,6 +2121,7 @@
       } catch (e) { warn(e); return Promise.resolve(); }   // 故障隔离：绝不让阅读器的 renderChapter 因此进入错误页
     },
     refresh: refresh,
+    setLang: setLang,
     openPanel: openPanel,
     closePanel: closePanel,
     _internal: { buildModel: buildModel, anchorFromRange: anchorFromRange, anchorAt: anchorAt, resolveAnchor: resolveAnchor,

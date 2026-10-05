@@ -39,6 +39,162 @@
     return typeof id === 'string' && /^[a-z0-9_]+$/.test(id) && KNOWN_BOOKS.indexOf(id) !== -1;
   }
 
+  // ---- 界面文案（P2-5）：按 manifest.lang 选表，lang 缺失或不是 en* 时用 zh ----
+  // reader.html 的静态外壳文字用 data-i18n（textContent）/ data-i18n-aria（aria-label）标记，zh 表须与 HTML 原文一致。
+  // 拿到 manifest 之前（含书目参数错误等报错页）一律 zh。登录弹窗文案在 reader-auth.js（ReaderAuth.setLang）；
+  // 批注 UI 在 reader-annotations.js（T1c 已接入，模块内自建表，按 manifest.lang）。
+  var I18N = {
+    zh: {
+      htmlLang: 'zh-CN',
+      appTitle: '在线读书',
+      progress: '阅读进度',
+      toc: '目录',
+      chapterNav: '章节导航',
+      prev: '上一章',
+      next: '下一章',
+      courseware: '互动课件',
+      myNotes: '我的笔记',
+      settings: '阅读设置',
+      fontSize: '字号',
+      fontDec: '减小字号',
+      fontInc: '增大字号',
+      measure: '行宽',
+      measureDec: '减小行宽',
+      measureInc: '增大行宽',
+      theme: '主题',
+      themeLight: '浅色',
+      themeSepia: '羊皮',
+      themeDark: '深色',
+      themeOlive: '青橄榄',
+      closeToc: '关闭目录',
+      bookshelf: '回到书籍总目录',
+      backTop: '回到顶部',
+      divider: '调整正文与课件的分隔',
+      closeCourseware: '关闭课件',
+      startReading: '开始阅读',
+      resume: '继续阅读',
+      backToBooks: '返回书目',
+      missingBook: '缺少书目参数（?book=<id>）。请从书目页面进入阅读器。',
+      unknownBook: '无法加载书目：未找到该书目。请从书目页面进入阅读器。',
+      bookLoadFailed: '无法加载书目：',
+      chapterLoadFailed: '无法加载本章内容：',
+      badManifest: 'manifest 数据无效',
+      login: '登录',
+      logout: '登出',
+      cwLockTitle: '登录后可查看互动课件并保存笔记',
+      cwLoadFailed: '课件加载失败',
+      cwLoadFailedHint: '可能是网络问题，课件内容暂时没有取到。',
+      retry: '重试',
+      cwEmpty: '本章暂无课件内容',
+      cwEmptyChapter: '当前章节没有配套的互动课件。',
+      cwEmptyBook: '当前书目未配置互动课件。',
+      summary: '概要',
+      noSummary: '本章暂无概要。',
+      scriptures: '核心经文',
+      keyTerms: '关键术语',
+      outline: '本章大纲',
+      guided: '引导思考',
+      exploratory: '探索思考',
+      practical: '实践应用',
+      answerPlaceholder: '写下你的思考…',
+      answerLabel: '{type} 第 {n} 题作答',
+      questionUpdated: '题目已更新：这条作答写于题目修订之前',
+      markDone: '标记本章完成',
+      markedDone: '已标记完成',
+      syncPending: '有未保存的修改…',
+      syncSaving: '保存中…',
+      syncSaved: '已保存',
+      syncOffline: '离线暂存：作答已存本地，联网后自动同步',
+      syncDown: '暂时无法同步：作答已存本地，稍后自动重试',
+      syncAuth: '登录已过期，草稿已存本地',
+      syncError: '有作答未能保存（可能内容过长），已保留在本地',
+      relogin: '重新登录'
+    },
+    en: {
+      htmlLang: 'en',
+      appTitle: 'Online Reader',
+      progress: 'Reading progress',
+      toc: 'Contents',
+      chapterNav: 'Chapter navigation',
+      prev: 'Previous',
+      next: 'Next',
+      courseware: 'Courseware',
+      myNotes: 'My notes',
+      settings: 'Reading settings',
+      fontSize: 'Font size',
+      fontDec: 'Decrease font size',
+      fontInc: 'Increase font size',
+      measure: 'Line width',
+      measureDec: 'Decrease line width',
+      measureInc: 'Increase line width',
+      theme: 'Theme',
+      themeLight: 'Light',
+      themeSepia: 'Sepia',
+      themeDark: 'Dark',
+      themeOlive: 'Olive',
+      closeToc: 'Close contents',
+      bookshelf: 'Back to all books',
+      backTop: 'Back to top',
+      divider: 'Resize text and courseware panes',
+      closeCourseware: 'Close courseware',
+      startReading: 'Start reading',
+      resume: 'Continue reading',
+      backToBooks: 'Back to books',
+      missingBook: 'Missing book parameter (?book=<id>). Please open the reader from the book list.',
+      unknownBook: 'Unable to load the book: it was not found. Please open the reader from the book list.',
+      bookLoadFailed: 'Unable to load the book: ',
+      chapterLoadFailed: 'Unable to load this chapter: ',
+      badManifest: 'invalid manifest data',
+      login: 'Sign in',
+      logout: 'Sign out',
+      cwLockTitle: 'Sign in to view the interactive courseware and save your notes',
+      cwLoadFailed: 'Courseware failed to load',
+      cwLoadFailedHint: 'This may be a network problem; the courseware could not be fetched just now.',
+      retry: 'Retry',
+      cwEmpty: 'No courseware for this chapter',
+      cwEmptyChapter: 'This chapter has no accompanying interactive courseware.',
+      cwEmptyBook: 'This book has no interactive courseware.',
+      summary: 'Summary',
+      noSummary: 'No summary for this chapter yet.',
+      scriptures: 'Key Scriptures',
+      keyTerms: 'Key Terms',
+      outline: 'Chapter Outline',
+      guided: 'Guided Questions',
+      exploratory: 'Exploratory Questions',
+      practical: 'Practical Application',
+      answerPlaceholder: 'Write your thoughts…',
+      answerLabel: 'Answer to {type}, question {n}',
+      questionUpdated: 'Question updated: this answer was written for an earlier version of the question',
+      markDone: 'Mark Chapter Complete',
+      markedDone: 'Marked Complete',
+      syncPending: 'Unsaved changes…',
+      syncSaving: 'Saving…',
+      syncSaved: 'Saved',
+      syncOffline: 'Offline: your answers are stored on this device and will sync when you are back online',
+      syncDown: 'Cannot sync right now: your answers are stored on this device; retrying shortly',
+      syncAuth: 'Your session has expired; drafts are stored on this device',
+      syncError: 'Some answers could not be saved (possibly too long); they are kept on this device',
+      relogin: 'Sign in again'
+    }
+  };
+  var uiLang = 'zh';
+  function t(key, vars) {
+    var s = I18N[uiLang][key];
+    if (s == null) s = I18N.zh[key];
+    if (s == null) return key;
+    return vars ? s.replace(/\{(\w+)\}/g, function (m, k) { return vars[k] != null ? String(vars[k]) : m; }) : s;
+  }
+  function applyStaticText() {
+    els('[data-i18n]').forEach(function (el) { el.textContent = t(el.getAttribute('data-i18n')); });
+    els('[data-i18n-aria]').forEach(function (el) { el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria'))); });
+  }
+  function setUiLang(lang) {
+    uiLang = /^en(-|$)/i.test(String(lang || '')) ? 'en' : 'zh';
+    document.documentElement.lang = t('htmlLang');
+    applyStaticText();
+    if (AUTH && typeof AUTH.setLang === 'function') AUTH.setLang(uiLang);
+  }
+
   // ---- 课件登录门禁 + 用户笔记 ----
   var AUTH = window.ReaderAuth;
   function notesUrl(chapter) {
@@ -47,8 +203,8 @@
   }
   /* 本地草稿 = 还没同步到服务器的作答：PUT 成功且发送期间没有新编辑才删。
      键按 账号 + 书 + 章 + 题 分区（三本书的章节 id 大量重名）；值为
-     { v: 文本, ts: 本地编辑序号, sh: 编辑时已知的服务器内容哈希（未知为 null）}。
-     sh 用来判断"服务器在这次编辑之后有没有被别处改过"，不依赖两端时钟。
+     { v: 文本, ts: 本地编辑序号, sh: 编辑时已知的服务器内容哈希（未知为 null）, fp: 编辑时的题目指纹（未知为 null）}。
+     sh 用来判断"服务器在这次编辑之后有没有被别处改过"，不依赖两端时钟；fp 随作答一起上传（P2-4）。
      旧版本的键不带书名、值是纯文本：读到时迁入当前书，按"未同步、比服务器新"处理。 */
   function draftKey(userId, chapter, qtype, index) {
     return 'cw_draft_' + userId + '_' + state.bookId + '_' + chapter + '_' + qtype + '_' + index;
@@ -67,11 +223,12 @@
       var raw = localStorage.getItem(draftKey(userId, chapter, qtype, index));
       if (raw != null) {
         var d = JSON.parse(raw);
-        if (d && typeof d.v === 'string') return { v: d.v, ts: Number(d.ts) || 0, sh: typeof d.sh === 'string' ? d.sh : null };
+        if (d && typeof d.v === 'string') return { v: d.v, ts: Number(d.ts) || 0, sh: typeof d.sh === 'string' ? d.sh : null,
+          fp: typeof d.fp === 'string' ? d.fp : null };
       }
       var legacy = localStorage.getItem(legacyDraftKey(userId, chapter, qtype, index));
       if (legacy) {
-        var m = { v: legacy, ts: 0, sh: null };
+        var m = { v: legacy, ts: 0, sh: null, fp: null };
         if (saveDraft(userId, chapter, qtype, index, m)) localStorage.removeItem(legacyDraftKey(userId, chapter, qtype, index));
         return m;
       }
@@ -80,11 +237,16 @@
   }
   var lastDraftTs = 0;
   function draftTick() { lastDraftTs = Math.max(Date.now(), lastDraftTs + 1); return lastDraftTs; }
-  function textHash(s) {   // FNV-1a，只用来比较"是不是同一份服务器内容"
+  /* FNV-1a 32 位，逐 UTF-16 码元（charCodeAt），结果为无符号整数的 base36。用途：
+     比较"是不是同一份服务器内容"（草稿 sh）；题目指纹（P2-4，questionFp）。题目指纹的口径写死在这里：
+     scripts/check_question_drift.py 的 fingerprint() 必须与它逐位一致（tests/unit/question-fingerprint.test.js 对拍），
+     改这个函数就是改指纹口径——已存的指纹全部会对不上。 */
+  function textHash(s) {
     var h = 0x811c9dc5;
     for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); }
     return (h >>> 0).toString(36);
   }
+  function questionFp(q) { return textHash(String(q == null ? '' : q)); }   // 题目原文，不做任何规范化
   /* 账号 id 取 JWT payload.sub（signin.js 签发，与 profile 的 user.id 相同）。同步解码、不验签、不看过期：
      只用来给本地草稿分区，所以 profile 请求慢、失败或令牌已过期时，作答照样能存到正确的账号名下。 */
   function jwtSub(token) {
@@ -196,7 +358,7 @@
     var resp = await fetch(state.bookId + '/manifest.json');
     if (!resp.ok) throw new Error('HTTP ' + resp.status);
     var manifest = await resp.json();
-    if (!manifest || !Array.isArray(manifest.parts)) throw new Error('manifest 数据无效');
+    if (!manifest || !Array.isArray(manifest.parts)) throw new Error(t('badManifest'));
     return manifest;
   }
 
@@ -211,14 +373,14 @@
     }).join('');
     var first = state.chapters[0];
     var resumeAttr = lastUrl ? ' href="' + escapeHtml(lastUrl) + '"' : ' hidden';
-    var ctaHtml = first ? '<a class="rdr-cover-cta" href="' + escapeHtml(bookUrl(first.chapter.id)) + '">开始阅读</a>' : '';
+    var ctaHtml = first ? '<a class="rdr-cover-cta" href="' + escapeHtml(bookUrl(first.chapter.id)) + '">' + escapeHtml(t('startReading')) + '</a>' : '';
     qs('#rdr-content').innerHTML =
       '<div class="rdr-cover">' +
         '<h1 class="rdr-cover-title">' + escapeHtml(m.title || '') + '</h1>' +
         (m.subtitle ? '<p class="rdr-cover-subtitle">' + escapeHtml(m.subtitle) + '</p>' : '') +
         (m.desc ? '<p class="rdr-cover-desc">' + escapeHtml(m.desc) + '</p>' : '') +
         (m.stat ? '<p class="rdr-cover-stat">' + escapeHtml(m.stat) + '</p>' : '') +
-        '<a class="rdr-cover-resume"' + resumeAttr + '>继续阅读</a>' + ctaHtml +
+        '<a class="rdr-cover-resume"' + resumeAttr + '>' + escapeHtml(t('resume')) + '</a>' + ctaHtml +
         '<nav class="rdr-cover-toc">' + tocHtml + '</nav>' +
       '</div>';
     document.title = m.title || state.bookId || '';
@@ -256,7 +418,7 @@
       window.setTimeout(jumpToHash, 160);
       window.setTimeout(jumpToHash, 420);
     } catch (err) {
-      renderError('无法加载本章内容：' + (err && err.message ? err.message : String(err)));
+      renderError(t('chapterLoadFailed') + (err && err.message ? err.message : String(err)));
     }
   }
 
@@ -311,7 +473,7 @@
     content.innerHTML =
       '<div class="rdr-error">' +
         '<p>' + escapeHtml(message) + '</p>' +
-        '<a href="' + escapeHtml(backUrl) + '">返回书目</a>' +
+        '<a href="' + escapeHtml(backUrl) + '">' + escapeHtml(t('backToBooks')) + '</a>' +
       '</div>';
   }
 
@@ -495,7 +657,7 @@
       if (user) {
         row.innerHTML = '<span class="rdr-auth-user">' +
           escapeHtml((user.user && (user.user.nickname || user.user.email)) || '') +
-          '</span><button type="button" id="rdr-logout-btn">登出</button>';
+          '</span><button type="button" id="rdr-logout-btn" data-i18n="logout">' + escapeHtml(t('logout')) + '</button>';
         var out = qs('#rdr-logout-btn');
         if (out) out.addEventListener('click', function () {
           AUTH.logout();
@@ -506,7 +668,7 @@
           }
         });
       } else {
-        row.innerHTML = '<button type="button" id="rdr-login-btn">登录</button>';
+        row.innerHTML = '<button type="button" id="rdr-login-btn" data-i18n="login">' + escapeHtml(t('login')) + '</button>';
         var login = qs('#rdr-login-btn');
         if (login) login.addEventListener('click', function () {
           AUTH.openLoginModal(function () {
@@ -818,8 +980,8 @@
     if (!AUTH.isLoggedIn()) {
       panel.innerHTML =
         '<div class="rdr-cw-lock">' +
-        '<p class="rdr-cw-lock-title">登录后可查看互动课件并保存笔记</p>' +
-        '<button type="button" class="rdr-cw-lock-btn" id="rdr-cw-login-btn">登录</button>' +
+        '<p class="rdr-cw-lock-title">' + escapeHtml(t('cwLockTitle')) + '</p>' +
+        '<button type="button" class="rdr-cw-lock-btn" id="rdr-cw-login-btn">' + escapeHtml(t('login')) + '</button>' +
         '</div>';
       var loginBtn = panel.querySelector('#rdr-cw-login-btn');
       if (loginBtn) loginBtn.addEventListener('click', function () {
@@ -832,9 +994,9 @@
     }
     if (!state.coursewareData && state.coursewareError) {   // 加载失败 ≠ 本章没有课件（P3-2）
       panel.innerHTML =
-        '<div class="rdr-cw-empty"><div class="rdr-cw-empty-title">课件加载失败</div>' +
-        '<p>可能是网络问题，课件内容暂时没有取到。</p>' +
-        '<button type="button" class="rdr-cw-lock-btn" id="rdr-cw-retry-btn">重试</button></div>';
+        '<div class="rdr-cw-empty"><div class="rdr-cw-empty-title">' + escapeHtml(t('cwLoadFailed')) + '</div>' +
+        '<p>' + escapeHtml(t('cwLoadFailedHint')) + '</p>' +
+        '<button type="button" class="rdr-cw-lock-btn" id="rdr-cw-retry-btn">' + escapeHtml(t('retry')) + '</button></div>';
       var retryBtn = panel.querySelector('#rdr-cw-retry-btn');
       if (retryBtn) retryBtn.addEventListener('click', function () {
         retryBtn.disabled = true;
@@ -845,8 +1007,8 @@
     var chapter = findCoursewareChapter(state.coursewareData, cwId);
     if (!chapter) {
       panel.innerHTML =
-        '<div class="rdr-cw-empty"><div class="rdr-cw-empty-title">本章暂无课件内容</div>' +
-        '<p>当前章节没有配套的互动课件。</p></div>';
+        '<div class="rdr-cw-empty"><div class="rdr-cw-empty-title">' + escapeHtml(t('cwEmpty')) + '</div>' +
+        '<p>' + escapeHtml(t('cwEmptyChapter')) + '</p></div>';
       return;
     }
     var savedLocal = {};   // 已登录后端为准；不读跨用户的旧 courseware_answers 键
@@ -855,24 +1017,24 @@
     var html = '';
 
     html += '<section class="rdr-cw-section">';
-    html += '<h2 class="rdr-cw-section-title">概要</h2>';
-    html += '<p class="rdr-cw-text">' + (escapeHtml(chapter.summary) || '本章暂无概要。') + '</p>';
+    html += '<h2 class="rdr-cw-section-title">' + escapeHtml(t('summary')) + '</h2>';
+    html += '<p class="rdr-cw-text">' + (escapeHtml(chapter.summary) || escapeHtml(t('noSummary'))) + '</p>';
     html += '</section>';
 
     if (chapter.scriptures && chapter.scriptures.length) {
-      html += '<section class="rdr-cw-section"><h2 class="rdr-cw-section-title">核心经文</h2><ul class="rdr-cw-list">';
+      html += '<section class="rdr-cw-section"><h2 class="rdr-cw-section-title">' + escapeHtml(t('scriptures')) + '</h2><ul class="rdr-cw-list">';
       chapter.scriptures.forEach(function (s) { html += '<li>' + escapeHtml(s) + '</li>'; });
       html += '</ul></section>';
     }
 
     if (chapter.keyTerms && chapter.keyTerms.length) {
-      html += '<section class="rdr-cw-section"><h2 class="rdr-cw-section-title">关键术语</h2><ul class="rdr-cw-term-list">';
+      html += '<section class="rdr-cw-section"><h2 class="rdr-cw-section-title">' + escapeHtml(t('keyTerms')) + '</h2><ul class="rdr-cw-term-list">';
       chapter.keyTerms.forEach(function (t) { html += '<li class="rdr-cw-term-pill">' + escapeHtml(t) + '</li>'; });
       html += '</ul></section>';
     }
 
     if (chapter.outline && chapter.outline.length) {
-      html += '<section class="rdr-cw-section"><h2 class="rdr-cw-section-title">本章大纲</h2><ol class="rdr-cw-outline-list">';
+      html += '<section class="rdr-cw-section"><h2 class="rdr-cw-section-title">' + escapeHtml(t('outline')) + '</h2><ol class="rdr-cw-outline-list">';
       chapter.outline.forEach(function (o) {
         var cls = o.level === 4 ? 'level-4' : 'level-3';
         html += '<li class="' + cls + '">' + escapeHtml(o.text) + '</li>';
@@ -880,17 +1042,19 @@
       html += '</ol></section>';
     }
 
-    var qtypes = [['guided', '引导思考'], ['exploratory', '探索思考'], ['practical', '实践应用']];
+    var qtypes = ['guided', 'exploratory', 'practical'];
     qtypes.forEach(function (qt) {
-      var list = chapter.questions && chapter.questions[qt[0]];
+      var list = chapter.questions && chapter.questions[qt];
       if (!list || !list.length) return;
-      html += '<section class="rdr-cw-section"><h2 class="rdr-cw-section-title">' + qt[1] + '</h2>';
+      html += '<section class="rdr-cw-section"><h2 class="rdr-cw-section-title">' + escapeHtml(t(qt)) + '</h2>';
       list.forEach(function (q, qi) {
-        var saved = (savedLocal[qt[0]] && savedLocal[qt[0]][qi]) ? savedLocal[qt[0]][qi] : '';
+        var saved = (savedLocal[qt] && savedLocal[qt][qi]) ? savedLocal[qt][qi] : '';
         html += '<div class="rdr-cw-question-card">';
         html += '<p class="rdr-cw-question-text">' + escapeHtml(q) + '</p>';
-        html += '<textarea class="rdr-cw-answer-input" data-qtype="' + qt[0] + '" data-index="' + qi +
-          '" rows="2" placeholder="写下你的思考…" aria-label="' + qt[1] + ' 第 ' + (qi + 1) + ' 题作答">' +
+        html += '<p class="rdr-cw-q-updated" hidden>' + escapeHtml(t('questionUpdated')) + '</p>';
+        html += '<textarea class="rdr-cw-answer-input" data-qtype="' + qt + '" data-index="' + qi +
+          '" data-fp="' + questionFp(q) + '" rows="2" placeholder="' + escapeHtml(t('answerPlaceholder')) +
+          '" aria-label="' + escapeHtml(t('answerLabel', { type: t(qt), n: qi + 1 })) + '">' +
           escapeHtml(saved) + '</textarea>';
         html += '</div>';
       });
@@ -899,7 +1063,7 @@
 
     html += '<section class="rdr-cw-section">';
     html += '<button class="rdr-cw-btn-done" type="button" data-cw="' + escapeHtml(cwId) + '" aria-pressed="' +
-      (doneFlag ? 'true' : 'false') + '">' + (doneFlag ? '已标记完成' : '标记本章完成') + '</button>';
+      (doneFlag ? 'true' : 'false') + '">' + escapeHtml(t(doneFlag ? 'markedDone' : 'markDone')) + '</button>';
     html += '</section>';
     html += '<p class="rdr-cw-sync" role="status" aria-live="polite" hidden></p>';
 
@@ -933,17 +1097,27 @@
     input.classList.remove('rdr-cw-unsynced');
   }
 
+  /* 题目指纹（P2-4）：作答按「题型 + 序号」位置存，数据重建后同一位置可能换了题。作答所针对的题目指纹
+     （有本地草稿看草稿的，否则看服务器的）与当前题目不同 → 显示「题目已更新」，作答照常显示、不丢；
+     指纹未知（旧笔记 / 旧草稿）或作答为空时不标。在当前题目下编辑过的作答随新指纹保存，标记随之消失。 */
+  function cwMarkStale(ctx, input) {
+    var d = cwGet(ctx, input);
+    var fp = d ? d.fp : ctx.fp[cwKey(input)];
+    var stale = !!fp && fp !== input.getAttribute('data-fp') && input.value !== '';
+    setVisible(input.parentNode && input.parentNode.querySelector('.rdr-cw-q-updated'), stale);
+  }
+
   function cwStatus(ctx, kind) {
     ctx.status = kind;
     var el = ctx.panel.querySelector('.rdr-cw-sync');
     if (!el) return;
     var text = {
-      pending: '有未保存的修改…',
-      saving: '保存中…',
-      saved: '已保存',
-      offline: navigator.onLine === false ? '离线暂存：作答已存本地，联网后自动同步' : '暂时无法同步：作答已存本地，稍后自动重试',
-      auth: '登录已过期，草稿已存本地',
-      error: '有作答未能保存（可能内容过长），已保留在本地'
+      pending: t('syncPending'),
+      saving: t('syncSaving'),
+      saved: t('syncSaved'),
+      offline: navigator.onLine === false ? t('syncOffline') : t('syncDown'),
+      auth: t('syncAuth'),
+      error: t('syncError')
     }[kind] || '';
     el.className = 'rdr-cw-sync' + (kind ? ' is-' + kind : '');
     el.textContent = text;
@@ -951,7 +1125,7 @@
       var btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'rdr-cw-sync-login';
-      btn.textContent = '重新登录';
+      btn.textContent = t('relogin');
       btn.addEventListener('click', function () {
         AUTH.openLoginModal(function () {
           renderCourseware(ctx.cwId);   // 新上下文会先合并服务器版本，再补发本地草稿
@@ -978,6 +1152,7 @@
           var key = cwKey(input), n = byKey[key];
           var server = n && typeof n.content === 'string' ? n.content : '';
           ctx.known[key] = server;
+          ctx.fp[key] = n && typeof n.question_fingerprint === 'string' ? n.question_fingerprint : null;
           var d = cwGet(ctx, input);
           if (!d) { if (!ctx.touched[key]) input.value = server; return; }
           if (d.v === server) { cwDrop(ctx, input); return; }
@@ -991,6 +1166,7 @@
             cwDrop(ctx, input);
           }
         });
+        cwInputs(ctx).forEach(function (input) { cwMarkStale(ctx, input); });
         ctx.loaded = true;
         return 'ok';
       }, function () { return 'down'; });
@@ -1010,8 +1186,10 @@
     var fly = ctx.inflight[key];
     if (fly && fly.ts === d.ts) return fly.p;
     if (fly && !keepalive) { ctx.again = true; return fly.p; }
-    var body = JSON.stringify({ book: state.bookId, chapter: ctx.cwId, question_type: input.getAttribute('data-qtype'),
-      question_index: Number(input.getAttribute('data-index')), content: d.v });
+    var payload = { book: state.bookId, chapter: ctx.cwId, question_type: input.getAttribute('data-qtype'),
+      question_index: Number(input.getAttribute('data-index')), content: d.v };
+    if (d.fp) payload.question_fingerprint = d.fp;   // 草稿写下时的题目指纹；旧草稿没有，服务器存 NULL（不参与校验）
+    var body = JSON.stringify(payload);
     var req;
     try {
       req = fetch('/api/courseware/notes', {
@@ -1032,9 +1210,11 @@
       if (ctx.inflight[key] === entry) delete ctx.inflight[key];
       if (res === 'ok') {
         ctx.known[key] = d.v;
+        ctx.fp[key] = d.fp || null;
         var cur = cwGet(ctx, input);
         if (cur && cur.ts === d.ts && cur.v === d.v) cwDrop(ctx, input);
         else if (cur) { cur.sh = textHash(d.v); cwPut(ctx, input, cur); ctx.again = true; }   // 发送期间又改过：以刚写入的版本为基准再发一轮
+        cwMarkStale(ctx, input);
       }
       return res;
     });
@@ -1092,13 +1272,15 @@
     cwInputs(ctx).forEach(function (input) {
       var key = cwKey(input);
       var d = cwGet(ctx, input);
-      if (d) { input.value = d.v; input.classList.add('rdr-cw-unsynced'); }   // 离线也先看到自己写过的内容
+      if (d) { input.value = d.v; input.classList.add('rdr-cw-unsynced'); cwMarkStale(ctx, input); }   // 离线也先看到自己写过的内容
       input.addEventListener('input', function () {
         if (cwSync !== ctx) return;
         ctx.touched[key] = true;
         var known = Object.prototype.hasOwnProperty.call(ctx.known, key) ? ctx.known[key] : null;
-        cwPut(ctx, input, { v: input.value, ts: draftTick(), sh: known == null ? null : textHash(known) });
+        cwPut(ctx, input, { v: input.value, ts: draftTick(), sh: known == null ? null : textHash(known),
+          fp: input.getAttribute('data-fp') });
         input.classList.add('rdr-cw-unsynced');
+        cwMarkStale(ctx, input);
         if (!ctx.authFailed) cwStatus(ctx, 'pending');
         clearTimeout(ctx.saveTimer);
         ctx.saveTimer = setTimeout(function () { ctx.saveTimer = 0; cwFlush(ctx); }, CW_SAVE_DELAY);
@@ -1109,7 +1291,7 @@
   }
 
   function mountCoursewareSync(cwId, panel) {
-    var ctx = cwSync = { cwId: cwId, panel: panel, uid: jwtSub(AUTH.getToken()), known: {}, touched: {}, mem: {},
+    var ctx = cwSync = { cwId: cwId, panel: panel, uid: jwtSub(AUTH.getToken()), known: {}, fp: {}, touched: {}, mem: {},
       inflight: {}, loaded: false, loading: null, authFailed: false, again: false, retryN: 0,
       saveTimer: 0, retryTimer: 0, status: '' };
     if (ctx.uid) { cwStart(ctx); return; }
@@ -1157,7 +1339,7 @@
       else { done.splice(idx, 1); pressed = false; }
       try { localStorage.setItem(progressKey(), JSON.stringify(done)); } catch (e) { /* ignore */ }
       btn.setAttribute('aria-pressed', pressed ? 'true' : 'false');
-      btn.textContent = pressed ? '已标记完成' : '标记本章完成';
+      btn.textContent = t(pressed ? 'markedDone' : 'markDone');
     });
   }
 
@@ -1177,8 +1359,8 @@
     var panel = qs('#rdr-cw-content');
     if (!state.manifest || !state.manifest.courseware) {
       if (panel) panel.innerHTML =
-        '<div class="rdr-cw-empty"><div class="rdr-cw-empty-title">本章暂无课件内容</div>' +
-        '<p>当前书目未配置互动课件。</p></div>';
+        '<div class="rdr-cw-empty"><div class="rdr-cw-empty-title">' + escapeHtml(t('cwEmpty')) + '</div>' +
+        '<p>' + escapeHtml(t('cwEmptyBook')) + '</p></div>';
       return;
     }
     loadCoursewareData();
@@ -1199,18 +1381,19 @@
     var params = new URLSearchParams(window.location.search);
     state.bookId = params.get('book');
     if (!state.bookId) {
-      renderError('缺少书目参数（?book=<id>）。请从书目页面进入阅读器。');
+      renderError(t('missingBook'));
       return;
     }
     if (!isKnownBook(state.bookId)) {
       state.bookId = null;   // 不拿它拼任何 URL（含"返回书目"链接）
-      renderError('无法加载书目：未找到该书目。请从书目页面进入阅读器。');
+      renderError(t('unknownBook'));
       return;
     }
     try {
       var manifest = await fetchManifest();
       state.manifest = manifest;
       state.chapters = flattenChapters(manifest);
+      setUiLang(manifest.lang);
       document.title = manifest.title || state.bookId;
       var titleEl = qs('#rdr-title');
       if (titleEl) titleEl.textContent = manifest.title || state.bookId;
@@ -1231,7 +1414,7 @@
         showCoursewareFor(null);
       }
     } catch (err) {
-      renderError('无法加载书目：' + (err && err.message ? err.message : String(err)));
+      renderError(t('bookLoadFailed') + (err && err.message ? err.message : String(err)));
     }
   }
 
