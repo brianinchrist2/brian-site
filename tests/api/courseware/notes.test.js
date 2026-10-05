@@ -5,7 +5,7 @@ import { signJWT } from '../../../functions/_utils/jwt.js';
 import { onRequestGet, onRequestPut } from '../../../functions/api/courseware/notes.js';
 
 const SECRET = 'test-secret';
-const MIGRATIONS = ['001_init.sql', '015-courseware-notes.sql'];
+const MIGRATIONS = ['001_init.sql', '015-courseware-notes.sql', '017-courseware-notes-fingerprint.sql'];
 
 async function makeCtx(db, method, url, body, userId) {
   const token = await signJWT({ sub: userId, roles: ['student'], exp: Date.now() + 86400000 }, SECRET);
@@ -71,6 +71,48 @@ describe('courseware notes API', () => {
     const bad = await onRequestPut(await makeCtx(db, 'PUT', 'http://x/api/courseware/notes',
       { book: 'lg', chapter: 'introduction', question_type: 'hack', question_index: 0, content: 'x' }, 'u1'));
     expect(bad.status).toBe(400);
+  });
+
+  // P2-4 题目指纹（migrations/017）
+  const put = async (db, extra) => onRequestPut(await makeCtx(db, 'PUT', 'http://x/api/courseware/notes',
+    { book: 'lg', chapter: 'introduction', question_type: 'guided', question_index: 0, content: 'A', ...extra }, 'u1'));
+  const getNotes = async (db) => (await (await onRequestGet(await makeCtx(db, 'GET',
+    'http://x/api/courseware/notes?book=lg&chapter=introduction', null, 'u1'))).json()).notes;
+
+  it('stores question_fingerprint and returns it on GET', async () => {
+    const db = await seed();
+    expect((await put(db, { question_fingerprint: '1736klh' })).status).toBe(200);
+    expect((await getNotes(db))[0]).toMatchObject({ content: 'A', question_fingerprint: '1736klh' });
+  });
+
+  it('treats a missing or null fingerprint as unknown (old clients): stored and returned as null', async () => {
+    const db = await seed();
+    expect((await put(db, {})).status).toBe(200);
+    expect((await getNotes(db))[0].question_fingerprint).toBeNull();
+    expect((await put(db, { question_fingerprint: null, content: 'B' })).status).toBe(200);
+    expect((await getNotes(db))[0]).toMatchObject({ content: 'B', question_fingerprint: null });
+  });
+
+  it('replaces the fingerprint on every upsert (an answer saved without one is no longer tied to the old question)', async () => {
+    const db = await seed();
+    await put(db, { question_fingerprint: 'old' });
+    await put(db, { question_fingerprint: 'new', content: 'B' });
+    expect((await getNotes(db))[0]).toMatchObject({ content: 'B', question_fingerprint: 'new' });
+    await put(db, { content: 'C' });
+    expect((await getNotes(db))[0]).toMatchObject({ content: 'C', question_fingerprint: null });
+  });
+
+  it('rejects an invalid question_fingerprint with 400 and leaves the stored note alone', async () => {
+    const db = await seed();
+    await put(db, { question_fingerprint: 'keep' });
+    for (const bad of ['', 'x'.repeat(65), 123, true, ['a'], { a: 1 }]) {
+      const res = await put(db, { question_fingerprint: bad, content: 'SHOULD NOT LAND' });
+      expect(res.status).toBe(400);
+      expect(await res.json()).toEqual({ error: 'invalid question_fingerprint' });
+    }
+    expect((await getNotes(db))[0]).toMatchObject({ content: 'A', question_fingerprint: 'keep' });
+    expect((await put(db, { question_fingerprint: 'x'.repeat(64), content: 'max len ok' })).status).toBe(200);
+    expect((await getNotes(db))[0]).toMatchObject({ content: 'max len ok', question_fingerprint: 'x'.repeat(64) });
   });
 
   it('PUT stores updated_at in ISO 8601 format (site-wide, no space)', async () => {
