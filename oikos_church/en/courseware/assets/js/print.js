@@ -8,7 +8,7 @@ window.Courseware = window.Courseware || {};
       C.renderPrintView(container);
     } catch (err) {
       console.error(err);
-      container.innerHTML = '<p class="error">加载学习报告失败</p>';
+      container.innerHTML = '<p class="error">Failed to load the study report</p>';
     }
   }
 

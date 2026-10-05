@@ -1,72 +1,72 @@
 window.COURSEWARE_DATA = Object.freeze({
-  "title": "家教会的本体论革命 — 目录 · 互动课件",
+  "title": "The Ontological Revolution of the Household Church · Interactive Courseware",
   "parts": [
     {
-      "title": "前言 / 导论",
+      "title": "Preface / Introduction",
       "chapters": [
         {
           "id": "preface",
-          "title": "前言：教会论本体的回归",
-          "kicker": "前言 / 导论",
+          "title": "Preface: The Return of Ecclesiological Ontology",
+          "kicker": "Preface / Introduction",
           "href": "../book2/preface.html",
-          "summary": "前言交代了本书写作的神学立场与处境出发点：作者以\"唯独圣经\"为核心信念，坚持圣经不仅裁定救恩论，也裁定教会的形态与治理方式。作者观察到当代中国教会正陷入\"范式错乱\"——身体被环境放回家中，神学却仍然停留在大堂里。这一困境的根源，是长期缺乏一套以圣经为基础的家教会本体论体系。前言同时透明地说明了全书四条释经原则：区分描述性与规范性陈述、主权使用不等于设计认可、Barna数据的辅助性定位、批判结构而非批判牧者。全书的批判终究是一种召集——呼唤弟兄姊妹一同回到\"山上指示的样式\"那里去。",
+          "summary": "The preface sets out the theological stance and contextual starting point of this book's writing: the author holds \"Sola Scriptura\" as his core conviction, insisting that Scripture settles not only soteriology but also the form and governance of the church. The author observes that the contemporary Chinese church has fallen into a \"paradigm disarray\" — its body has been sent home by circumstances, yet its theology still lingers in the great hall. The root of this predicament is the long-standing absence of a biblically grounded ontological system for the house church. The preface also transparently explains the book's four hermeneutical principles: distinguishing descriptive from normative statements, recognizing that sovereign use does not equal design approval, positioning Barna's data as merely auxiliary, and critiquing structures rather than pastors. In the end, the book's critique is a summons — calling brothers and sisters to return together to \"the pattern shown on the mountain.\"",
           "outline": [
             {
               "level": 3,
-              "text": "一、写作立场与神学溯源"
+              "text": "I. Writing Stance and Theological Roots"
             },
             {
               "level": 3,
-              "text": "二、释经方法论的透明说明"
+              "text": "II. A Transparent Explanation of Exegetical Methodology"
             },
             {
               "level": 3,
-              "text": "三、普世教会的范式错乱——环境压力下的多重显现"
+              "text": "III. The Paradigm Disorientation of the Universal Church—Multiple Manifestations Under Environmental Pressure"
             },
             {
               "level": 3,
-              "text": "四、缺乏本体论根基的危机"
+              "text": "IV. The Crisis of a Missing Ontological Foundation"
             },
             {
               "level": 3,
-              "text": "五、本书的研究定位"
+              "text": "V. The Research Positioning of This Book"
             },
             {
               "level": 3,
-              "text": "六、关于写作方法的诚实交代"
+              "text": "VI. An Honest Account of Writing Method"
             }
           ],
           "scriptures": [],
           "keyTerms": [
-            "本质原则",
-            "形式",
-            "结构"
+            "essential principle",
+            "form",
+            "structure"
           ],
           "questions": {
             "guided": [
-              "前言提出\"唯独圣经\"原则必须贯彻到教会论，而不只限于救恩论。作者为什么这样主张？他认为\"把教会形态视为文化选择\"会带来什么后果？",
-              "前言的第一条释经原则区分了\"描述性陈述\"和\"规范性主张\"。请用自己的话解释这两者的区别，并说明作者认为哪些初代教会实践具有跨时代的规范意义。",
-              "前言描述了中国城市教会在环境压力下被迫分散后，发生的是\"技术性维系\"而非真正的转型。请解释这两者的区别：什么叫\"技术性维系\"？作者认为缺失的是什么？",
-              "作者说当代中国教会缺乏\"本体论根基\"，导致家教会的实践只能停留在\"技术与方法\"层面。请列举前言中提到的这种缺失所导致的具体后果。"
+              "The preface argues that the principle of \"Sola Scriptura\" must be carried through to ecclesiology, not limited only to soteriology. Why does the author insist on this? What consequences does he believe will follow from \"treating the form of the church as a cultural choice\"?",
+              "The first hermeneutical principle in the preface distinguishes \"descriptive statements\" from \"normative claims.\" Explain in your own words the difference between the two, and describe which practices of the early church the author considers to have normative significance that transcends the ages.",
+              "The preface describes how, after the Chinese urban church was forced to scatter under environmental pressure, what occurred was \"technical maintenance\" rather than genuine transformation. Explain the difference between the two: what does \"technical maintenance\" mean? What does the author believe is missing?",
+              "The author says the contemporary Chinese church lacks an \"ontological foundation,\" with the result that the practice of the house church can only remain at the level of \"technique and methods.\" List the specific consequences of this lack that the preface mentions."
             ],
             "exploratory": [
-              "（经验对照）在你成长的信仰传统中，教会的聚会形式（讲台形式、圣餐频率、领袖架构等）通常被视为\"当然如此\"还是\"可以讨论的\"？这种默认立场对你亲身经历的教会文化产生了怎样的影响？",
-              "（立场回应）有人说：\"不管形式如何，只要心中有神就够了，教会的外在结构不重要。\"请根据前言的论证，评估这种回应的充分性——作者会如何反驳，你自己又如何判断？",
-              "（场景推演）假设一间教会在外部压力下被迫转为小组聚会，但牧者仍每周通过直播讲道，会众仍通过线上转账奉献。请推演：一年后，这间教会的属灵生命状态可能发生哪些变化？哪些问题会出现，哪些问题会被掩盖？",
-              "（后果分析）前言区分了对\"结构的批判\"与\"对牧者的批判\"。你认为这个区分在实践中容易维持吗？如果一间教会的信徒读了本书，却把矛头指向牧者个人，可能会发生什么？怎样才能避免这种误读？"
+              "(Experience comparison) In the faith tradition in which you grew up, were the forms of church gatherings (style of the pulpit, frequency of communion, leadership structure, etc.) generally regarded as \"simply the way things are\" or as \"open to discussion\"? How has this default stance shaped the church culture you have personally experienced?",
+              "(Position response) Some people say, \"As long as God is in the heart, the form doesn't matter; the outward structure of the church is unimportant.\" Based on the argument of the preface, evaluate the adequacy of this response — how would the author rebut it, and how would you yourself judge it?",
+              "(Scenario reasoning) Suppose a church is forced to shift to small-group gatherings under external pressure, but the pastor still preaches weekly through livestreaming and the congregation still gives through online transfer. Reason through: after a year, what changes might occur in this church's spiritual state? What problems would surface, and what problems would be covered up?",
+              "(Consequence analysis) The preface distinguishes \"critique of structure\" from \"critique of pastors.\" Do you think this distinction is easy to maintain in practice? If believers in a church read this book but turn their criticism toward the individual pastor, what might happen? How can such a misreading be avoided?"
             ],
             "practical": []
           }
         },
         {
           "id": "keywords",
-          "title": "关键术语简释",
-          "kicker": "前言 / 导论",
+          "title": "Key Terms Explained",
+          "kicker": "Preface / Introduction",
           "href": "../book2/keywords.html",
           "summary": "",
           "outline": [],
           "scriptures": [
-            "出埃及记 25:40"
+            "Ex 25:40"
           ],
           "keyTerms": [],
           "questions": {
@@ -77,64 +77,64 @@ window.COURSEWARE_DATA = Object.freeze({
         },
         {
           "id": "introduction",
-          "title": "导言：从“形式的困境”到“国度的呼唤”",
-          "kicker": "前言 / 导论",
+          "title": "Introduction: From the \"Dilemma of Form\" to the \"Summons of the Kingdom\"",
+          "kicker": "Preface / Introduction",
           "href": "../book2/introduction.html",
-          "summary": "导言将全书的核心问题从处境层面提升到神学层面：当代教会的危机本质上是\"顺服的危机\"，不是缺乏更好的事工策略，而是偏离了新约圣经所启示的教会原型。导言提出\"神圣三角\"框架——Oikos（家/神圣容器）、Koinonia（生命相交/神圣生态）、Oikonomia（家庭治理/神圣机制）——三者共同回答\"教会是什么、如何活、怎样运行\"这三个最根本的问题。在宏观层面，导言将教会论嵌入国度叙事：教会不是为自己而存在，而是为上帝在全地推进的宣教计划而存在。对中国教会而言，家教会不应被理解为外部压力下的妥协（B 计划），而应被认识为上帝设计中主动的顺服（A 计划）。",
+          "summary": "The Introduction lifts the book's central question from the level of circumstance to the level of theology: the crisis of the contemporary church is, in essence, a \"crisis of obedience\"—not a lack of better ministry strategies, but a departure from the pattern of the church revealed in the New Testament. The Introduction sets out the \"sacred triangle\" framework—Oikos (house / the sacred vessel), Koinonia (life-sharing fellowship / the sacred ecology), and Oikonomia (household governance / the sacred mechanism)—which together answer the three most fundamental questions: \"What is the church, how does it live, and how does it operate?\" At the macro level, the Introduction embeds ecclesiology within the narrative of the Kingdom: the church does not exist for its own sake, but for the sake of the missionary plan that God is advancing throughout the earth. For the Chinese church, the house church should not be understood as a compromise under external pressure (Plan B), but recognized as active obedience within God's design (Plan A).",
           "outline": [
             {
               "level": 4,
-              "text": "1.1 蓝图的遗失与人意的替代"
+              "text": "1.1 The Loss of the Blueprint and Its Replacement by Human Design"
             },
             {
               "level": 4,
-              "text": "1.2 主权使用，不等于设计认可"
+              "text": "1.2 Sovereign Use Does Not Equal Design Approval"
             },
             {
               "level": 3,
-              "text": "二、核心线索：国度蓝图与本体论架构"
+              "text": "II. Core Threads: Kingdom Blueprint and Ontological Architecture"
             },
             {
               "level": 4,
-              "text": "2.1 宏观背景：上帝的独一计划与教会的使命本质"
+              "text": "2.1 Macro Background: God's Singular Plan and the Missional Nature of the Church"
             },
             {
               "level": 4,
-              "text": "2.2 落实机制：神圣三角"
+              "text": "2.2 The Implementing Mechanism: The Sacred Triangle"
             },
             {
               "level": 4,
-              "text": "2.3 教会本体论的历史性失声"
+              "text": "2.3 The Historical Silence of Ecclesiological Ontology"
             },
             {
               "level": 3,
-              "text": "三、本书的核心主张"
+              "text": "III. The Core Claims of This Book"
             },
             {
               "level": 3,
-              "text": "四、A计划的呼唤：在两条岔路之间的属灵抉择"
+              "text": "IV. The Call of Plan A: A Spiritual Choice Between Two Crossroads"
             },
             {
               "level": 3,
-              "text": "五、结语"
+              "text": "V. Conclusion"
             }
           ],
           "scriptures": [],
           "keyTerms": [
-            "结构性疲劳"
+            "structural fatigue"
           ],
           "questions": {
             "guided": [
-              "导言提出\"神圣三角\"的三个概念各自回答一个最根本的问题。请配对：Oikos 回答什么问题？Koinonia 回答什么问题？Oikonomia回答什么问题？这三者之间的关系是并列的，还是有某种内在的依存次序？",
-              "导言说 Koinonia 远超\"团契活动\"，是\"一种愿意把自己的资源、时间、痛苦、喜乐与另一个肢体彻底分享的生命态度\"。请从导言的描述中找出至少两点，说明真正的 Koinonia 与一般意义上的\"小组聚会\"有什么不同。",
-              "导言区分了两种神学视角：以\"救赎\"为中心的教会观，与以\"国度\"为中心的教会观。请根据导言的论证，解释这两种视角在对\"教会使命\"的理解上有什么实质性的差异。",
-              "导言特别指出：中国教会面临的不是单纯的\"方法论危机\"，而是\"顺服的危机\"。这两者有何不同？作者的意思是说，问题出在信徒的意愿上，而不是他们的能力上吗？请从导言找出支持你回答的论据。"
+              "The Introduction presents the three concepts of the \"sacred triangle,\" each answering one most fundamental question. Please match them up: what question does Oikos answer? What question does Koinonia answer? What question does Oikonomia answer? Is the relationship among these three parallel, or is there some intrinsic order of dependence?",
+              "The Introduction says that Koinonia goes far beyond \"fellowship activities\"; it is \"a life attitude willing to share one's own resources, time, pain, and joy completely with another member.\" Please identify at least two points from the Introduction's description that show how authentic Koinonia differs from \"small-group gatherings\" in the ordinary sense.",
+              "The Introduction distinguishes two theological perspectives: a view of the church centered on \"redemption,\" and a view of the church centered on the \"Kingdom.\" Based on the Introduction's argument, explain what substantive differences these two perspectives have in their understanding of the \"mission of the church.\"",
+              "The Introduction specifically points out that the Chinese church faces not a mere \"methodological crisis\" but a \"crisis of obedience.\" How do the two differ? Does the author mean that the problem lies in believers' willingness rather than in their ability? Please find evidence from the Introduction to support your answer."
             ],
             "exploratory": [
-              "（经验对照）用\"神圣三角\"来对照你目前参与的教会或聚会：Oikos（以家为单元的生命共同体）、Koinonia（深度的生命相交）、Oikonomia（属灵父母式的治理）——你认为哪一个角最薄弱？薄弱的根源是什么——是神学认识不足，还是结构的障碍，还是人心的抗拒？",
-              "（场景推演）导言说神圣三角是\"三一神在教会中的全息投射\"——Oikos 彰显父的家，Koinonia 彰显子的身体，Oikonomia彰显灵的运行。如果一个聚会群体决定刻意操练这三个维度，请具体设想：他们在日常生活（而非只在聚会时段）的哪些时刻和方式上，能看到这三个维度同时运作？",
-              "（后果分析）如果一间教会把自身的繁荣（人数增长、财务稳健、活动丰富）列为优先目标，而不是把\"扩张国度\"列为优先目标，根据导言的论证，长期来看可能出现哪些具体后果？这些后果在今天的教会中是否已经可见？",
-              "（立场回应）有人可能会说：\"家教会是被环境逼出来的不得已选择，等环境改善了，还是应该回到正常的建堂模式。\"请根据导言第四节的论证，从\"A 计划 / B 计划\"的框架出发，评估这种立场——它背后的神学假设是什么？哪里是最关键的分歧点？"
+              "(Experiential contrast) Use the \"sacred triangle\" to examine the church or gathering in which you currently participate: Oikos (a life-community built around the household), Koinonia (deep life-sharing fellowship), Oikonomia (spiritual-parent-style governance)—which corner do you think is the weakest? What is the root of that weakness—insufficient theological understanding, structural barriers, or resistance of the human heart?",
+              "(Scenario projection) The Introduction says the sacred triangle is \"the holographic projection of the triune God within the church\"—Oikos manifests the Father's household, Koinonia manifests the Son's body, and Oikonomia manifests the movement of the Spirit. If a gathering community decided to deliberately practice these three dimensions, imagine concretely: at what moments and in what ways in their daily lives (not only during meeting times) could they see all three dimensions operating at the same time?",
+              "(Consequence analysis) According to the Introduction's argument, if a church sets its own prosperity (growth in numbers, financial stability, abundant activities) as its priority goal rather than \"expanding the Kingdom,\" what specific consequences may appear in the long term? Are these consequences already visible in today's churches?",
+              "(Stance response) Someone might say: \"The house church is an unavoidable choice forced upon us by the circumstances; once the environment improves, we should still return to the normal pattern of building churches.\" Based on the argument of the fourth section of the Introduction, evaluate this stance from the framework of \"Plan A / Plan B\"—what theological assumption lies behind it? Where is the most critical point of divergence?"
             ],
             "practical": []
           }
@@ -142,95 +142,95 @@ window.COURSEWARE_DATA = Object.freeze({
       ]
     },
     {
-      "title": "第一部 解构与危机",
+      "title": "Part 1: Deconstruction and Crisis",
       "chapters": [
         {
           "id": "chapter01",
-          "title": "第一章 身份的迷失",
-          "kicker": "第一部 解构与危机",
+          "title": "Chapter 1: The Loss of Identity",
+          "kicker": "Part 1: Deconstruction and Crisis",
           "href": "../book2/chapter01.html",
-          "summary": "第一章以\"结构性诊断\"为核心，揭示当代教会危机的真正根源不在外部逼迫，而在一种深层的\"身份的迷失\"——我们在不知不觉间用异教文化的形式替换了新约教会的属灵蓝图。本章依次拆解三大阻碍回归的观念误解（空间迷思、权宜论陷阱、进化论傲慢），追溯\"殿宇情结\"如何造成焦点错位、如何把信徒从门徒降格为观众，并通过中国城市教会的具体观察，说明消费主义灵性与属灵孤独已成为机构化教会的结构性必然产物。全章结论指向一个鲜明的神学定性：殿宇情结、圣职阶级和消费主义灵性，分别对应 Oikos、Oikonomia、Koinonia 的三重缺失——修修补补的改良无法触及病根，唯有一场彻底的本体论革命才能带来真正的更新。",
+          "summary": "Chapter 1 centers on \"structural diagnosis,\" revealing that the true root of the contemporary church's crisis lies not in external persecution but in a deep \"loss of identity\"—unawares, we have replaced the spiritual blueprint of the New Testament church with the forms of pagan culture. The chapter takes apart, one by one, the three conceptual misunderstandings that obstruct the return (the spatial myth, the expediency trap, and evolutionary arrogance); traces how \"the temple complex\" causes a misplacement of focus and degrades believers from disciples into spectators; and, through specific observations of China's urban churches, shows that consumerist spirituality and spiritual loneliness have become the structurally inevitable products of the institutional church. The whole chapter points toward a striking theological verdict: the temple complex, the clerical hierarchy, and consumerist spirituality correspond respectively to the threefold loss of Oikos, Oikonomia, and Koinonia—patchwork reform cannot reach the root of the disease; only a thorough ontological revolution can bring true renewal.",
           "outline": [
             {
               "level": 3,
-              "text": "一、三大核心误解的纠缠"
+              "text": "I. The Entanglement of Three Core Misunderstandings"
             },
             {
               "level": 4,
-              "text": "1. 空间迷思：从\"关系\"堕落为\"地点\""
+              "text": "1. The Space Myth: From \"Relationship\" to \"Location\""
             },
             {
               "level": 4,
-              "text": "2. 权宜论陷阱：把 A 计划误读为 B 计划"
+              "text": "2. The Expediency Trap: Reading Plan A as Plan B"
             },
             {
               "level": 4,
-              "text": "3. 进化论的傲慢：把退化误认为成熟"
+              "text": "3. The Arrogance of Evolutionism: Mistaking Degeneration for Maturity"
             },
             {
               "level": 3,
-              "text": "二、殿宇情结与使命的停滞"
+              "text": "II. The Temple Complex and the Stagnation of Mission"
             },
             {
               "level": 4,
-              "text": "1. 焦点错位：从\"栽培门徒\"滑向\"维持礼拜\""
+              "text": "1. Displaced Focus: From \"Making Disciples\" to \"Maintaining Services\""
             },
             {
               "level": 4,
-              "text": "2. 异教根源：从\"门徒\"降格为\"观众\""
+              "text": "2. Pagan Roots: From \"Disciples\" to \"Spectators\""
             },
             {
               "level": 3,
-              "text": "三、消费主义灵性与门徒身份的异化"
+              "text": "III. Consumer Spirituality and the Alienation of Discipleship"
             },
             {
               "level": 3,
-              "text": "四、中国福音派的身份危机：迫在眉睫的本体困境"
+              "text": "IV. The Identity Crisis of Chinese Evangelicalism: An Imminent Ontological Dilemma"
             },
             {
               "level": 4,
-              "text": "1. 大堂化的陷阱"
+              "text": "1. The Trap of Large Congregations"
             },
             {
               "level": 4,
-              "text": "2. 农村信徒的被遗忘"
+              "text": "2. The Forgotten Rural Believers"
             },
             {
               "level": 4,
-              "text": "3. 城市知识阶层的消费式信仰"
+              "text": "3. Consumer Faith of the Urban Educated Class"
             },
             {
               "level": 4,
-              "text": "4. 制度化危机的深层根源"
+              "text": "4. The Deep Roots of the Institutional Crisis"
             },
             {
               "level": 3,
-              "text": "本章小结：呼唤深层的本体论革命"
+              "text": "Chapter Summary: A Call for Deep Ontological Revolution"
             }
           ],
           "scriptures": [
-            "使徒行传 20:20",
-            "使徒行传 2:46"
+            "Acts 20:20",
+            "Acts 2:46"
           ],
           "keyTerms": [
-            "释放"
+            "liberation"
           ],
           "questions": {
             "guided": [
-              "本章列举了三大核心误解：空间迷思（把教会等同于地点）、权宜论陷阱（把家教会视为逼迫下的退而求其次）、进化论傲慢（把机构化当作教会的\"成熟\"）。请用自己的话逐一解释这三种误解的核心错误分别是什么，以及作者为何称它们为\"本体论层面的混淆\"——错把\"形式\"当成了\"本体\"？",
-              "针对\"权宜论陷阱\"，作者引用了使徒行传 2:46 和 20:20 两段经文。这两段经文如何支持\"家教会是主动的神学选择\"这一论断？作者区分了\"A 计划\"与\"B 计划\"——请用一句话说明这两者在神学本质上的根本区别。",
-              "本章描述了\"殿宇情结\"导致的第一重后果：教会的资源焦点从\"栽培门徒\"滑向\"维持礼拜\"。作者举出了哪些具体证据（包括西方数据与中国观察）来支持这一论断？他如何处理\"这些数据仅反映西方处境\"的质疑？",
-              "作者论证\"讲台-坐席\"的空间安排并非中性，而是\"一种无声的神学宣告\"。他援引了哪两位学者的研究来追溯这一安排的历史根源？这种空间结构具体制造了什么结构性后果？",
-              "本章引用希伯来书 10:24-25 来论证消费主义教会与圣经的根本冲突。请仔细阅读这段经文，找出作者强调的三个细节，并解释这三个细节为何共同指向\"聚会是多向生命互动\"而非\"单向信息传递\"？",
-              "本章结尾将\"殿宇情结、圣职阶级、消费主义灵性\"分别对应\"Oikos 迷失、Oikonomia扭曲、Koinonia 枯竭\"。请用自己的话解释这三重对应关系——为什么殿宇情结首先导致的是 Oikos 的迷失，而非其他两者的缺失？"
+              "This chapter lists three core misunderstandings: the spatial myth (equating the church with a location), the expediency trap (regarding the house church as a fallback under persecution), and evolutionary arrogance (treating institutionalization as the church's \"maturity\"). In your own words, explain one by one what the core error of each of these misunderstandings is, and why the author calls them \"confusions at the level of ontology\"—mistaking \"form\" for \"substance\"?",
+              "On the \"expediency trap,\" the author cites two passages of Scripture: Acts 2:46 and 20:20. How do these two passages support the claim that \"the house church is an active theological choice\"? The author distinguishes \"Plan A\" from \"Plan B\"—in one sentence, state the fundamental difference between the two in theological essence.",
+              "This chapter describes the first consequence caused by \"the temple complex\": the church's focus of resources slides from \"making disciples\" to \"maintaining worship.\" What specific evidence (including Western data and Chinese observations) does the author give to support this claim? How does he handle the objection that \"these data only reflect the Western context\"?",
+              "The author argues that the \"pulpit-and-pews\" spatial arrangement is not neutral but \"a silent theological declaration.\" Which two scholars' research does he draw on to trace the historical roots of this arrangement? What structural consequences does this spatial structure specifically produce?",
+              "This chapter cites Hebrews 10:24-25 to argue the fundamental conflict between the consumerist church and Scripture. Read this passage carefully, find the three details the author emphasizes, and explain why these three details together point to \"a gathering as multidirectional life interaction\" rather than \"one-way information transmission\"?",
+              "At the end of this chapter, \"the temple complex, the clerical hierarchy, and consumerist spirituality\" are matched respectively with \"the loss of Oikos, the distortion of Oikonomia, and the drying up of Koinonia.\" In your own words, explain this threefold correspondence—why does the temple complex first of all lead to the loss of Oikos, rather than to the absence of the other two?"
             ],
             "exploratory": [
-              "（经验对照）在你亲身经历的教会环境中，这三种误解哪一种最根深蒂固、最难被触动？请举一个具体的场景或对话为例，说明这种误解是如何在日常信仰生活中不声不响地运作的。",
-              "（场景推演）想象你所在的城市教会因外部压力被迫分散，各小组开始在成员家中聚会。三个月后，带领者在讨论中说：\"等局势稳定了，我们还是要找地方重新集中，这样更有影响力。\"请从本章的论证出发，推演：如果这种心态持续主导，接下来的聚会生态可能发生哪些可预见的变化？哪些机会窗口会在这三个月内悄悄关上？",
-              "（后果分析）本章指出，当教会把\"维持礼拜机器\"列为第一优先，真正的门徒倍增就会被结构性地边缘化——即使讲台上的人诚心宣讲使命。请权衡两种选择的长远代价：（甲）维持现有的大型聚会结构，同时持续呼吁会众\"更有使命心\"；（乙）主动缩减机构规模，将资源重新配置给小型、有机的 Oikos 网络。每种选择在十年维度上可能产生什么结果？",
-              "（立场回应）有人反驳说：\"大型教会同样能造就门徒——许多历史复兴运动都发生在大型聚会中，怎么能说'大堂结构'本身就是问题？\"请根据本章的论证，具体指出这一反驳忽略了哪个关键区分，作者会如何回应。",
-              "（后果分析）本章指出消费主义是聚会结构的必然产物，而非个人灵命软弱的偶然结果。如果这是结构问题而非道德问题，那么在没有结构改变的前提下，\"呼吁信徒要更有委身心\"的讲道方式能够产生持久效果吗？你在教会中见过这类努力奏效或落空的案例吗？",
-              "（立场回应）一位忠心的大堂会牧者读了这一章后说：\"我明白了问题所在，但改变结构太难、代价太大。我能做的是让讲道更有能力，更激励会众参与。\"请从本章最后关于\"本体论革命\"的论断出发，评估这位牧者的回应：他提出的\"解决方案\"是否碰触了病根？你会如何回应他？"
+              "(Experiential contrast) In the church environments you have personally experienced, which of these three misunderstandings is the most deeply entrenched and the hardest to unsettle? Give a specific scene or conversation as an example, and explain how this misunderstanding operates quietly within everyday faith life.",
+              "(Scenario projection) Imagine that the urban church you belong to is forced to scatter due to external pressure, and the small groups begin meeting in members' homes. Three months later, a facilitator says during a discussion: \"Once the situation stabilizes, we should still find a place to gather centrally again—that way we will have more influence.\" Based on this chapter's argument, project what follows: if this mindset continues to dominate, what foreseeable changes may occur in the gathering ecology? Which windows of opportunity will quietly close during those three months?",
+              "(Consequence analysis) This chapter points out that when a church makes \"maintaining the worship machine\" its first priority, genuine disciple multiplication is structurally marginalized—even if the one at the pulpit sincerely proclaims mission. Weigh the long-term costs of two options: (A) maintain the existing large-gathering structure while continuing to urge the congregation to \"have more of a missionary heart\"; (B) actively shrink the institutional scale and reallocate resources to small, organic Oikos networks. Over a ten-year horizon, what results might each option produce?",
+              "(Stance response) Someone objects: \"Large churches can also make disciples—many historical revival movements arose in large gatherings. How can you say the 'large-auditorium structure' itself is the problem?\" Based on this chapter's argument, point out specifically which key distinction this objection overlooks, and how the author would respond.",
+              "(Consequence analysis) This chapter points out that consumerism is the inevitable product of the gathering structure, not the accidental result of individual spiritual weakness. If this is a structural problem rather than a moral one, then, in the absence of structural change, can a preaching approach that \"calls believers to greater commitment\" produce lasting results? Have you seen cases in the church where such efforts worked or fell flat?",
+              "(Stance response) After reading this chapter, a faithful pastor of a large-auditorium church says: \"I understand the problem, but changing the structure is too hard and the cost is too great. What I can do is make my preaching more powerful and inspire the congregation to participate more.\" Based on the chapter's concluding claim about the \"ontological revolution,\" evaluate this pastor's response: does the \"solution\" he proposes touch the root of the disease? How would you respond to him?"
             ],
             "practical": []
           }
@@ -238,386 +238,386 @@ window.COURSEWARE_DATA = Object.freeze({
       ]
     },
     {
-      "title": "第二部 本体与根基",
+      "title": "Part 2: Ontology and Foundation",
       "chapters": [
         {
           "id": "chapter02",
-          "title": "第二章 寻找蓝图",
-          "kicker": "第二部 本体与根基",
+          "title": "Chapter 2: Searching for the Blueprint",
+          "kicker": "Part 2: Ontology and Foundation",
           "href": "../book2/chapter02.html",
-          "summary": "本章以出埃及记 25:40 \"要谨慎，作各样的物件，都要照着在山上指示你的样式\"为全书的解释学钥匙，论证教会的建造必须忠实于上帝的启示而不是人的发明。作者追溯\"样式\"从旧约物质层面（砖石尺寸、器皿形状）演变到新约生命与关系层面（Oikos、Koinonia、Oikonomia）的历史轨迹，指出这种演变是升华而非放弃。本章的核心方法论贡献是提出\"三层判断标准\"——显式教导的权威、反复性与普遍性的指向、救赎历史的整体轨迹——作为从圣经描述推导规范性主张的可验证框架。本章同时批判了现代教会\"范式分裂\"的症结：教义在新约里，结构却在旧约乃至异教文化里——以单人讲员制为例说明\"补充\"如何实质上\"废除\"了圣经的命令。",
+          "summary": "This chapter takes Exodus 25:40—\"See that you make them after the pattern shown to you on the mountain\"—as the hermeneutical key of the whole book, arguing that the building of the church must be faithful to God's revelation rather than to human invention. The author traces the historical trajectory of \"the pattern,\" which evolves from the material dimension of the Old Testament (the dimensions of stone and brick, the shapes of the vessels) to the dimension of life and relationship in the New Testament (Oikos, Koinonia, Oikonomia), arguing that this evolution is an elevation, not an abandonment. The chapter's core methodological contribution is its proposal of a \"threefold test\"—the authority of explicit teaching, the signals of repetition and universality, and the overall trajectory of redemptive history—as a verifiable framework for deriving normative claims from biblical descriptions. The chapter also exposes the crux of the \"paradigm split\" in the modern church: doctrine comes from the New Testament, while structure comes from the Old Testament, even from pagan Greco-Roman culture—using the single-preacher model to show how \"supplementing\" can in effect \"abolish\" a biblical command.",
           "outline": [
             {
               "level": 3,
-              "text": "一、神学原则：从\"影儿\"到\"实体\"的蓝图演变"
+              "text": "I. Theological Principle: The Evolution of the Blueprint from Shadow to Substance"
             },
             {
               "level": 4,
-              "text": "1. 旧约的样式：物质的影儿与预表"
+              "text": "1. The Old Testament Pattern: Material Shadows and Types"
             },
             {
               "level": 4,
-              "text": "2. 新约的样式：从砖石转向活石"
+              "text": "2. The New Testament Pattern: From Bricks to Living Stones"
             },
             {
               "level": 3,
-              "text": "二、规范性判断的标准：如何从描述推导规范"
+              "text": "II. Standards for Normative Judgment: How to Derive Norms from Descriptions"
             },
             {
               "level": 4,
-              "text": "1. 描述性叙述与规范性主张的区分"
+              "text": "1. Distinguishing Descriptive Narrative from Normative Claim"
             },
             {
               "level": 4,
-              "text": "2. 第一层：显式教导优先于隐式事例"
+              "text": "2. Level One: Explicit Teaching Takes Priority over Implicit Examples"
             },
             {
               "level": 4,
-              "text": "3. 第二层：反复性与普遍性指向规范"
+              "text": "3. Level Two: Repetition and Universality Point to Norms"
             },
             {
               "level": 4,
-              "text": "4. 第三层：终末论与救赎历史的轨迹"
+              "text": "4. Level Three: The Trajectory of Eschatology and Redemptive History"
             },
             {
               "level": 4,
-              "text": "5. 三层标准的综合应用：几个关键案例"
+              "text": "5. Comprehensive Application of the Three Levels: Key Case Studies"
             },
             {
               "level": 3,
-              "text": "三、范式的冲突：系统神学与圣经神学的视角差异"
+              "text": "III. Paradigm Conflict: Systematic Theology vs. Biblical Theology"
             },
             {
               "level": 3,
-              "text": "四、现代教会的盲点：对\"殿宇情结\"的视而不见"
+              "text": "IV. The Blind Spots of the Modern Church: Invisibility of the Temple Complex"
             },
             {
               "level": 4,
-              "text": "1. 异教形式的悄然混入"
+              "text": "1. The Silent Infiltration of Pagan Forms"
             },
             {
               "level": 4,
-              "text": "2. 混合主义的幽灵"
+              "text": "2. The Ghost of Syncretism"
             },
             {
               "level": 4,
-              "text": "3. 宗教改革的局限：未竟的回归"
+              "text": "3. The Limitation of the Reformation: An Unfinished Return"
             },
             {
               "level": 4,
-              "text": "4. 实用主义的陷阱"
+              "text": "4. The Trap of Pragmatism"
             },
             {
               "level": 4,
-              "text": "5. 检验传统的终极试石：\"补充\"还是\"废掉\"？"
+              "text": "5. The Ultimate Touchstone for Tradition: \"Supplement\" or \"Supplant\"?"
             },
             {
               "level": 4,
-              "text": "6. 唯独圣经的彻底应用：从\"证明\"到\"纠正\""
+              "text": "6. The Thorough Application of Sola Scriptura: From Proof-Texting to Correction"
             },
             {
               "level": 4,
-              "text": "7. 更深层的盲点：主流教会论对 Oikos、Koinonia、Oikonomia的结构性压制"
+              "text": "7. The Deeper Blind Spot: Structural Suppression of Oikos, Koinonia, and Oikonomia"
             },
             {
               "level": 3,
-              "text": "本章小结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [],
           "keyTerms": [
-            "综合判断",
-            "有资格",
-            "极其详尽",
-            "预表",
-            "释经透明度承诺",
-            "描述性叙述",
-            "规范性主张",
-            "系统神学",
-            "圣经神学",
-            "混合主义",
-            "取代性",
-            "形式即信息"
+            "comprehensive judgment",
+            "presumed qualification",
+            "exhaustive detail",
+            "type",
+            "pledge of hermeneutical transparency",
+            "descriptive statements",
+            "normative claims",
+            "systematic theology",
+            "biblical theology",
+            "syncretism",
+            "displacement",
+            "the form is the message"
           ],
           "questions": {
             "guided": [
-              "本章论证\"山上指示的样式\"从旧约到新约发生了根本性的升华：从物质的砖石尺寸，转向生命与关系的维度（Oikos、Koinonia、Oikonomia）。作者为什么说这种转变不是\"放弃了样式\"，而是\"升华了样式\"？他认为新约的样式反而对信徒提出了\"更高\"的要求——请解释这一论断。",
-              "本章指出现代教会存在一种\"范式分裂\"：教义在新约，结构却在旧约乃至希腊罗马的异教文化。作者列举了哪三种具体的结构形式，分别指出它们各自的异教起源是什么？",
-              "本章提出区分\"描述性陈述\"（记录初代教会怎么做）和\"规范性主张\"（主张所有时代应当怎么做）是严肃释经的第一步。请用自己的话举一个具体例子，说明一个\"描述性陈述\"如何可以正当地上升为\"规范性主张\"，又如何可能被误用为规范性主张。",
-              "本章提出三层判断标准。请逐一说明这三层标准的核心内容，并用\"单一讲员制\"这一案例演示这三层标准如何一同指向\"单一讲员制不具有规范性\"这一结论。"
+              "This chapter argues that \"the pattern shown on the mountain\" underwent a fundamental elevation from the Old Testament to the New Testament: from the material dimensions of stone and brick, it shifted to the dimension of life and relationship (Oikos, Koinonia, Oikonomia). Why does the author say that this shift is not \"abandoning the pattern\" but \"elevating the pattern\"? He believes that the New Testament pattern actually places \"higher\" demands on believers—please explain this claim.",
+              "This chapter points out that the modern church suffers from a \"paradigm split\": doctrine comes from the New Testament, while structure comes from the Old Testament, even from pagan Greco-Roman culture. What three concrete structural forms does the author enumerate, and what does he identify as the pagan origin of each?",
+              "This chapter argues that distinguishing \"descriptive statements\" (recording what the early church did) from \"normative claims\" (claiming what should be done in every age) is the first step of serious exegesis. In your own words, give a concrete example of how a \"descriptive statement\" can legitimately rise to a \"normative claim,\" and also how it might be misused as a normative claim.",
+              "This chapter proposes a threefold test. Explain one by one the core content of each of these three levels, and use the case of the \"single-preacher model\" to demonstrate how the three levels together point to the conclusion that \"the single-preacher model is not normative.\""
             ],
             "exploratory": [
-              "（经验对照）在你的信仰成长过程中，你所接触的教会有没有某种\"当然如此\"的聚会形式或治理方式？你是否曾经认真地用圣经来检验过它的根据？如果进行这样的检验，你觉得结果会是什么？",
-              "（立场回应）有人说：\"宗教改革已经把圣经的权威归还给了教会，我们今天所处的新教传统本质上是忠于圣经的。\"根据本章对宗教改革局限性的分析，请指出这一观点忽略了哪个关键区分，作者会如何回应？",
-              "（场景推演）假设一位牧者在读完本章之后，决定用\"三层判断标准\"检验自己教会目前的圣餐实践——每月一次、象征性的饼杯仪式。请推演：三层标准中哪一层可能最有说服力地挑战这种实践？应用这个标准的过程中，他可能遇到哪些来自会众的阻力？",
-              "（后果分析）本章警告\"最危险的传统是那些具有置换功能的传统\"——它们名义上补充、实质上废除了圣经的命令。请从你所知道的教会实践中举出一个可能属于这类传统的例子，并分析它的\"置换功能\"在实际运作中是如何不声不响地发生的。"
+              "(Reflecting on experience) In your journey of faith, has the church you encountered had some form of gathering or governance that felt \"obviously so\"? Have you ever seriously tested its scriptural basis with the Bible? If you were to run such a test, what result do you think it would yield?",
+              "(Responding to a position) Some say: \"The Reformation has already returned the authority of Scripture to the church; the Protestant tradition in which we live today is essentially faithful to the Bible.\" Based on this chapter's analysis of the Reformation's limitations, point out which key distinction this view overlooks, and how would the author respond?",
+              "(Scenario exercise) Suppose a pastor, after reading this chapter, decides to use the \"threefold test\" to examine his church's current practice of the Lord's Supper—once a month, a symbolic ritual of bread and cup. Walk through it: which level of the threefold test would most plausibly challenge this practice? As he applies the test, what resistance from the congregation might he encounter?",
+              "(Analyzing consequences) This chapter warns that \"the most dangerous traditions are those with a displacement function\"—traditions that nominally supplement, but in effect abolish, biblical commands. Give an example from the church practices you know of that might belong to this category, and analyze how its \"displacement function\" quietly operates in practice."
             ],
             "practical": []
           }
         },
         {
           "id": "chapter03",
-          "title": "第三章 上帝的计划与使命",
-          "kicker": "第二部 本体与根基",
+          "title": "Chapter 3: God's Plan and Mission",
+          "kicker": "Part 2: Ontology and Foundation",
           "href": "../book2/chapter03.html",
-          "summary": "本章从圣经神学（Biblical Theology）的角度颠覆了当代福音派流行的\"救赎中心主义\"，论证上帝从未有过两个计划：救赎是为了恢复创世之初的国度计划，而非取代它。创世记 1:28 \"生养众多、遍满地面、治理这地\"是上帝最原初的国度使命，马太福音 28:19 的\"大使命\"是这一使命在属灵层面的升级版。作者借助宣教学家纽比真和博许的论述，论证宣教不是教会\"做的一件事\"，而是教会存在的本质；并援引考古学家斯奈德的证据，说明初代教会在君士坦丁之前整整三个世纪主动选择家庭而非殿宇，正是顺应了上帝计划的方向。启示录 21:22\"未见城内有殿\"是终局的神学宣告：家才是上帝居所的终极形态，殿不过是中途的脚手架。",
+          "summary": "From the standpoint of biblical theology, this chapter overturns the \"salvation-centeredness\" popular in contemporary evangelicalism, arguing that God has never had two plans: redemption exists to restore the Kingdom plan of creation, not to replace it. Genesis 1:28—\"Be fruitful and multiply, fill the earth and subdue it\"—is God's most original Kingdom mission, and the Great Commission of Matthew 28:19 is the spiritual upgrade of that same mission. Drawing on the missiologists Newbigin and Bosch, the author argues that mission is not \"one thing the church does,\" but the very essence of the church's existence; and citing the archaeologist Snyder's evidence, he shows that the early church's deliberate choice of households rather than temples for three full centuries before Constantine was itself moving in the direction of God's plan. Revelation 21:22—\"I saw no temple in the city\"—is the end-times theological declaration: the household is the ultimate form of God's dwelling place, and the temple is nothing more than scaffolding along the way.",
           "outline": [
             {
               "level": 3,
-              "text": "一、独一计划：建立国度"
+              "text": "I. The One Plan: Establishing the Kingdom"
             },
             {
               "level": 4,
-              "text": "1. 创造使命：一切使命的根基"
+              "text": "1. The Creation Mandate: The Foundation of All Mission"
             },
             {
               "level": 4,
-              "text": "2. 救赎的定位：对创造使命的恢复与成全"
+              "text": "2. The Position of Redemption: Restoration and Fulfillment of the Creation Mandate"
             },
             {
               "level": 3,
-              "text": "二、使命共同体的本质"
+              "text": "II. The Nature of the Missional Community"
             },
             {
               "level": 4,
-              "text": "1. 生命共同体：神家里的亲人"
+              "text": "1. The Life Community: Family in God's Household"
             },
             {
               "level": 4,
-              "text": "2. 使命共同体：为世界而存在的群体"
+              "text": "2. The Missional Community: A People for the World"
             },
             {
               "level": 3,
-              "text": "三、Oikos：全地计划的核心策略原型"
+              "text": "III. Oikos: The Core Strategy Prototype for the Whole-Earth Plan"
             },
             {
               "level": 4,
-              "text": "1. 核心策略：以微观胜宏观"
+              "text": "1. Core Strategy: Micro over Macro"
             },
             {
               "level": 4,
-              "text": "2. 终局的启示：非场所性的同在"
+              "text": "2. The Revelation of the End: Non-Locality of Presence"
             },
             {
               "level": 3,
-              "text": "本章小结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [],
           "keyTerms": [
             "Oikonomia",
-            "创造",
-            "救赎",
-            "国度扩张",
-            "经纶",
-            "盟约关系",
-            "互渗互存",
-            "家庭",
-            "有意识地选择",
-            "非场所性"
+            "creation",
+            "redemption",
+            "Kingdom expansion",
+            "divine arrangement",
+            "covenant relationship",
+            "mutual indwelling (perichoresis)",
+            "household",
+            "conscious choice",
+            "independence from place"
           ],
           "questions": {
             "guided": [
-              "本章批判了当代福音派流行的\"个人救赎中心主义\"。作者说这一神学视角\"并不是错误的，但是严重不完整的\"。请解释：它包含了哪些圣经的真实成分，又在哪里截断了圣经的完整叙事，导致了哪些具体的神学后果？",
-              "本章论证创世记 1:28 的创造使命与马太福音 28:19 的大使命在结构上高度对应。请列出作者所指出的三组对应关系，并解释为什么作者认为这两段命令\"不是两个不相关的指令，而是同一个使命在两个不同阶段的两次发布\"。",
-              "本章论证\"家\"（Oikos）是上帝为实现\"遍满地面\"的国度计划所选择的核心载体。作者为什么说只有家才具备\"生养\"和\"遍满\"这两种能力，而机构和帝国都做不到？他用了哪些圣经和历史证据来支持这一论断？",
-              "本章援引考古学家斯奈德的研究，指出初代教会在君士坦丁之前三百年主动选择家庭而非专门建筑。作者认为这一历史事实具有神学意义——请解释他的论证逻辑：为什么三百年的坚持可以排除\"被迫\"的解释？这对今天的教会有何启示？"
+              "This chapter critiques the \"individual salvation-centeredness\" popular in contemporary evangelicalism. The author says this theological perspective \"is not wrong, but it is seriously incomplete.\" Explain: what genuine biblical elements does it contain, where does it truncate the full biblical narrative, and what specific theological consequences result from this?",
+              "This chapter argues that the creation mandate of Genesis 1:28 and the Great Commission of Matthew 28:19 correspond closely in structure. List the three pairs of correspondences the author identifies, and explain why he regards these two commands as \"not two unrelated instructions, but two proclamations of the same mission at two different stages.\"",
+              "This chapter argues that \"the household\" (Oikos) is the core vehicle God chose for accomplishing the Kingdom plan of \"filling the earth.\" Why does the author say that only the household possesses both capacities—to \"be fruitful\" and to \"fill the earth\"—capacities that neither institutions nor empires can achieve? What biblical and historical evidence does he use to support this claim?",
+              "This chapter cites the archaeologist Snyder's research, pointing out that for three hundred years before Constantine, the early church deliberately chose households rather than dedicated buildings. The author believes this historical fact carries theological significance—explain his argument: why does three hundred years of persistence rule out the \"coerced\" explanation? What does this mean for the church today?"
             ],
             "exploratory": [
-              "（经验对照）本章描述了两种典型的中国式信仰文化：一是把教会视为\"灵魂救生艇\"的被动等候模式，二是\"专心敬拜、遵守诫命、等候永生\"的内向型虔诚主义。在你成长的信仰环境中，哪种倾向更普遍？这种倾向如何影响了你对\"做一个好基督徒\"的定义？",
-              "（立场回应）有人反驳说：\"专注于个人得救和生命成圣本身就是教会最重要的使命，其他一切都是后来的事。\"根据本章对以弗所书 1:10 和创世记 1:28 的解读，作者会如何回应这种立场？你个人如何判断这两种视角之间的张力？",
-              "（场景推演）假设你所在城市的一间大型教会决定在未来五年内，将所有小组的定位从\"维系关系的内部聚会\"升级为\"向周边社区渗透的国度前哨站\"。请推演：这一转型需要改变哪些结构性安排？会遇到哪些来自成员的心态阻力？什么样的先导性改变最有可能打开局面？",
-              "（后果分析）本章末尾说，家教会最核心的战略优势是\"非场所性\"——不依赖特定建筑或专职人员。请从长远角度权衡：这一优势在哪些处境下最能发挥；在哪些处境或成长阶段，这一优势可能变成一种挑战或风险？"
+              "(Reflecting on experience) This chapter describes two typical Chinese faith cultures: one is a passive waiting mode that treats the church as a \"lifeboat for souls\"; the other is an inward-looking piety of \"devoted worship, keeping the commandments, and waiting for eternal life.\" In the faith environment where you grew up, which tendency is more common? How has this tendency shaped your definition of \"being a good Christian\"?",
+              "(Responding to a position) Someone objects: \"Focusing on personal salvation and the sanctification of life is itself the church's most important mission; everything else comes later.\" Based on this chapter's reading of Ephesians 1:10 and Genesis 1:28, how would the author respond to this position? And how do you personally judge the tension between these two perspectives?",
+              "(Scenario exercise) Suppose a large church in your city decides that within the next five years it will upgrade the positioning of all its small groups from \"internal gatherings that maintain relationships\" to \"Kingdom outposts that infiltrate the surrounding communities.\" Walk through it: what structural arrangements would this transition need to change? What mental resistance from members would it encounter? What kind of pioneering change would be most likely to open up the situation?",
+              "(Analyzing consequences) The chapter concludes by saying that the house church's most central strategic advantage is \"placelessness\"—it does not depend on specific buildings or dedicated staff. Weigh this from a long-term perspective: in which situations does this advantage shine the most? In which situations or growth stages might this advantage become a challenge or a risk?"
             ],
             "practical": []
           }
         },
         {
           "id": "chapter04",
-          "title": "第四章 神圣的原型：Oikos",
-          "kicker": "第二部 本体与根基",
+          "title": "Chapter 4: The Sacred Prototype: Oikos",
+          "kicker": "Part 2: Ontology and Foundation",
           "href": "../book2/chapter04.html",
-          "summary": "本章从四个维度论证\"Oikos 不是上帝国度的众多可选方案之一，而是上帝国度治理的原始单元\"。第一，Oikos 在时间上先于一切宗教建制，上帝对亚伯拉罕的拣选明确以 Oikos 为单位（创 18:19）；耶稣将家从血缘限制中解放，升级为可无限扩展的属灵盟约家庭。第二，从申命记 6 章的家庭门训原型，到但以理在巴比伦中的生存力，到提摩太链条中罗以与友尼基的代际传承，再到耶稣\"常与门徒同在\"的流动 Oikos——门训的核心机制从来是共同生活而非课程体系。第三，两种扩展逻辑的对比：以礼拜堂为基地的\"加法积累\"（依赖稀缺资源、无法自我繁殖）对比以属灵家庭为本位的\"乘法繁殖\"（细胞分裂式、不依赖稀缺资源）。第四，\"海星与蜘蛛\"及\"大象与兔子\"两组比喻揭示去中心化结构在逼迫中的坚韧优势：每一个 Oikos 携带完整的国度 DNA，因此\"不可被摧毁\"。",
+          "summary": "This chapter argues from four dimensions that \"Oikos is not one of the many options available to the Kingdom of God, but the original unit of Kingdom governance.\" First, Oikos precedes all religious institutions in time: God's election of Abraham was explicitly Oikos-based (Gen 18:19); Jesus liberated the family from the limits of bloodline and elevated it into a spiritual covenant family that can expand without limit. Second, from the family discipleship prototype of Deuteronomy 6, to Daniel's viability in Babylon, to the intergenerational transmission of Lois and Eunice in the Timothy chain, to Jesus' mobile Oikos of \"constantly being with his disciples\" — the core mechanism of discipleship has always been shared life, not a curriculum system. Third, the contrast of two expansion logics: \"addition accumulation\" based at the meeting hall (dependent on scarce resources, unable to reproduce itself) versus \"multiplication reproduction\" centered on the spiritual family (cell-division-like, independent of scarce resources). Fourth, the two sets of metaphors — \"the starfish and the spider\" and \"the elephant and the rabbit\" — reveal the resilience advantage of decentralized structures under persecution: every Oikos carries the complete DNA of the Kingdom, and is therefore \"indestructible.\"",
           "outline": [
             {
               "level": 3,
-              "text": "一、创造使命与 Oikos 的策略地位"
+              "text": "I. The Creation Mandate and the Strategic Position of Oikos"
             },
             {
               "level": 4,
-              "text": "1. 原始单元的先在性:Oikos 在一切宗教建制之前"
+              "text": "1. The Priority of the Original Unit: Oikos Before All Religious Institutions"
             },
             {
               "level": 4,
-              "text": "2. 耶稣的革新:从血缘家庭到属灵盟约家庭"
+              "text": "2. Jesus' Innovation: From Bloodline Family to Spiritual Covenant Family"
             },
             {
               "level": 3,
-              "text": "二、门训倍增:从家庭传承到国度倍增"
+              "text": "II. Disciple Multiplication: From Household Inheritance to Kingdom Multiplication"
             },
             {
               "level": 4,
-              "text": "1. 原型:申命记 6 章的家庭门训"
+              "text": "1. The Prototype: Household Discipleship in Deuteronomy 6"
             },
             {
               "level": 4,
-              "text": "2. 两个见证:但以理的生存力与提摩太的传承链"
+              "text": "2. Two Witnesses: Daniel's Survivability and Timothy's Chain of Transmission"
             },
             {
               "level": 4,
-              "text": "3. 升级:耶稣的属灵家庭化门训"
+              "text": "3. The Upgrade: Jesus' Spiritual Family Discipleship"
             },
             {
               "level": 4,
-              "text": "4. 实践的回归:重掌教育的主权"
+              "text": "4. Returning to Practice: Reclaiming the Authority of Education"
             },
             {
               "level": 3,
-              "text": "三、扩展的两种逻辑:礼拜堂模式对属灵家庭模式"
+              "text": "III. Two Logics of Expansion: Chapel Model vs. Spiritual Family Model"
             },
             {
               "level": 4,
-              "text": "1. 以\"礼拜堂\"为基地的扩展:加法的逻辑"
+              "text": "1. Chapel-Based Expansion: The Logic of Addition"
             },
             {
               "level": 4,
-              "text": "2. 以\"属灵家庭\"为本位的繁殖:乘法的逻辑"
+              "text": "2. Oikos-Based Reproduction: The Logic of Multiplication"
             },
             {
               "level": 3,
-              "text": "四、坚韧性的战略优势:从蜘蛛到海星,从大象到兔子"
+              "text": "IV. The Strategic Advantage of Resilience: From Spider to Starfish, From Elephant to Rabbit"
             },
             {
               "level": 4,
-              "text": "1. 蜘蛛与海星:两种生物,两种命运"
+              "text": "1. Spider and Starfish: Two Creatures, Two Fates"
             },
             {
               "level": 4,
-              "text": "2. 大象与兔子:嵌入式渗透的生存智慧"
+              "text": "2. Elephant and Rabbit: The Survival Wisdom of Embedded Penetration"
             },
             {
               "level": 3,
-              "text": "本章小结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [
-            "使徒行传 2:46"
+            "Acts 2:46"
           ],
           "keyTerms": [
             "Oikos",
-            "国度扩张法则",
-            "属灵盟约家庭",
-            "普世化延展",
-            "家庭",
-            "外部建制",
-            "家庭学概念"
+            "law of Kingdom expansion",
+            "spiritual covenant family",
+            "universal extension",
+            "household",
+            "external institutions",
+            "household concept"
           ],
           "questions": {
             "guided": [
-              "本章论证 Oikos 在\"时间上先于一切宗教建制\"。请从以下三个角度分别解释这一论断：（甲）从创世记对人类起源的叙述来看；（乙）从上帝对亚伯拉罕的拣选目的（创 18:19）来看；（丙）从旧约圣殿自身被命名为\"万民祷告的家\"来看。",
-              "本章指出耶稣对\"家\"进行了一次彻底的重新定义——从血缘家庭升级为属灵盟约家庭。请解释这次升级的关键转折点是什么（参可 3:34-35），以及这次升级在神学上带来了什么实质性的突破。",
-              "本章区分了两种扩展逻辑的核心差异。请从以下三个层面分别解释\"礼拜堂模式（加法）\"与\"属灵家庭模式（乘法）\"的根本区别：（甲）它们各自依赖的核心资源是什么？（乙）它们各自的\"基础单元\"是什么，为什么这个差别决定了增长的方式？（丙）在漫长的时间尺度上，它们各自面临什么结构性瓶颈？",
-              "本章用第二章的三层判断标准对礼拜堂模式和属灵家庭模式各自进行了检验，得出了截然相反的结论。请分别列出两种模式在这三层标准上所得到的判断，并解释为什么三层标准在这里\"完全汇合\"到同一个结论。",
-              "本章用\"蜘蛛与海星\"的比喻描述机构化教会与 Oikos 网络在结构韧性上的本质差别。请解释：蜘蛛的\"致命弱点\"具体在哪里？海星的\"全息繁衍\"机制是如何运作的？将这一比喻应用到教会处境中，\"切断海星一条腿\"对应的是什么现实场景？",
-              "本章还提出了\"大象与兔子\"的对比。请解释大象的两重弱点（显眼性和低繁殖速度），以及兔子的两重优势（隐秘性和快速繁殖），并说明这一比喻与\"面酵\"（太 13:33）的比喻有何内在联系。"
+              "This chapter argues that Oikos \"precedes all religious institutions in time.\" Please explain this claim from the following three angles: (a) from the Genesis account of human origins; (b) from the purpose of God's election of Abraham (Gen 18:19); (c) from the fact that the Old Testament temple itself was named \"a house of prayer for all peoples.\"",
+              "This chapter points out that Jesus carried out a thorough redefinition of \"family\" — upgrading it from a family of blood into a family of spiritual covenant. Please explain what the key turning point of this upgrade was (see Mark 3:34-35), and what substantive theological breakthrough this upgrade brought about.",
+              "This chapter distinguishes the core differences between the two expansion logics. Please explain, on three levels, the fundamental difference between the \"meeting-hall model (addition)\" and the \"spiritual family model (multiplication)\": (a) What core resource does each depend on? (b) What is the \"basic unit\" of each, and why does this difference determine the mode of growth? (c) Over a long timescale, what structural bottleneck does each face?",
+              "This chapter uses the three-level criterion from Chapter 2 to test the meeting-hall model and the spiritual family model respectively, arriving at diametrically opposite conclusions. Please list the verdict each model receives on the three levels of the criterion, and explain why the three levels here \"fully converge\" on the same conclusion.",
+              "This chapter uses the \"spider and starfish\" metaphor to describe the essential difference in structural resilience between the institutional church and the Oikos network. Please explain: where exactly is the spider's \"fatal weakness\"? How does the starfish's \"holographic reproduction\" mechanism operate? When this metaphor is applied to the church situation, what real-world scenario corresponds to \"cutting off one of the starfish's legs\"?",
+              "This chapter also raises the contrast between \"the elephant and the rabbit.\" Please explain the elephant's two weaknesses (conspicuousness and slow reproduction) and the rabbit's two advantages (concealment and rapid reproduction), and explain what intrinsic connection this metaphor has with the parable of \"leaven\" (Matt 13:33)."
             ],
             "exploratory": [
-              "（经验对照）本章论证申命记 6 章的\"坐在家里、行在路上、躺下、起来\"是信仰传承的首要场景。在你自己的信仰成长历史中，哪些最深刻的属灵影响是来自家庭/属灵父母的生活榜样，哪些是来自课堂式的教导？两者的比例如何？这对你理解门训的本质有什么启示？",
-              "（立场回应）有人说：\"但以理的生存力是特殊的个人恩赐，不能作为普遍性的门训原则；而且现代基督徒父母的信仰程度参差不齐，把门训责任主要交给家庭是不切实际的。\"请根据本章的论证，逐一回应这两个质疑。",
-              "（场景推演）假设一间拥有三百名会众的城市教会，决定用五年时间逐步将自己重组为一个由十五至二十个 Oikos 构成的网络，而不再维持单一聚会点。请推演：在第一年、第三年、第五年各自可能出现的最大挑战是什么？哪一年是最关键的转折点？",
-              "（后果分析）本章指出，礼拜堂模式的成本结构最终必然走向\"维持压倒扩张\"。在你所了解的教会处境中，你观察到这种现象发生的最早信号是什么？当一间教会开始优先保护\"机器运转\"而非门徒倍增时，哪些具体的决策模式会率先发生改变？",
-              "（经验对照）本章温和地观察到，某些处境下的属灵群体在最受限制的时期反而呈现出最显著的生命力。你是否在自己的经历或所了解的历史中见过类似的现象？你如何解释这一现象——是单纯的\"逆境出英雄\"，还是与本章所说的结构性因素有关？",
-              "（场景推演）假设你和几位弟兄姐妹正在一个对宗教活动有较多限制的环境中建立一个家庭聚会群体。根据本章\"海星模式\"的论证，你会在最开始的设计上做哪些具体的、可操作的结构性选择，来确保这个群体具备\"海星式\"的坚韧性？"
+              "(Experiential Reflection) This chapter argues that the \"sit in your house, walk by the way, lie down, and rise up\" of Deuteronomy 6 is the primary scene of faith transmission. In your own history of faith formation, which of your deepest spiritual influences came from the living example of family / spiritual parents, and which came from classroom-style teaching? What is the ratio between the two? What insight does this give you into the nature of discipleship?",
+              "(Position Response) Someone says: \"Daniel's viability was a special personal gift and cannot serve as a universal principle of discipleship; moreover, modern Christian parents vary widely in the depth of their faith, so making the family chiefly responsible for discipleship is unrealistic.\" Please respond to these two objections one by one on the basis of this chapter's argument.",
+              "(Scenario Exercise) Suppose a city church with three hundred members decides to spend five years gradually restructuring itself into a network of fifteen to twenty Oikos, and no longer maintains a single meeting point. Please extrapolate: what are the greatest challenges that might appear in the first, third, and fifth years respectively? Which year is the most critical turning point?",
+              "(Consequence Analysis) This chapter points out that the cost structure of the meeting-hall model will inevitably end in \"maintenance overwhelming expansion.\" In the church situations you know, what is the earliest signal you have observed of this phenomenon arising? When a church begins to prioritize protecting \"the operation of the machine\" over the multiplication of disciples, which specific patterns of decision-making change first?",
+              "(Experiential Reflection) This chapter gently observes that spiritual communities in certain situations have displayed their most remarkable vitality precisely during their most restricted periods. Have you seen a similar phenomenon in your own experience or in the history you know? How do you account for it — is it simply that \"adversity produces heroes,\" or is it related to the structural factors this chapter speaks of?",
+              "(Scenario Exercise) Suppose you and several brothers and sisters are establishing a family gathering group in an environment with considerable restrictions on religious activity. Based on this chapter's argument for the \"starfish model,\" what specific, actionable structural choices would you make in the initial design to ensure that this group possesses \"starfish-like\" resilience?"
             ],
             "practical": []
           }
         },
         {
           "id": "chapter05",
-          "title": "第五章 国度社群：Koinonia",
-          "kicker": "第二部 本体与根基",
+          "title": "Chapter 5: The Kingdom Community: Koinonia",
+          "kicker": "Part 2: Ontology and Foundation",
           "href": "../book2/chapter05.html",
-          "summary": "本章论证 Koinonia（生命相交）远不止于\"团契活动\"，而是上帝借以在地上建立完整国度社群的核心机制。作者首先回溯旧约以色列作为\"神治社会\"的整全蓝图：律法涵盖司法（城门口的公开审判）、经济（禧年制度、禁止放贷取利）、社会福利（田角条例）和教育（申命记 6 章的家庭传承）——这些是后事的影儿，实体是基督。新约的 Koinonia 超越旧约律法的外在约束，靠圣灵的内住实现更高标准的生命共有：从使徒行传 4:34\"内中没有一个缺乏的\"（申命记 15:4 应许的终于实体兑现），到保罗募捐所呈现的跨区域宏观生态连结，再到尤利安皇帝被迫承认的\"基督徒替代性社群\"的见证力量。本章以\"微观内循环（Oikos 内部的生命共有）+宏观外循环（属灵生态网络的资源流通）\"的双重结构，描绘了 Koinonia 如何构建一个真正的\"替代性社会\"。",
+          "summary": "This chapter argues that Koinonia (the sharing of life) is far more than a \"fellowship activity\"; it is the core mechanism by which God establishes a complete Kingdom community on earth. The author first traces the integral blueprint of Old Testament Israel as a \"theocratic society\": the law covered justice (public judgment at the city gate), economics (the Jubilee system, the prohibition on lending at interest), social welfare (the gleaning laws) and education (the family transmission of Deuteronomy 6) — \"these are a shadow of the things to come, but the substance belongs to Christ.\" The Koinonia of the New Testament goes beyond the external constraints of the Old Testament law, relying on the indwelling of the Holy Spirit to realize shared life at a higher standard: from Acts 4:34, \"there was not a needy person among them\" (the promise of Deuteronomy 15:4 at last substantively fulfilled), to the cross-regional macro-ecological connection manifested in Paul's collection, to the witnessing power of the \"Christian alternative community\" that the Emperor Julian was compelled to acknowledge. With the dual structure of \"micro inner circulation (the sharing of life within the Oikos) + macro outer circulation (the circulation of resources within the spiritual ecological network),\" this chapter depicts how Koinonia builds a genuine \"alternative society.\"",
           "outline": [
             {
               "level": 3,
-              "text": "一、旧约国度原型的完整性：超越祭司与圣殿"
+              "text": "I. The Completeness of the Old Testament Kingdom Prototype: Beyond Priest and Temple"
             },
             {
               "level": 4,
-              "text": "1. 整全的社会治理蓝图：律法的社会性"
+              "text": "1. The Holistic Social Governance Blueprint: The Sociality of the Law"
             },
             {
               "level": 4,
-              "text": "2. 影儿与实体的关系"
+              "text": "2. The Relationship of Shadow and Substance"
             },
             {
               "level": 3,
-              "text": "二、Koinonia：国度社群的运行系统"
+              "text": "II. Koinonia: The Operating System of the Kingdom Community"
             },
             {
               "level": 4,
-              "text": "1. 从\"社交\"到\"生命共有\""
+              "text": "1. From \"Socializing\" to \"Life-Sharing\""
             },
             {
               "level": 4,
-              "text": "2. 微观的内循环：Oikos 内部的生命共有"
+              "text": "2. The Micro-Inner Cycle: Life-Sharing Within Oikos"
             },
             {
               "level": 4,
-              "text": "3. 五旬节的应验：消除匮乏的神学逻辑"
+              "text": "3. The Fulfillment at Pentecost: The Theological Logic of Eliminating Poverty"
             },
             {
               "level": 4,
-              "text": "4. 宏观的外循环：属灵生态中的国度彰显"
+              "text": "4. The Macro-Outer Cycle: Kingdom Manifestation in the Spiritual Ecology"
             },
             {
               "level": 3,
-              "text": "三、从\"宗教功能\"到\"国度生态\"：Koinonia 的社会化"
+              "text": "III. From \"Religious Function\" to \"Kingdom Ecology\": The Socialization of Koinonia"
             },
             {
               "level": 4,
-              "text": "1. 现代教会的失权与让渡"
+              "text": "1. The Modern Church's Loss of Authority and Surrender"
             },
             {
               "level": 4,
-              "text": "2. 重建国度生态：尤利安的见证"
+              "text": "2. Rebuilding Kingdom Ecology: Julian's Testimony"
             },
             {
               "level": 3,
-              "text": "本章小结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [
-            "使徒行传 2:44",
-            "加拉太书 6:10",
-            "哥林多后书 8:4",
-            "希伯来书 13:16",
-            "申命记 15:4",
-            "申命记 15:4-5",
-            "申命记 6:7",
-            "约翰一书 1:3",
-            "路加福音 5:10",
-            "雅各书 2:15-17"
+            "Acts 2:44",
+            "Gal 6:10",
+            "2 Cor 8:4",
+            "Heb 13:16",
+            "Deut 15:4",
+            "Deut 15:4-5",
+            "Deut 6:7",
+            "1 John 1:3",
+            "Luke 5:10",
+            "Jas 2:15-17"
           ],
           "keyTerms": [
-            "宪法",
-            "关系",
-            "绝非",
-            "自然流露"
+            "constitution",
+            "relationship",
+            "by no means",
+            "natural outflow"
           ],
           "questions": {
             "guided": [
-              "本章指出现代教会对 Koinonia 的理解\"非常浅薄\"，与新约 Koinonia 的丰满含义之间存在\"惊人的距离\"。作者从哪两个角度来揭示这种距离？（甲）从词源和新约学者的释经角度；（乙）从 Koinonia 与物质资源分享之间的语言学关联角度。请分别解释这两个角度各揭示了什么。",
-              "本章援引尤利安皇帝的私人信件，作为\"替代性社群\"见证力量的历史证据。请解释：为什么尤利安这个\"敌意见证人\"对本书论证的说服力尤为重要？他的抱怨具体揭示了什么，又暴露了异教哲学的什么根本缺陷？",
-              "本章专门辨析了使徒行传 2:44\"凡物公用\"的真正含义，区分了两种常见的误读。请解释：（甲）这句话为什么不能被理解为\"制度性的强制共产主义\"（彼得对阿拿尼亚的话是关键证据）；（乙）它真正指向的是什么——作者提出的\"两个认知\"是什么？",
-              "本章论证使徒行传 4:34\"内中没有一个缺乏的\"是申命记 15:4 延续一千五百年的应许终于实体兑现。请解释：（甲）旧约这个应许为何\"从未真正实现\"；（乙）五旬节之后它如何得以实现；（丙）这一兑现对\"新约教会是什么\"提供了什么样的神学定义。"
+              "This chapter points out that the modern church's understanding of Koinonia is \"very shallow,\" and that there is a \"startling distance\" between this understanding and the full meaning of New Testament Koinonia. From which two angles does the author expose this distance? (a) From the angle of etymology and the exegesis of New Testament scholars; (b) from the angle of the linguistic connection between Koinonia and the sharing of material resources. Please explain separately what each angle reveals.",
+              "This chapter cites the private letters of the Emperor Julian as historical evidence of the witnessing power of the \"alternative community.\" Please explain: why is Julian, this \"hostile witness,\" especially important to the persuasiveness of the book's argument? What specifically does his complaint reveal, and what fundamental flaw of pagan philosophy does it lay bare?",
+              "This chapter specifically analyzes the true meaning of \"had all things in common\" in Acts 2:44, distinguishing two common misreadings. Please explain: (a) why this phrase cannot be read as \"institutional, coercive communism\" (Peter's words to Ananias are the key evidence); (b) what it truly points to — what are the \"two insights\" the author proposes?",
+              "This chapter argues that Acts 4:34, \"there was not a needy person among them,\" is the substantive fulfillment of the promise of Deuteronomy 15:4 that had persisted for fifteen hundred years. Please explain: (a) why this Old Testament promise \"was never truly realized\"; (b) how it came to be realized after Pentecost; (c) what theological definition this fulfillment provides for \"what the New Testament church is.\""
             ],
             "exploratory": [
-              "（经验对照）本章指出，现代教会已经将教育、福利、司法、经济等社会功能全盘让渡给了世俗政府和市场机构，自身只剩下\"宗教/敬拜\"这一块领地。请对照你所在或所了解的教会：在这四个让渡出去的功能中，你的教会是否有任何一项仍在运作（哪怕是局部的、非正式的）？缺失最严重的是哪一项？",
-              "（后果分析）本章说，Koinonia 的缺失导致信徒人格被\"结构性地切成两半\"——周日宣告\"耶稣是主\"，周一到周六却被完全不同的价值体系所主导。你是否在自己身上或周围的信徒身上观察到这种\"人格分裂\"的具体表现？它是如何逐渐形成的，又需要什么才能被真正治愈？",
-              "（场景推演）假设你所在的一个十至十五人的家庭聚会，决定尝试建立一个小型的\"经济互助基金\"——成员在自愿原则下定期奉献，用于帮助群体内有急需的成员。请推演：这一尝试最可能在哪些环节遇到阻力（心理的、实际操作的、神学认知的）？哪一种阻力最难克服？为什么？",
-              "（立场回应）有人说：\"凡物公用不过是初代教会在特殊历史处境下（刚刚经历五旬节的激情、面临迫害压力）的一时之举，并不适用于今天稳定社会中的教会，因为这会造成财务上的混乱和不负责任。\"请根据本章对 Koinonia 词义和保罗募捐神学的分析，评估这一立场的充分性——它抓住了问题的哪一面，又遗漏了什么？"
+              "(Experiential Reflection) This chapter points out that the modern church has handed over education, welfare, justice, and economics — these social functions — entirely to the secular government and market institutions, leaving for itself only the domain of \"religion/worship.\" Please compare with the church you belong to or know of: of these four functions that have been handed over, does your church still operate any one of them (even partially or informally)? Which one is most severely missing?",
+              "(Consequence Analysis) This chapter says that the absence of Koinonia causes the believer's person to be \"structurally cut in two\" — declaring \"Jesus is Lord\" on Sunday, yet being dominated Monday through Saturday by a completely different value system. Have you observed this \"split personality\" concretely manifesting in yourself or in believers around you? How does it form gradually, and what is needed to truly heal it?",
+              "(Scenario Exercise) Suppose a family gathering group of ten to fifteen people to which you belong decides to try to establish a small \"mutual economic aid fund\" — members give regularly on a voluntary basis, used to help members in the group who are in urgent need. Please extrapolate: at which points is this attempt most likely to meet resistance (psychological, practical/operational, and theological-conceptual)? Which kind of resistance is hardest to overcome, and why?",
+              "(Position Response) Someone says: \"Having all things in common was nothing more than a one-time act of the early church under special historical circumstances (having just experienced the enthusiasm of Pentecost and facing the pressure of persecution), and it does not apply to the churches of today's stable society, because it would create financial chaos and irresponsibility.\" Based on this chapter's analysis of the meaning of Koinonia and the theology of Paul's collection, please evaluate the adequacy of this position — which aspect of the issue does it capture, and what does it leave out?"
             ],
             "practical": []
           }
@@ -625,267 +625,267 @@ window.COURSEWARE_DATA = Object.freeze({
       ]
     },
     {
-      "title": "第三部 国度的动态扩张",
+      "title": "Part 3: The Dynamic Expansion of the Kingdom",
       "chapters": [
         {
           "id": "chapter06",
-          "title": "第六章 救赎史的轨迹",
-          "kicker": "第三部 国度的动态扩张",
+          "title": "Chapter 6: The Trajectory of Redemption History",
+          "kicker": "Part 3: The Dynamic Expansion of the Kingdom",
           "href": "../book2/chapter06.html",
-          "summary": "本章沿着一条贯穿圣经的神学轨迹论证，圣所制度从来不是上帝心意的最终形态，而是人类堕落之后的阶段性安排。上帝同在的载体经历了一条清晰的范式转移路线：从无殿的伊甸园，到有殿的旧约时代，再到以基督身体为殿、以信徒群体为活石圣殿的新约时代，最终回归无殿的新耶路撒冷。被掳与圣殿被毁（公元70年）并非单纯的历史悲剧，而是上帝主动介入的神学事件，目的是拆毁百姓对建筑的迷信，将信仰重心从\"可见之所\"转向\"信徒群体本身\"。Oikos（家）正是这种\"活石圣殿\"在地上最自然的具体形态，它彻底打破了\"圣俗界限\"，赋予国度扩张近乎无限的渗透力。",
+          "summary": "This chapter argues, along a theological trajectory that runs through all of Scripture, that the sanctuary system was never the final form of God's intent, but rather a stage-by-stage arrangement put in place after humanity's fall. The vehicle of God's presence passes through a clear path of paradigm shift: from the temple-less Garden of Eden, to the temple age of the Old Testament, to the New Testament age in which the body of Christ is the temple and the community of believers is a living-stone temple, and finally returning to the temple-less New Jerusalem. The exile and the destruction of the temple (AD 70) were not mere historical tragedies, but theological events in which God actively intervened, for the purpose of tearing down the people's superstition about buildings and shifting the center of faith from \"a visible place\" to \"the community of believers itself.\" Oikos (home) is precisely the most natural concrete form of this \"living-stone temple\" on earth; it completely breaks the \"sacred-secular boundary\" and grants the expansion of the Kingdom nearly unlimited permeating power.",
           "outline": [
             {
               "level": 3,
-              "text": "一、圣所制度：救赎历史中的阶段性安排"
+              "text": "I. The Sanctuary System: A Stage-by-Stage Arrangement in Redemption History"
             },
             {
               "level": 4,
-              "text": "1. 始与终的对比：无殿的荣耀与影儿的过渡"
+              "text": "1. The Contrast of Beginning and End: Temple-less Glory and the Shadow Transition"
             },
             {
               "level": 4,
-              "text": "2. 殿宇情结与圣所的偶像化"
+              "text": "2. The Temple Complex and the Idolization of the Sanctuary"
             },
             {
               "level": 3,
-              "text": "二、历史的冲击：上帝同在模式的范式转移"
+              "text": "II. Historical Impact: The Paradigm Shift of the Mode of God's Presence"
             },
             {
               "level": 4,
-              "text": "1. 第一次破碎：被掳神学与无形圣所的兴起"
+              "text": "1. First Shattering: Exile Theology and the Rise of the Invisible Sanctuary"
             },
             {
               "level": 4,
-              "text": "2. 第二圣殿的张力：存留与缺席的双重信号"
+              "text": "2. The Tension of the Second Temple: Dual Signals of Presence and Absence"
             },
             {
               "level": 3,
-              "text": "三、耶稣的激进宣言：拆毁排他性围墙的国度行动"
+              "text": "III. Jesus' Radical Declaration: A Kingdom Action to Tear Down the Wall of Exclusion"
             },
             {
               "level": 4,
-              "text": "1. 宣教的障碍：被占据的外邦人院"
+              "text": "1. The Missionary Obstacle: The Occupied Court of the Gentiles"
             },
             {
               "level": 4,
-              "text": "2. Oikos 的正名与拆毁隔断墙"
+              "text": "2. Restoring Oikos and Tearing Down the Dividing Wall"
             },
             {
               "level": 4,
-              "text": "3. 拆毁与重建：三天建立的新本体"
+              "text": "3. Destroy and Rebuild: The New Temple Raised in Three Days"
             },
             {
               "level": 3,
-              "text": "四、历史的执行与镜像：当上帝的手术刀再次临到"
+              "text": "IV. Historical Execution and Mirror: When God's Scalpel Comes Again"
             },
             {
               "level": 4,
-              "text": "1. 第二次破碎：AD 70 与旧范式的彻底终结"
+              "text": "1. Second Shattering: AD 70 and the Complete End of the Old Paradigm"
             },
             {
               "level": 4,
-              "text": "2. 历史的镜像：当上帝的手术刀再次临到"
+              "text": "2. Historical Mirror: When God's Scalpel Comes Again"
             },
             {
               "level": 4,
-              "text": "3. 现代教会的误区：用技术手段修补旧范式"
+              "text": "3. The Modern Church's Error: Using Technical Means to Patch the Old Paradigm"
             },
             {
               "level": 3,
-              "text": "五、Oikos 作为活石圣殿的载体"
+              "text": "V. Oikos as the Vessel of the Living Stone Temple"
             },
             {
               "level": 4,
-              "text": "1. Koinonia 的实现与社群的亲密性"
+              "text": "1. The Realization of Koinonia and Community Intimacy"
             },
             {
               "level": 4,
-              "text": "2. 对使命的战略意义：无墙垣的移动圣所"
+              "text": "2. Strategic Significance for Mission: A Movable Sanctuary Without Walls"
             },
             {
               "level": 4,
-              "text": "3. 倍增的见证：从理论到事实"
+              "text": "3. Witness of Multiplication: From Theory to Fact"
             },
             {
               "level": 3,
-              "text": "本章小结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [
-            "以弗所书 2:14",
-            "以赛亚书 56:7"
+            "Eph 2:14",
+            "Isa 56:7"
           ],
           "keyTerms": [
-            "阶段性安排",
-            "逆行",
-            "地理坐标",
-            "信徒群体本身",
-            "心态",
-            "前来",
-            "前往",
-            "回归"
+            "staged arrangement",
+            "going against the direction",
+            "geographical coordinates",
+            "the believing community itself",
+            "mindset",
+            "coming",
+            "going",
+            "return"
           ],
           "questions": {
             "guided": [
-              "本章提出救赎历史中有一个\"无殿包络结构\"。请解释：（甲）救赎史开端（伊甸园）和终局（新耶路撒冷）有什么共同特征？（乙）在这两端之间出现的圣殿，其神学定位是什么？希伯来书用哪些词来描述旧约圣所与基督的关系？",
-              "本章描述了被掳期间\"无形圣所\"的兴起。请解释：（甲）以西结书 11:16 中上帝\"暂作他们圣所\"这句话揭示了什么神学转向？（乙）会堂在聚会结构上与圣殿有哪些根本不同？这些不同如何为新约教会奠基？",
-              "本章把公元70年圣殿被毁解读为\"执行了耶稣早在约翰福音2章所宣判的死刑\"。请回顾：（甲）耶稣在约翰福音 2:19-21 的宣告具体指向什么？（乙）作者据此如何论证罗马军队只是\"上帝手中的铁锤\"，而非这一事件的真正主角？",
-              "本章论证耶稣洁净圣殿是一次\"关乎国度本体的神学行动\"，而非单纯的道德抗议。请解释：（甲）外邦人院被占据的背后揭示了什么深层问题？（乙）耶稣在约翰福音 2:16 同时用\"Oikos\"这个词指称\"父的家\"和\"买卖的地方\"，这一希腊文细节蕴含着什么神学张力？"
+              "This chapter proposes that within redemptive history there is a \"temple-less envelope structure.\" Please explain: (a) What common features do the beginning of redemptive history (the Garden of Eden) and its end (the New Jerusalem) share? (b) What is the theological position of the temple that appears between these two endpoints? What words does Hebrews use to describe the relationship between the Old Testament sanctuary and Christ?",
+              "This chapter describes the rise of the \"invisible sanctuary\" during the exile. Please explain: (a) What theological shift do God's words in Ezekiel 11:16 — that He would be \"a sanctuary for them for a while\" — reveal? (b) In what fundamental ways did the synagogue differ from the temple in its gathering structure? How did these differences lay the foundation for the New Testament church?",
+              "This chapter interprets the destruction of the temple in AD 70 as \"the carrying out of the death sentence Jesus had already pronounced in John chapter 2.\" Please review: (a) What exactly did Jesus' declaration in John 2:19-21 point to? (b) On this basis, how does the author argue that the Roman army was only \"the hammer in God's hand,\" rather than the true protagonist of this event?",
+              "This chapter argues that Jesus' cleansing of the temple was \"a theological act concerning the very being of the Kingdom,\" not a mere moral protest. Please explain: (a) What deep-seated problem does the occupation of the Court of the Gentiles reveal? (b) In John 2:16 Jesus uses the single word \"Oikos\" to refer both to \"my Father's house\" and to \"a place of trade\" — what theological tension does this Greek detail contain?"
             ],
             "exploratory": [
-              "（经验对照）本章指出当今许多教会面对外部压力时，第一反应是用技术手段（线上直播、分时聚会）来\"为旧范式续命\"，而非借机回归 Oikos。回顾你所在或所了解的教会，在近年遭遇聚会限制时，主要的精力和资源投向了\"维持原有模式\"还是\"探索新形态\"？这一选择背后反映了什么样的神学预设？",
-              "（后果分析）如果\"上帝的同在\"真的已经从建筑转移到信徒群体，那么持续将大量教会资源（金钱、时间、人力）投入到堂会建筑和礼拜空间维护上，会带来哪些属灵后果？你认为这种投资本身是中性的选择，还是具有神学指向性？",
-              "（立场回应）有人认为：\"把公元70年圣殿被毁解读为上帝主动的神学介入，是一种过度解读历史事件——它只是罗马帝国扩张的政治结果。\"请根据本章所引用的圣经经文（包括耶稣的预言、希伯来书的论证、以及旧约先知对圣殿的批判），评估这一反对意见。你认为本章的解读是有充分圣经依据的，还是过度神学化的？",
-              "（场景推演）假设你的教会目前正在大力筹建新堂会建筑，你读完本章之后，你会如何在不否定弟兄姐妹付出的前提下，将本章的神学洞见分享给你的会众？你会从哪个角度切入，又会避开哪些容易引发防御的表达方式？"
+              "(Experiential comparison) This chapter points out that when many churches today face external pressure, their first reaction is to use technical means (livestreaming, split service times) to \"keep the old paradigm on life support,\" rather than seizing the opportunity to return to Oikos. Reflect on the church you attend or are familiar with: in recent years, when gatherings were restricted, did its main energy and resources go toward \"maintaining the original model\" or \"exploring new forms\"? What theological presuppositions does this choice reflect?",
+              "(Consequence analysis) If \"God's presence\" has truly moved from buildings to the community of believers, what spiritual consequences will follow from continuing to pour large church resources (money, time, manpower) into the upkeep of meeting buildings and worship spaces? Do you think this kind of investment is itself a neutral choice, or does it carry theological directionality?",
+              "(Position response) Some people say: \"To interpret the destruction of the temple in AD 70 as God's active theological intervention is to over-interpret a historical event — it was merely the political result of Roman imperial expansion.\" Based on the biblical passages cited in this chapter (including Jesus' prophecies, the argument of Hebrews, and the Old Testament prophets' critique of the temple), evaluate this objection. Do you think this chapter's interpretation rests on solid biblical grounding, or is it over-theologized?",
+              "(Scenario projection) Suppose your church is currently making a major effort to build a new meeting building. After reading this chapter, how would you share its theological insights with your congregation without denying the dedication of your brothers and sisters? From what angle would you approach it, and what expressions that could easily trigger defensiveness would you avoid?"
             ],
             "practical": []
           }
         },
         {
           "id": "chapter07",
-          "title": "第七章 动态的策略",
-          "kicker": "第三部 国度的动态扩张",
+          "title": "Chapter 7: Dynamic Strategy",
+          "kicker": "Part 3: The Dynamic Expansion of the Kingdom",
           "href": "../book2/chapter07.html",
-          "summary": "本章以罗兰·艾伦的经典拷问为起点——为什么保罗十五年覆盖四个省份，而现代宣教百年仍离不开外部资助？作者论证，新约教会的扩张不依靠\"加法积累\"（单体扩张），而依靠\"乘法倍增\"（细胞分裂），其核心是\"耶稣与使徒的道路\"（TWJA）的三个基因：对圣灵内住的震耳欲聋的信任、\"神圣的缺席\"作为事工策略、以及承认新生教会的即时完整性。这三个基因在实践中体现为\"保罗循环\"的四个阶段：播种生养、成全建造、放手离场、网络再生产。本章也诚实地直面去中心化模式的三大风险（教义漂移、内环排他、治理混乱），并指出使徒性网络的纵向与横向护栏是化解这些风险的结构性机制。全章最后以加里森和艾迪生的全球宣教研究，以及中国家庭教会七十年的倍增实证，为\"保罗循环\"的有效性提供当代验证。",
+          "summary": "This chapter begins with Roland Allen's classic challenge — why did Paul cover four provinces in fifteen years, while a century of modern missions still cannot do without external funding? The author argues that the expansion of the New Testament church did not depend on \"additive accumulation\" (the growth of a single entity) but on \"multiplicative multiplication\" (the division of cells), whose core is the three genes of \"The Way of Jesus and the Apostles\" (TWJA): deafening trust in the indwelling of the Holy Spirit, \"divine absence\" as a strategy for ministry, and the recognition of the immediate completeness of newborn churches. In practice, these three genes are embodied in the four stages of the \"Pauline cycle\": sowing and raising up, perfecting and building up, letting go and departing, and network reproduction. This chapter also honestly faces the three great risks of the decentralized model (doctrinal drift, inner-circle exclusivity, and governance chaos), and points out that the vertical and horizontal guardrails of apostolic networks are the structural mechanisms that resolve these risks. The chapter closes with the global mission research of Garrison and Addison, together with seventy years of multiplication evidence from Chinese house churches, providing contemporary validation for the effectiveness of the \"Pauline cycle.\"",
           "outline": [
             {
               "level": 3,
-              "text": "一、罗兰·艾伦的拷问:被遗忘的\"耶稣与使徒的道路\""
+              "text": "I. Roland Allen's Challenge: The Forgotten \"Way of Jesus and the Apostles\""
             },
             {
               "level": 4,
-              "text": "1. 圣灵论的依托:对内住圣灵的\"震耳欲聋的信任\""
+              "text": "1. Pneumatological Foundation: \"Deafening Trust\" in the Indwelling Holy Spirit"
             },
             {
               "level": 4,
-              "text": "2. 基督论的策略:神圣的缺席"
+              "text": "2. Christological Strategy: Divine Absence"
             },
             {
               "level": 4,
-              "text": "3. 教会论的本质:即时的完整性"
+              "text": "3. Ecclesiological Nature: Immediate Completeness"
             },
             {
               "level": 3,
-              "text": "二、保罗循环:有机倍增的四个阶段"
+              "text": "II. The Pauline Cycle: Four Stages of Organic Multiplication"
             },
             {
               "level": 4,
-              "text": "阶段一:播种与生养——建立 Oikos 容器"
+              "text": "Stage 1: Sowing and Birthing — Establishing the Oikos Vessel"
             },
             {
               "level": 4,
-              "text": "阶段二:成全与建造——植入治理基因"
+              "text": "Stage 2: Perfecting and Building — Implanting the Governance Gene"
             },
             {
               "level": 4,
-              "text": "阶段三:放手与离场——验证有机生命力"
+              "text": "Stage 3: Letting Go and Departing — Verifying Organic Vitality"
             },
             {
               "level": 4,
-              "text": "阶段四:网络与再生产——启动倍增机制"
+              "text": "Stage 4: Network and Reproduction — Initiating the Multiplication Mechanism"
             },
             {
               "level": 3,
-              "text": "三、现代迷思的批判:卫星模式 vs. 蒲公英模式"
+              "text": "III. Critique of Modern Myths: Satellite Model vs. Dandelion Model"
             },
             {
               "level": 4,
-              "text": "1. 卫星模式:延长的脐带"
+              "text": "1. The Satellite Model: The Extended Umbilical Cord"
             },
             {
               "level": 4,
-              "text": "2. 蒲公英模式:每一颗种子都是完整的生命"
+              "text": "2. The Dandelion Model: Every Seed Is a Complete Life"
             },
             {
               "level": 3,
-              "text": "四、平信徒运动的结构性载体"
+              "text": "IV. The Structural Carrier of the Laity Movement"
             },
             {
               "level": 4,
-              "text": "1. 神学修正:不存在\"平信徒\"这个词"
+              "text": "1. Theological Correction: The Word \"Laity\" Does Not Exist"
             },
             {
               "level": 4,
-              "text": "2. 结构性强制:激活全员的恩赐"
+              "text": "2. Structural Compulsion: Activating Every Member's Gifts"
             },
             {
               "level": 3,
-              "text": "五、风险与护栏:对去中心化模式的诚实评估"
+              "text": "V. Risks and Guardrails: An Honest Assessment of the Decentralized Model"
             },
             {
               "level": 4,
-              "text": "1. 三种核心风险"
+              "text": "1. Three Core Risks"
             },
             {
               "level": 4,
-              "text": "2. 双重护栏:使徒性网络"
+              "text": "2. Double Guardrail: The Apostolic Network"
             },
             {
               "level": 4,
-              "text": "3. 关于聚会秩序与性别角色的释经护栏"
+              "text": "3. Hermeneutical Guardrails on Meeting Order and Gender Roles"
             },
             {
               "level": 3,
-              "text": "六、倍增的见证:从理论到事实"
+              "text": "VI. Witness of Multiplication: From Theory to Fact"
             },
             {
               "level": 4,
-              "text": "1. 初代三百年——历史的最强证据"
+              "text": "1. The First Three Centuries — History's Strongest Evidence"
             },
             {
               "level": 4,
-              "text": "A. 一条被人口学验证过的指数曲线"
+              "text": "A. An Exponential Curve Verified by Demography"
             },
             {
               "level": 4,
-              "text": "B. 增长机制——不是\"做什么\",而是\"是什么\""
+              "text": "B. The Growth Mechanism — Not \"What It Does\" but \"What It Is\""
             },
             {
               "level": 4,
-              "text": "C. 范式与历史的必然链条"
+              "text": "C. Paradigm and the Necessary Chain of History"
             },
             {
               "level": 4,
-              "text": "D. 君士坦丁的转折与今日的呼唤"
+              "text": "D. The Constantinian Turn and Today's Call"
             },
             {
               "level": 4,
-              "text": "2. David Garrison 的实地研究"
+              "text": "2. David Garrison's Field Research"
             },
             {
               "level": 4,
-              "text": "3. Steve Addison 的系统观察"
+              "text": "3. Steve Addison's Systematic Observation"
             },
             {
               "level": 4,
-              "text": "4. 中国教会的隐藏证据"
+              "text": "4. The Hidden Evidence of the Chinese Church"
             },
             {
               "level": 3,
-              "text": "本章小结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [],
           "keyTerms": [
             "Oikos",
-            "加法"
+            "addition"
           ],
           "questions": {
             "guided": [
-              "本章介绍了罗兰·艾伦所说的\"耶稣与使徒的道路\"（TWJA）的三个核心基因。请用自己的话解释：（甲）\"对内住圣灵的震耳欲聋的信任\"在保罗的实践中如何体现（结合使徒行传14:23的例子）？（乙）这一信任如何与现代宣教机构的\"漫长考察期\"和\"层级监督\"形成对比？",
-              "本章提出\"即时的完整性\"这一概念——保罗所建立的教会从第一天起在本质上就已经是完整的教会。请解释：（甲）这与现代植堂者通常采用的\"逐步成人礼\"模式有何根本不同？（乙）作者用什么比喻来解释\"即时完整性\"的神学含义？这一比喻的核心逻辑是什么？",
-              "本章对比了\"卫星教会模式\"与\"蒲公英模式\"。请解释：（甲）卫星模式的运作逻辑是什么？作者为何说它\"看起来像乘法，实质仍是加法\"？（乙）蒲公英比喻的核心指向是什么？每颗蒲公英种子\"携带完整基因\"在教会论上对应的是什么？",
-              "本章诚实地列举了去中心化模式的三种核心风险。请分别解释：（甲）\"教义漂移\"的风险是如何产生的，作者提供了什么历史依据？（乙）使徒性网络的\"纵向护栏\"（教义校准）在使徒行传15章有什么样的具体范例？这个范例如何区分\"共同体性权柄\"与\"中央集权\"？",
-              "本章引用学者史蒂文斯（R. Paul Stevens）的研究，指出\"新约圣经里根本没有'平信徒'这个词\"。请解释：（甲）新约中λαός（laos）这个词的原意是什么？\"圣职人员 vs 平信徒\"的二元划分是如何在教会历史中形成的？（乙）彼得前书 2:9\"君尊的祭司\"这一宣告，从神学上如何根本性地颠覆了这种二元划分？",
-              "本章论证 Oikos 的微型结构本身是\"结构性地激活恩赐\"的载体。请对比说明：（甲）在一千人的礼拜堂里，\"各人或有\"（林前14:26）的聚会模式为何在物理上无法实现？（乙）在十二到十五人的 Oikos 里，这种模式如何成为结构上自然发生的事实？"
+              "This chapter introduces the three core genes of what Roland Allen called \"The Way of Jesus and the Apostles\" (TWJA). In your own words, explain: (a) How was \"deafening trust in the indwelling Holy Spirit\" embodied in Paul's practice (with reference to the example in Acts 14:23)? (b) How does this trust contrast with the \"lengthy probationary periods\" and \"hierarchical supervision\" of modern mission agencies?",
+              "This chapter proposes the concept of \"immediate completeness\" — the churches Paul established were, from their first day, essentially already complete churches in their very nature. Please explain: (a) How is this fundamentally different from the \"step-by-step coming-of-age\" model commonly adopted by modern church planters? (b) What metaphor does the author use to explain the theological meaning of \"immediate completeness\"? What is the core logic of this metaphor?",
+              "This chapter contrasts the \"satellite church model\" with the \"dandelion model.\" Please explain: (a) What is the operational logic of the satellite model? Why does the author say it \"looks like multiplication, but is in substance still addition\"? (b) What is the core point of the dandelion metaphor? In ecclesiological terms, what does each dandelion seed \"carrying complete genes\" correspond to?",
+              "This chapter honestly enumerates the three core risks of the decentralized model. Please explain each: (a) How does the risk of \"doctrinal drift\" arise, and what historical evidence does the author provide? (b) What concrete example does the \"vertical guardrail\" (doctrinal alignment) of apostolic networks have in Acts 15? How does this example distinguish \"communal authority\" from \"centralized authority\"?",
+              "This chapter cites the research of the scholar R. Paul Stevens, pointing out that \"the New Testament has no such word as 'laity' at all.\" Please explain: (a) What is the original meaning of the word λαός (laos) in the New Testament? How did the binary division of \"clergy vs. laity\" come into being in the course of church history? (b) How does the declaration of \"a royal priesthood\" in 1 Peter 2:9, theologically speaking, fundamentally overturn this binary division?",
+              "This chapter argues that the micro-structure of the Oikos is itself a vehicle that \"structurally activates gifts.\" Please compare and explain: (a) In a worship hall of a thousand people, why is the gathering pattern of \"each one has something\" (1 Corinthians 14:26) physically impossible to carry out? (b) In an Oikos of twelve to fifteen people, how does this pattern become a fact that happens naturally as a matter of structure?"
             ],
             "exploratory": [
-              "（经验对照）回顾你的信仰历程：你是否经历过一种\"只要牧师或带领者在场，一切就没问题；一旦他离开，群体就失去方向\"的状态？你认为这种依赖的形成，是带领者有意制造的，还是被带领者自然产生的，还是一种结构性的必然？",
-              "（后果分析）如果一间教会的带领者真的实践了\"神圣的缺席\"——主动地、有计划地撤出某个成熟的小组或 Oikos，让它自立——你认为在中国当代的教会文化中，最可能遭遇的阻力来自哪里：带领者自身的心理（对被需要的渴望），还是会众的期待（对稳定权威的依赖）？这种阻力如何才能被克服？",
-              "（场景推演）假设你所在的一个家庭聚会决定从目前的母体教会中\"独立扎根\"，开始自行运作。从本章关于护栏的论述出发，你会建议他们设立哪些具体的机制，来防范教义漂移和内环排他这两种风险？这些机制在实际操作中最难落实的环节在哪里？",
-              "（立场回应）有人认为：\"直播技术已经解决了去中心化的问题——通过线上讲道和统一教材，分散的小组可以在教义上保持统一，同时又保有小组的亲密感。这不就是蒲公英加上中央神经系统的最佳结合吗？\"请根据本章关于卫星模式批判的论证，分析这一观点的哪些方面是有见地的，哪些方面仍然没有跳出\"延长脐带\"的逻辑。",
-              "（经验对照）提摩太后书 2:2 描述了\"保罗→提摩太→忠心的人→能教导别人的人\"四代传递链条。诚实地评估你自己目前的位置：你是否正在将自己所学到的，主动传递给能够再去教导别人的人？如果没有，最主要的阻碍是什么——时间、机会、信心，还是对自己资格的疑虑？",
-              "（后果分析）如果一间教会的\"事奉权柄\"真正从专职同工手中转移到全体信徒手中，这对该教会的财务结构、牧者的自我认知、以及会众对教会的\"消费者心态\"会各带来什么具体变化？你认为其中哪一个变化会是最根本性的、也是最有挑战性的？"
+              "(Experiential comparison) Reflect on your own faith journey: have you experienced a state in which \"as long as the pastor or leader is present, everything is fine; but once he leaves, the group loses direction\"? Do you think this dependence is deliberately created by the leader, naturally produced by those being led, or a structural inevitability?",
+              "(Consequence analysis) If a church's leader truly practiced \"divine absence\" — actively and deliberately withdrawing from a mature small group or Oikos to let it stand on its own — where do you think the most likely resistance would come from in contemporary Chinese church culture: the leader's own psychology (the desire to be needed), or the congregation's expectations (dependence on stable authority)? How can this resistance be overcome?",
+              "(Scenario projection) Suppose a house gathering you belong to decides to \"strike roots independently\" from its current mother church and begin operating on its own. Based on this chapter's discussion of guardrails, what specific mechanisms would you recommend they establish to guard against the two risks of doctrinal drift and inner-circle exclusivity? In actual practice, which part of these mechanisms is the hardest to implement?",
+              "(Position response) Some people say: \"Livestreaming technology has already solved the problem of decentralization — through online sermons and unified curricula, scattered small groups can maintain doctrinal unity while still keeping the intimacy of small groups. Isn't this the best combination of the dandelion plus a central nervous system?\" Based on this chapter's argument critiquing the satellite model, analyze which aspects of this view are insightful and which still fail to escape the logic of \"extending the umbilical cord.\"",
+              "(Experiential comparison) 2 Timothy 2:2 describes a four-generation chain of transmission: \"Paul → Timothy → faithful people → those able to teach others.\" Honestly assess your own current position: are you actively passing on what you have learned to people who can in turn teach others? If not, what is the primary obstacle — time, opportunity, confidence, or doubt about your own qualifications?",
+              "(Consequence analysis) If the \"authority of ministry\" of a church truly transferred from the hands of full-time staff into the hands of all believers, what concrete changes would this bring to the church's financial structure, pastors' self-perception, and the congregation's \"consumer mentality\" toward the church? Which of these changes do you think would be the most fundamental, and the most challenging?"
             ],
             "practical": []
           }
@@ -893,90 +893,90 @@ window.COURSEWARE_DATA = Object.freeze({
       ]
     },
     {
-      "title": "第四部 治理与秩序：Oikonomia",
+      "title": "Part 4: Governance and Order: Oikonomia",
       "chapters": [
         {
           "id": "chapter08",
-          "title": "第八章Oikonomia（上）",
-          "kicker": "第四部 治理与秩序：Oikonomia",
+          "title": "Chapter 8: Oikonomia (Part 1)",
+          "kicker": "Part 4: Governance and Order: Oikonomia",
           "href": "../book2/chapter08.html",
-          "summary": "本章从批判当代教会的\"管理主义\"入手，指出 KPI 考核、SWOT 分析、OKR 目标等企业工具渗入教会，将\"神家\"悄然降格为\"宗教公司\"。作者回到希腊词 Oikonomia 的原始含义，揭示它在保罗神学中的三重维度：宇宙性的历史经纶（以弗所书1:10，万物在基督里同归于一）、管家职分与建造蓝图（以弗所书3:2，保罗受托忠心分发主人的家产）、以及向灵界展示神的智慧的舞台（以弗所书3:9-10）。进而以旧约律法为原型，论证上帝的治理从来不只是管理灵魂，而是治理一个民族/群体的整体生命。Oikonomia的终极目的是合一（Unity）与圣洁（Holiness）——三一神本体在其家中的投射。",
+          "summary": "This chapter begins with a critique of the \"managerialism\" of the contemporary church, pointing out how corporate tools such as KPI assessment, SWOT analysis, and OKR goal-setting have seeped into the church, quietly reducing the \"household of God\" to a \"religious company.\" The author returns to the original meaning of the Greek word Oikonomia, uncovering its threefold dimension in Pauline theology: the cosmic-historical administration of the ages (Ephesians 1:10, all things united in Christ), the stewardship of the household and the blueprint for building (Ephesians 3:2, Paul entrusted to faithfully distribute his master's household goods), and the stage on which God's wisdom is displayed to the spiritual realm (Ephesians 3:9-10). It then takes the Old Testament Law as its prototype to argue that God's governance was never merely the management of souls, but the governance of the whole life of a people/nation. The ultimate purpose of Oikonomia is Unity and Holiness — the projection of the triune God's own being into His household.",
           "outline": [
             {
               "level": 3,
-              "text": "一、 Oikonomia 的真义:从\"管理主义\"到\"神圣经纶\""
+              "text": "I. The True Meaning of Oikonomia: From \"Managerialism\" to \"Divine Economy\""
             },
             {
               "level": 4,
-              "text": "1. 作为\"历史的经纶\":宇宙性的复和"
+              "text": "1. As \"Historical Economy\": Cosmic Reconciliation"
             },
             {
               "level": 4,
-              "text": "2. 作为\"恩典的管家职分\"与\"建造蓝图\""
+              "text": "2. As \"Stewardship of Grace\" and \"Construction Blueprint\""
             },
             {
               "level": 4,
-              "text": "3. 作为\"奥秘的执行机制\":向灵界展示的智慧"
+              "text": "3. As \"Execution Mechanism of the Mystery\": Wisdom Displayed to the Spiritual Realm"
             },
             {
               "level": 3,
-              "text": "二、历史的纵深:从\"奴仆的规条\"到\"圣洁的国民\""
+              "text": "II. Historical Depth: From \"Regulations for Slaves\" to \"A Holy Nation\""
             },
             {
               "level": 4,
-              "text": "1. 律法作为\"旧约的家规\":塑造圣洁"
+              "text": "1. The Law as \"Old Covenant Household Rules\": Shaping Holiness"
             },
             {
               "level": 4,
-              "text": "2. 新约 Oikonomia 的连续与超越"
+              "text": "2. Continuity and Transcendence of New Covenant Oikonomia"
             },
             {
               "level": 3,
-              "text": "三、 Oikonomia 的微观秩序:神圣织锦的经纬编织"
+              "text": "III. The Micro-Order of Oikonomia: The Warp and Weft of a Sacred Tapestry"
             },
             {
               "level": 4,
-              "text": "1. 经线:爱与福音的原则"
+              "text": "1. Warp: The Principles of Love and the Gospel"
             },
             {
               "level": 4,
-              "text": "2. 纬线:生活秩序的规范"
+              "text": "2. Weft: The Norms of Life Order"
             },
             {
               "level": 4,
-              "text": "3. 神圣的编织:合一与圣洁的平衡"
+              "text": "3. Sacred Weaving: The Balance of Unity and Holiness"
             },
             {
               "level": 3,
-              "text": "四、 Oikonomia 的运作机制:福音权柄与生命互动"
+              "text": "IV. The Operating Mechanism of Oikonomia: Gospel Authority and Life Interaction"
             },
             {
               "level": 4,
-              "text": "1. 治理的权柄来源:是福音,而非行政命令"
+              "text": "1. The Source of Governing Authority: The Gospel, Not Administrative Orders"
             },
             {
               "level": 4,
-              "text": "腓利门书:福音权柄的极致演示"
+              "text": "Philemon: The Ultimate Demonstration of Gospel Authority"
             },
             {
               "level": 4,
-              "text": "2. 治理的互动模式:是彼此洗脚,而非单向管理"
+              "text": "2. The Interaction Mode of Governance: Mutual Foot-Washing, Not One-Way Management"
             },
             {
               "level": 3,
-              "text": "五、治理的终极图景:拆毁隔断墙,创造\"一个新人\""
+              "text": "V. The Ultimate Vision of Governance: Tearing Down Dividing Walls, Creating \"One New Man\""
             },
             {
               "level": 4,
-              "text": "这在你的 Oikos 里具体意味着什么?"
+              "text": "What Does This Mean Specifically in Your Oikos?"
             },
             {
               "level": 4,
-              "text": "结论"
+              "text": "Conclusion"
             },
             {
               "level": 3,
-              "text": "本章小结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [],
@@ -984,232 +984,232 @@ window.COURSEWARE_DATA = Object.freeze({
             "Oikos",
             "oikonomos",
             "Oikonomia",
-            "律法",
-            "普世性质",
-            "神学三角",
-            "经济三角",
-            "连续性",
-            "反律法主义",
-            "超越性",
-            "秩序",
-            "具体家规"
+            "law",
+            "universality",
+            "Theological Triangle",
+            "Economic Triangle",
+            "continuity",
+            "antinomianism",
+            "transcendence",
+            "order",
+            "specific household rules"
           ],
           "questions": {
             "guided": [
-              "本章列举了四种\"管理主义\"形态入侵华人教会的具体表现（KPI化同工考核、SWOT年度规划、OKR目标设定、客户满意度调查）。作者说这些做法的危险不在于\"关心果效\"本身，而在于它们背后隐藏的什么\"本体论假设\"？这个假设一旦被内化，会如何重塑教会的神经系统？",
-              "本章提出 Oikonomia 具有三重神学维度。请用自己的话简要解释这三重维度：（甲）\"历史的经纶\"指向什么宇宙目标？（乙）\"管家职分\"如何定义保罗对自己使徒身份的理解？（丙）\"向灵界展示神的智慧\"的含义是什么——它如何改变我们对每次 Oikos 聚会的理解？",
-              "本章把 Oikonomia 的终极目的定义为\"合一（Unity）与圣洁（Holiness）\"，并指出这两者是\"三一神本体的形象在祂家中的投射\"。作者还引入了\"Perichoresis（互渗）\"这个教父术语。请解释：（甲）Perichoresis 是什么意思，它描述三一神位格之间什么样的关系？（乙）这种关系如何为教会内部的权力关系提供本体论的范本？",
-              "以弗所书 3:10 说，教会的具体生活是\"向灵界展示神百般智慧\"的舞台。作者举了两个具体场景：犹太人与外邦人同桌、奴隶与主人彼此为弟兄。请解释：这两个场景各自在向灵界宣告什么？为什么这件事只能在 Oikos 的亲密结构中真实发生，而很难在大型机构化聚会中实现？"
+              "This chapter lists four manifestations of \"managerialism\" that have infiltrated the Chinese church (KPI-based assessment of fellow workers, SWOT annual planning, OKR goal-setting, customer satisfaction surveys). The author says the danger of these practices lies not in \"caring about results\" in itself, but in what hidden \"ontological assumption\" behind them? Once this assumption is internalized, how might it reshape the church's nervous system?",
+              "This chapter proposes that Oikonomia has a threefold theological dimension. In your own words, briefly explain these three dimensions: (a) What cosmic goal does the \"administration of the ages\" point toward? (b) How does \"stewardship of the household\" define Paul's understanding of his own apostleship? (c) What is the meaning of \"displaying God's wisdom to the spiritual realm\" — and how does it change our understanding of every Oikos gathering?",
+              "This chapter defines the ultimate purpose of Oikonomia as \"Unity and Holiness,\" and points out that these two are \"the image of the triune God's own being projected into His household.\" The author also introduces the patristic term \"Perichoresis (mutual indwelling).\" Please explain: (a) What does Perichoresis mean, and what kind of relationship does it describe among the persons of the Trinity? (b) How does this relationship provide an ontological model for the power relations within the church?",
+              "Ephesians 3:10 says that the concrete life of the church is the stage on which \"the manifold wisdom of God\" is displayed to the spiritual realm. The author gives two concrete scenes: Jews and Gentiles eating at the same table, and slaves and masters as brothers to one another. Please explain: What is each of these two scenes declaring to the spiritual realm? Why can this only truly take place within the intimate structure of Oikos, and is very difficult to realize in large institutional gatherings?"
             ],
             "exploratory": [
-              "（经验对照）你是否在自己所在或所了解的教会中，见过上述四种\"管理主义\"形态中的某一种？当时你的感受是什么？你觉得那种做法帮助教会\"更像神家\"了，还是\"更像公司\"了？",
-              "（后果分析）本章援引 Howard Snyder 的\"新酒与旧皮袋\"比喻，论证\"治理的形态决定教会的本体\"——一个僵化的旧皮袋装进新酒，最终只能撑裂，新酒也被浪费。如果这个逻辑成立，那么一间长期使用企业管理模式的教会，即使教义正确、讲道精彩，在属灵生命的孕育上会出现哪些结构性的局限？",
-              "（场景推演）假设一间家教会的父老开始引入\"每月事奉报告\"\"出席率统计\"和\"年度同工考核\"，理由是\"教会需要问责机制\"。请用本章的 Oikonomia 神学框架来分析：这种做法哪些方面有合理的关切，哪些方面越过了神家的本体论边界？如果你是这间教会的成员，你会如何提出善意的质疑？",
-              "（立场回应）有人说：\"教会也是由人组成的组织，不管神学多么美好，现实就是需要有效率的管理。批判管理主义是理想主义，不适用于百人以上的教会。\"请根据本章的论证，回应这个反对意见——特别是本章所说的\"治理的终极目的\"与\"合理关心果效\"之间的区别。"
+              "(Experience comparison) Have you seen one of the four forms of \"managerialism\" above in the church you attend or know of? What were your feelings at the time? In your view, did that practice make the church \"more like the household of God\" or \"more like a company\"?",
+              "(Consequence analysis) This chapter draws on Howard Snyder's metaphor of \"new wine and old wineskins\" to argue that \"the form of governance determines the ontology of the church\" — putting new wine into a rigid old wineskin will ultimately only burst it, and the new wine will be wasted. If this logic holds, then what structural limitations in the nurturing of spiritual life would a church that has long used a corporate management model face, even if its doctrine is sound and its preaching excellent?",
+              "(Scenario reasoning) Suppose the elders of a house church begin to introduce \"monthly ministry reports,\" \"attendance statistics,\" and \"annual staff assessments,\" on the grounds that \"the church needs accountability mechanisms.\" Using this chapter's Oikonomia theological framework, analyze which aspects of this practice reflect reasonable concerns and which aspects cross the ontological boundary of the household of God. If you were a member of this church, how would you raise a gracious challenge?",
+              "(Position response) Some say: \"The church is also an organization made up of people. No matter how beautiful the theology, the reality is that it needs efficient management. Criticizing managerialism is idealism, and it doesn't apply to churches of more than a hundred people.\" Based on this chapter's argument, respond to this objection — especially the distinction this chapter draws between \"the ultimate purpose of governance\" and \"reasonable concern for results.\""
             ],
             "practical": []
           }
         },
         {
           "id": "chapter09",
-          "title": "第九章Oikonomia（下）",
-          "kicker": "第四部 治理与秩序：Oikonomia",
+          "title": "Chapter 9: Oikonomia (Part 2)",
+          "kicker": "Part 4: Governance and Order: Oikonomia",
           "href": "../book2/chapter09.html",
-          "summary": "本章承接第八章的神学蓝图，进入具体的人际治理结构。作者围绕三个核心问题展开：谁有资格治理（生命验证重于能力评估，家庭是测试场、教会是应用场）、如何治理（从\"行政官\"回归\"属灵父亲\"，以生命印记取代行政命令，以\"他必兴旺、我必衰微\"为终极指向）、如何防止权力腐败（以盟约关系为土壤，配合\"有限权柄论\"的四道结构性护栏：中保的边界、功能的边界、管辖的边界、申诉的机制）。最后，本章论证家教会不能孤立存在，需要融入\"使徒性网络\"——一个以流动同工为神经系统、以资源互通为血液循环、以书信与为父之心为治理方式的去中心化但高度互联的有机体。",
+          "summary": "This chapter takes up the theological blueprint of Chapter 8 and moves into the concrete interpersonal structures of governance. The author develops three core questions: who is qualified to govern (validation of life matters more than assessment of ability; the family is the testing ground, the church is the field of application), how to govern (returning from \"administrator\" to \"spiritual father,\" replacing administrative commands with the imprint of life, with \"He must increase, but I must decrease\" as the ultimate orientation), and how to prevent the corruption of power (using covenant relationship as the soil, together with the four structural guardrails of a \"limited authority\" view: the boundary of the mediator, the boundary of function, the boundary of jurisdiction, and the mechanism of appeal). Finally, the chapter argues that house churches cannot exist in isolation but must be integrated into an \"apostolic network\" — a decentralized yet highly interconnected organism whose nervous system is mobile fellow workers, whose blood circulation is the sharing of resources, and whose mode of governance is letters and a father's heart.",
           "outline": [
             {
               "level": 3,
-              "text": "一、治理者的资格与本质:生命验证与仆人之道"
+              "text": "I. The Qualifications and Nature of Governors: Life Verification and the Way of the Servant"
             },
             {
               "level": 4,
-              "text": "1. 资格的同构性:从微观家庭验证宏观教会"
+              "text": "1. Isomorphism of Qualifications: From Micro-Household Verification to Macro-Church Validation"
             },
             {
               "level": 4,
-              "text": "2. 领袖的本质:从\"行政官\"回归\"属灵父亲\""
+              "text": "2. The Nature of Leadership: From \"Administrator\" to \"Spiritual Father\""
             },
             {
               "level": 4,
-              "text": "3. 权力的运作模式:彼得的黄金法则"
+              "text": "3. The Operating Mode of Power: Peter's Golden Rule"
             },
             {
               "level": 4,
-              "text": "4. 事奉的终极指向:施洗约翰原则"
+              "text": "4. The Ultimate Direction of Ministry: John the Baptist's Principle"
             },
             {
               "level": 3,
-              "text": "二、权力关系的土壤:从契约到盟约"
+              "text": "II. The Soil of Power Relations: From Contract to Covenant"
             },
             {
               "level": 4,
-              "text": "1. 契约关系的危机:消费主义的温床"
+              "text": "1. The Crisis of Contractual Relationships: A Breeding Ground for Consumerism"
             },
             {
               "level": 4,
-              "text": "2. 盟约关系的建立:治理的基石"
+              "text": "2. The Establishment of Covenant Relationships: The Foundation of Governance"
             },
             {
               "level": 3,
-              "text": "三、权力的边界:保障自由的结构性护栏"
+              "text": "III. The Boundaries of Power: Structural Guardrails for Freedom"
             },
             {
               "level": 4,
-              "text": "第一道护栏:中保的边界"
+              "text": "First Guardrail: The Boundary of the Mediator"
             },
             {
               "level": 4,
-              "text": "第二道护栏:功能的边界"
+              "text": "Second Guardrail: The Boundary of Function"
             },
             {
               "level": 4,
-              "text": "第三道护栏:管辖的边界"
+              "text": "Third Guardrail: The Boundary of Jurisdiction"
             },
             {
               "level": 4,
-              "text": "第四道护栏:申诉的机制"
+              "text": "Fourth Guardrail: The Mechanism of Appeal"
             },
             {
               "level": 3,
-              "text": "四、使徒性网络:超越孤立的治理生态"
+              "text": "IV. The Apostolic Network: A Governance Ecology Beyond Isolation"
             },
             {
               "level": 4,
-              "text": "1. 网络的节点:自治的 Oikos 与枢纽城市"
+              "text": "1. Nodes of the Network: Autonomous Oikoi and Hub Cities"
             },
             {
               "level": 4,
-              "text": "2. 网络的神经系统:流动的同工"
+              "text": "2. The Nervous System of the Network: Itinerant Coworkers"
             },
             {
               "level": 4,
-              "text": "3. 网络的血液循环:资源的互通"
+              "text": "3. The Circulatory System of the Network: Sharing of Resources"
             },
             {
               "level": 4,
-              "text": "4. 网络的治理:书信与为父的权柄"
+              "text": "4. The Governance of the Network: Letters and Fatherly Authority"
             },
             {
               "level": 3,
-              "text": "本章小结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [
-            "以弗所书 4:12",
-            "提摩太前书 2:5",
-            "提摩太前书 5:19-20",
-            "马可福音 10:42-44"
+            "Eph 4:12",
+            "1 Tim 2:5",
+            "1 Tim 5:19-20",
+            "Mark 10:42-44"
           ],
           "keyTerms": [
             "diakonos",
             "Oikos",
-            "契约",
-            "无权强制干涉",
-            "轻易",
-            "吩咐"
+            "contract",
+            "no right to coerce or interfere",
+            "not easily",
+            "command"
           ],
           "questions": {
             "guided": [
-              "本章论证保罗在提摩太前书 3 章所列的监督资格清单，建立了一个\"不可逆的逻辑方向\"。请解释：（甲）这个逻辑的方向是什么（不是\"能治理教会就能治理家庭\"，而是……）？（乙）从这个不可逆逻辑出发，新约的领袖选拔本质上是什么样的过程，而不是什么样的过程？",
-              "本章用三个希腊文关键词来定义彼得前书 5 章中的权力运作规范。请解释这三个词各自揭示了什么：（甲）katakyrieuō（辖制）——领袖被禁止的是什么？（乙）klēros（基业/产业）——这个词如何改变领袖对信徒的看法？（丙）typos（模具）——这个词如何定义治理的方式？",
-              "本章区分了\"契约\"（Contract）与\"盟约\"（Covenant）两种关系模式。请用自己的话解释：（甲）契约关系的本质是什么，当它渗入教会时会制造什么样的\"宗教消费主义\"？（乙）盟约关系的核心承诺是什么，它与契约的根本区别在哪里？",
-              "本章提出\"有限权柄论\"，列出四道结构性护栏来防止权力腐败。请依次简要描述这四道护栏的核心原则：中保的边界、功能的边界、管辖的边界、申诉的机制——并说明每道护栏的违反会导致什么后果。"
+              "This chapter argues that the list of overseer qualifications Paul lays out in 1 Timothy 3 establishes an \"irreversible logical direction.\" Please explain: (a) What is the direction of this logic (not \"if you can govern the church, you can govern the family,\" but...)? (b) Starting from this irreversible logic, what kind of process is New Testament leadership selection essentially, and what kind of process is it not?",
+              "This chapter uses three Greek keywords to define the norms of the exercise of power in 1 Peter 5. Please explain what each word reveals: (a) katakyrieuō (to lord it over) — what is the leader forbidden to do? (b) klēros (inheritance/portion) — how does this word change the leader's view of believers? (c) typos (mold/pattern) — how does this word define the manner of governance?",
+              "This chapter distinguishes between two relational models: \"Contract\" and \"Covenant.\" In your own words, explain: (a) What is the essence of a contractual relationship, and what kind of \"religious consumerism\" does it produce when it seeps into the church? (b) What is the core commitment of a covenant relationship, and where does its fundamental difference from a contract lie?",
+              "This chapter proposes a \"limited authority\" view, listing four structural guardrails to prevent the corruption of power. Briefly describe in order the core principle of each guardrail: the boundary of the mediator, the boundary of function, the boundary of jurisdiction, and the mechanism of appeal — and explain what consequences the violation of each guardrail would bring."
             ],
             "exploratory": [
-              "（经验对照）在你所接触过的教会领袖中，哪一位的影响更像\"为父的临在\"（长时间与同一群人同行、深知每个人的名字和故事）？哪一位更像\"技术化的师傅\"（传授精彩的知识、但在课程结束后便离开）？这两种模式对你生命的影响各有什么不同？",
-              "（后果分析）如果一间家教会严格按照提摩太前书 3 章的资格清单来选拔父老——优先考察其家庭关系的质量而非讲道能力——预计在实际操作中会遇到哪些阻力？（来自潜在带领者自身？来自会众的期待？来自华人教会文化的习惯？）这些阻力如何被克服？",
-              "（立场回应）有人认为：\"家教会因为规模小、关系亲密，反而更容易发生权力滥用——因为批评领袖在熟人网络中代价太高。相比之下，机构化教会有正式的章程和治理架构，反而更能制衡权力。\"请根据本章\"有限权柄论\"的四道护栏，分析这个观点的合理成分和被本章所反驳的部分。",
-              "（场景推演）假设你所在的 Oikos 父老开始用\"盟约\"的语言来阻止成员提出质疑或离开：\"你与我们立了盟约，怎么能离开？\"请根据本章\"有限权柄论\"的第三道护栏（管辖的边界）和第四道护栏（申诉的机制），分析这种做法属于对盟约语言的正当使用还是滥用，以及在这种情况下信徒有哪些合乎新约的回应选项。"
+              "(Experience comparison) Among the church leaders you have encountered, which one's influence was more like the \"presence of a father\" (walking for a long time with the same group of people, knowing each person's name and story deeply)? Which one was more like a \"technical teacher\" (imparting brilliant knowledge, but leaving once the course ended)? How did each of these two models affect your life differently?",
+              "(Consequence analysis) If a house church were to select its elders strictly according to the qualification list in 1 Timothy 3 — prioritizing the quality of family relationships over preaching ability — what resistance would you expect in actual practice? (From the potential leaders themselves? From the congregation's expectations? From the habits of Chinese church culture?) How can these obstacles be overcome?",
+              "(Position response) Some argue: \"Because house churches are small and relationally intimate, they are actually more prone to power abuse — because criticizing a leader costs too much in a network of acquaintances. By contrast, institutional churches have formal bylaws and governance structures, which can better check power.\" Using the four guardrails of this chapter's \"limited authority\" view, analyze which parts of this view are reasonable and which parts are refuted by this chapter.",
+              "(Scenario reasoning) Suppose the elders of your Oikos begin using the language of \"covenant\" to prevent members from raising questions or leaving: \"You have made a covenant with us; how can you leave?\" Using the third guardrail (the boundary of jurisdiction) and the fourth guardrail (the mechanism of appeal) of this chapter's \"limited authority\" view, analyze whether this practice is a legitimate use or an abuse of covenant language, and what New Testament-consistent options believers have for responding in such a situation."
             ],
             "practical": []
           }
         },
         {
           "id": "chapter10",
-          "title": "第十章 国度的权能",
-          "kicker": "第四部 治理与秩序：Oikonomia",
+          "title": "Chapter 10: The Power of the Kingdom",
+          "kicker": "Part 4: Governance and Order: Oikonomia",
           "href": "../book2/chapter10.html",
-          "summary": "本章开篇以一个尖锐的对比切入：为何没有建筑、没有预算、没有政治靠山的初代教会能\"搅乱天下\"，而拥有最顶尖设备和精细管理的现代教会却常显无力？作者以保罗的\"Dunamis（权能）\"概念为核心，论证一个看似悖论的命题：Oikos 的简朴结构不是阻碍权能的简陋，反而是最大化承载圣灵权能的必要条件。这一\"简朴与能力的倒置\"植根于基督自身的 Kenosis（虚己）——\"倒空是被充满的前提\"。本章进而揭示圣灵与玛门在本体上的互斥性，论证祷告（特别是 homothumadon 同心合意的祷告）是 Oikos 的唯一供能管道，并以\"彼得的空口袋原则\"说明物质资源的充裕如何系统性地降低教会对圣灵的依赖。最后，本章从属灵争战的角度，论证 Oikos 的去中心化和隐形性构成独特的战略优势——中国家庭教会七十年的历史是最有力的实证。",
+          "summary": "The chapter opens with a sharp contrast: how was it that the early church—with no buildings, no budget, and no political backing—could \"turn the world upside down,\" while the modern church, possessing the finest equipment and the most careful management, so often appears powerless? The author centers his argument on Paul's concept of \"Dunamis (power),\" arguing a seemingly paradoxical proposition: the simple structure of Oikos is not a crudeness that hinders power, but rather the necessary condition for maximizing the carrying capacity of the Holy Spirit's power. This \"inversion of simplicity and power\" is rooted in Christ's own Kenosis (self-emptying)—\"emptying is the precondition for being filled.\" The chapter then reveals the ontological mutual exclusivity of the Holy Spirit and Mammon, arguing that prayer (especially homothumadon, united prayer of one accord) is Oikos's only channel of power supply, and uses \"Peter's empty pockets principle\" to show how an abundance of material resources systematically lowers the church's dependence on the Holy Spirit. Finally, from the standpoint of spiritual warfare, the chapter argues that Oikos's decentralization and invisibility constitute a unique strategic advantage—the seventy-year history of the Chinese house church is the most powerful evidence.",
           "outline": [
             {
               "level": 3,
-              "text": "一、权能的本体论:圣灵是唯一的能源"
+              "text": "I. The Ontology of Power: The Holy Spirit Is the Sole Energy Source"
             },
             {
               "level": 4,
-              "text": "1. 能力的来源:从\"上头\"来"
+              "text": "1. The Source of Power: From \"On High\""
             },
             {
               "level": 4,
-              "text": "2. 虚己(Kenosis):权能的神学机制"
+              "text": "2. Kenosis: The Theological Mechanism of Power"
             },
             {
               "level": 4,
-              "text": "3. 简朴的必然性:玛门与圣灵的互斥"
+              "text": "3. The Necessity of Simplicity: Mammon and the Spirit Are Mutually Exclusive"
             },
             {
               "level": 3,
-              "text": "二、祷告的本体论:Oikos 的\"供能系统\""
+              "text": "II. The Ontology of Prayer: Oikos's \"Energy Supply System\""
             },
             {
               "level": 4,
-              "text": "1. 从\"个人内省\"到\"群体地震\":Homothumadon 的权能"
+              "text": "1. From \"Personal Introspection\" to \"Community Earthquake\": The Power of Homothumadon"
             },
             {
               "level": 4,
-              "text": "2. 软弱的保障:彼得的空口袋原则"
+              "text": "2. The Safeguard of Weakness: Peter's Empty Pocket Principle"
             },
             {
               "level": 3,
-              "text": "三、简朴结构的战略优势:属灵争战的载体"
+              "text": "III. The Strategic Advantage of a Simple Structure: A Vehicle for Spiritual Warfare"
             },
             {
               "level": 4,
-              "text": "1. 属灵权柄的运行:从少数人的舞台到全体信徒的责任"
+              "text": "1. The Operation of Spiritual Authority: From the Stage of a Few to the Responsibility of All Believers"
             },
             {
               "level": 4,
-              "text": "2. 简朴作为对\"权势\"的结构性反制"
+              "text": "2. Simplicity as a Structural Countermeasure to the \"Powers\""
             },
             {
               "level": 4,
-              "text": "3. 隐形(Invisibility)作为属灵战略"
+              "text": "3. Invisibility as a Spiritual Strategy"
             },
             {
               "level": 3,
-              "text": "本章小结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [
-            "使徒行传 1:8",
-            "哥林多前书 2:4-5",
-            "哥林多后书 12:9-10",
-            "马太福音 6:24"
+            "Acts 1:8",
+            "1 Cor 2:4-5",
+            "2 Cor 12:9-10",
+            "Matt 6:24"
           ],
           "keyTerms": [
             "Oikos",
             "Dunamis",
-            "软弱",
-            "完全",
-            "本体论陈述",
-            "思维方式",
-            "同心合意",
-            "神学含义",
-            "结构性免疫力",
-            "心态"
+            "weakness",
+            "made perfect",
+            "ontological statement",
+            "way of thinking",
+            "one accord",
+            "theological meaning",
+            "structural immunity",
+            "mindset"
           ],
           "questions": {
             "guided": [
-              "本章提出\"简朴与能力的倒置\"命题，并为它找到了一个\"基督论的根基\"而非\"经济学法则\"。请解释：（甲）Kenosis（虚己）这个词的字面意思是什么？（乙）基督在地上的事奉是依靠神性特权运作的，还是依靠另一种方式？路加福音如何描述这种方式？（丙）\"倒空是被充满的前提\"这条法则如何从基督论转化为教会论的原则？",
-              "本章用\"彼得的空口袋原则\"来阐释简朴的属灵意义。请重述这个原则：（甲）彼得在美门口的处境是什么？（乙）他\"空口袋\"的状态如何逼出了一件\"有钱可以做到\"和\"有钱反而做不到\"的事？（丙）作者从这个场景中提炼出了一个关于物质资源与圣灵依赖之间什么样的关系？",
-              "本章强调 homothumadon（同心合意）祷告是初代教会的核心动力来源，并指出这种深度合一在大型聚会中很难真正实现。请解释：（甲）homothumadon的字面意思和描述的属灵状态是什么？（乙）为什么在十几人的 Oikos 中，这种合一比在数百人的礼堂里更有可能真实发生？（丙）使徒行传 4:31 记载了这次祷告的物理性结果——\"聚会的地方震动\"——这个事件的神学含义是什么？",
-              "本章从属灵争战的角度论证 Oikos 的简朴具有\"结构性免疫力\"。请解释：（甲）机构化教会的有形资产（建筑、财务、公开头衔）在逼迫来临时，为何反而成为最脆弱的环节？（乙）Oikos 的\"隐形性\"（无招牌、散布居民区、无公开宗教头衔）如何构成一种\"无形可摧\"的战略优势？中国教会历史提供了什么样的实证？"
+              "This chapter sets forth the proposition of \"the inversion of simplicity and power\" and grounds it in a \"Christological foundation\" rather than an \"economic principle.\" Please explain: (a) What is the literal meaning of the word Kenosis (self-emptying)? (b) Did Christ's earthly ministry operate by relying on divine privilege, or by another way? How does Luke's Gospel describe this way? (c) How does this principle—\"emptying is the precondition for being filled\"—translate from Christology into ecclesiology?",
+              "This chapter uses \"Peter's empty pockets principle\" to illustrate the spiritual meaning of simplicity. Please restate this principle: (a) What was Peter's situation at the Beautiful Gate? (b) How did his \"empty pockets\" state force out something that \"money could accomplish\" and that \"money, on the contrary, could not accomplish\"? (c) What relationship between material resources and dependence on the Holy Spirit does the author extract from this scene?",
+              "This chapter stresses that homothumadon (united) prayer is the core source of power for the early church, and points out that this depth of unity is very difficult to genuinely realize in large gatherings. Please explain: (a) What is the literal meaning of homothumadon, and what spiritual state does it describe? (b) Why is this kind of unity more likely to genuinely occur in an Oikos of a dozen or so people than in an auditorium of several hundred? (c) Acts 4:31 records the physical result of this prayer—\"the place where they were gathered together was shaken\"—what is the theological significance of this event?",
+              "This chapter argues from the angle of spiritual warfare that Oikos's simplicity possesses a \"structural immunity.\" Please explain: (a) Why do the institutional church's tangible assets (buildings, finances, public titles) become the most vulnerable link when persecution arrives? (b) How does Oikos's \"invisibility\" (no signboard, scattered through residential neighborhoods, no public religious titles) constitute a strategic advantage of being \"invisible and therefore indestructible\"? What evidence does the history of the Chinese church provide?"
             ],
             "exploratory": [
-              "（经验对照）你是否在教会历史、宣教历史或个人经验中，见过\"物质资源匮乏而属灵权能充沛\"的真实案例？也是否见过\"资源丰富而属灵力量衰退\"的案例？这两种经历对你理解本章的命题有什么帮助或挑战？",
-              "（后果分析）本章论证，当一间教会将越来越多的信心从圣灵转移到机构资源上时，会经历一种\"缓慢的、不自觉的能源替换\"，最终圣灵在功能上被玛门取代——虽然口头上圣灵仍被挂在嘴边。你认为这种替换有哪些早期的可识别症状？一间教会如何才能诚实地检测自己的\"真实能源来源\"？",
-              "（立场回应）有人说：\"大型的、资源丰富的教会同样可以经历圣灵的大能运行——历史上不乏这样的例子，比如历次复兴运动中的大型聚会。本章把简朴与圣灵权能挂钩，是对有形资源的过度否定，也是对大型教会的不公平批判。\"请根据本章的论证——特别是关于\"心态而非形态\"的那段澄清——回应这个反对意见。作者真正要批判的是什么？他明确承认了什么？",
-              "（场景推演）假设一个家庭小组决定在未来一个月尝试将每次聚会的三分之一时间用于\"同心合意的代祷\"——不是形式化的轮流祷告，而是以具体的人、具体的处境、具体的属灵需要为焦点的深度合一祷告。你预计在操作层面会遇到哪些实际困难（时间节奏、成员的属灵预备、祷告习惯的差异）？你会建议怎样一步一步地引导这个转变？"
+              "(Experiential comparison) In church history, missionary history, or your personal experience, have you seen real cases of \"scarcity of material resources yet an abundance of spiritual power\"? Have you also seen cases of \"abundant resources yet a decline in spiritual strength\"? How do these two kinds of experience help or challenge your understanding of this chapter's proposition?",
+              "(Consequence analysis) This chapter argues that when a church transfers more and more of its trust from the Holy Spirit to institutional resources, it undergoes a kind of \"slow, unconscious energy substitution,\" until finally the Holy Spirit is functionally replaced by Mammon—even though the Holy Spirit is still kept on people's lips. What early, recognizable symptoms of this substitution can you identify? How can a church honestly test its \"true source of energy\"?",
+              "(Position response) Some say: \"Large, resource-rich churches can equally experience the powerful working of the Holy Spirit—history is not lacking in such examples, such as the large gatherings in the successive revival movements. This chapter's linkage of simplicity with the Holy Spirit's power is an excessive denial of tangible resources and an unfair critique of large churches.\" Based on this chapter's argument—especially the clarification about \"mindset rather than form\"—respond to this objection. What is the author truly critiquing? What does he explicitly acknowledge?",
+              "(Scenario projection) Suppose a home group decides that in the coming month it will try devoting one-third of each gathering's time to \"united intercessory prayer\"—not a formalized round-robin of prayers, but deep, united prayer focused on specific people, specific situations, and specific spiritual needs. What practical difficulties do you anticipate at the operational level (the pacing of time, the spiritual preparation of the members, differences in prayer habits)? How would you suggest guiding this transition step by step?"
             ],
             "practical": []
           }
@@ -1217,796 +1217,796 @@ window.COURSEWARE_DATA = Object.freeze({
       ]
     },
     {
-      "title": "第五部 生命的传递",
+      "title": "Part 5: The Transmission of Life",
       "chapters": [
         {
           "id": "chapter11",
-          "title": "第十一章 门徒栽培的失落——被系统神学省略的环节",
-          "kicker": "第五部 生命的传递",
+          "title": "Chapter 11: The Loss of Discipleship — A Stage Omitted by Systematic Theology",
+          "kicker": "Part 5: The Transmission of Life",
           "href": "../book2/chapter11.html",
-          "summary": "本章诊断一个被普遍忽略的神学盲区：门徒栽培在传统系统神学的目录里找不到独立的位置，被碎片化地分散进成圣论、教会论与宣教学，以致\"一个生命如何从另一个生命中生长出来\"从未被当作独立的命题来追问。作者从四个层面展开诊断：在内容上，启蒙教育止于\"圣经扫盲\"，能生产\"有知识的信徒\"却难生产\"有智慧的父亲\"，系统神学有发达的成圣论却无\"成熟论\"；在形式上，一对多的讲台独白在结构上排除了\"处境中的对话\"，而后者（如耶稣训练十二门徒的三个案例所示）才是培育属灵分辨力的首要方式；在目标上，教会评价体系的隐性逻辑是\"留住人\"，与圣经门训\"差派人\"的本体逻辑彼此侵蚀；在标准上，本应居于中心的\"分辨力\"被\"听话\"这件赝品悄悄顶替。四重诊断共同指向一个结论：传统门训的缺陷不在于做错了什么，而在于它从来没有被作为一个独立的神学命题来追问。",
+          "summary": "This chapter diagnoses a theological blind spot that is widely overlooked: discipleship finds no independent place in the catalog of traditional systematic theology, but is fragmented and scattered into the doctrines of sanctification, ecclesiology, and missiology—with the result that \"how one life grows out of another life\" has never been pursued as an independent proposition. The author unfolds the diagnosis on four levels: in **content**, catechetical education stops at \"biblical literacy,\" able to produce \"believers with knowledge\" yet struggling to produce \"fathers with wisdom\"—systematic theology has a well-developed doctrine of sanctification but no \"doctrine of maturity\"; in **form**, the one-to-many monologue from the platform structurally excludes \"dialogue within context,\" and it is the latter (as shown in the three cases of Jesus training the twelve disciples) that is the primary means of cultivating spiritual discernment; in **goal**, the hidden logic of the church's evaluation system is \"retaining people,\" which erodes the ontological logic of biblical discipleship to \"send people out\"; in **standard**, \"discernment,\" which should occupy the center, is quietly displaced by the counterfeit of \"obedience.\" The fourfold diagnosis points to one conclusion: the defect of traditional discipleship is not that it does something wrong, but that it has never been pursued as an independent theological proposition.",
           "outline": [
             {
               "level": 3,
-              "text": "一、启蒙教育的天花板——停留在\"圣经扫盲\"的神学训练"
+              "text": "I. The Ceiling of Enlightenment Education — Theological Training That Stops at \"Biblical Literacy\""
             },
             {
               "level": 3,
-              "text": "二、形式的局限——处境中的对话与讲台上的独白"
+              "text": "II. The Limitation of Form — Contextual Dialogue vs. Monologue from the Pulpit"
             },
             {
               "level": 3,
-              "text": "三、目标的偷换——从\"留住人\"到\"差派人\""
+              "text": "III. The Substitution of Goals — From \"Retaining People\" to \"Sending People\""
             },
             {
               "level": 3,
-              "text": "四、标准的失落——分辨力被\"听话\"所取代"
+              "text": "IV. The Loss of the Standard — Discernment Replaced by \"Obedience\""
             },
             {
               "level": 3,
-              "text": "本章小结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [
-            "希伯来书 5:12–14"
+            "Heb 5:12-14"
           ],
           "keyTerms": [
-            "内容",
-            "形式",
-            "目标",
-            "标准",
-            "知识扫盲教育",
-            "知识本身偶像化",
-            "定义边界",
-            "隐性激励机制",
-            "慎思明辨",
-            "命令式",
-            "知识传递",
-            "生命示范"
+            "content",
+            "form",
+            "goal",
+            "standard",
+            "enlightenment education",
+            "idolization of knowledge itself",
+            "defining boundaries",
+            "hidden incentive mechanisms",
+            "deliberative discernment (phronesis)",
+            "imperative",
+            "transmission of knowledge",
+            "life demonstration"
           ],
           "questions": {
             "guided": [
-              "作者区分了\"成圣论\"与\"成熟论\"。请解释：（甲）传统成圣论主要聚焦于哪一种关系（个体与神的垂直关系，还是生命与生命之间的传递）？（乙）希伯来书 5:12\"本该作师傅\"为\"成熟\"加上了哪一个被传统忽略的维度？（丙）为什么作者说一个知识渊博的信徒在新约的判断下仍可能是\"吃奶的\"？",
-              "本章用耶稣的三个案例（该撒利亚腓立比、往迦百农的路上、提比哩亚的海边）论证\"处境中的对话\"。请任选一个案例说明：耶稣所用的形式（私下的、具体的、一对一或小组的对话）与祂所要塑造的能力（分辨、谦卑、恢复）之间，为什么是无法拆开的？",
-              "本章指出，以\"内容递进\"为唯一逻辑的教育体系会把知识本身偶像化——知识从工具变成\"属灵的文凭\"。请结合你观察到的情况讨论：当知识被偶像化时，教会中最容易被忽略的群体是谁？哪些真实的属灵品质反而被低估了？",
-              "作者提出\"留住人\"与\"差派人\"在事工天平上彼此侵蚀。请解释：（甲）保罗与提摩太的关系，其终点是什么（终身助理，还是被差派独立作战）？（乙）创世记 2:24 的\"离开\"为什么被作者用来说明健康的养育以\"预备离开\"为目标？（丙）为什么作者说教会的评估系统常常\"奖励不成熟、惩罚成熟\"？",
-              "本章指出\"分辨力\"被\"听话\"所顶替。请解释：（甲）保罗在腓立比书 1:9-10 所求的\"分别是非\"是哪一种层面的辨别？（乙）林前 14:29\"慎思明辨\"在原文中是命令式，这对\"我只是在顺服领袖\"这一说法构成了什么挑战？"
+              "The author distinguishes \"the doctrine of sanctification\" from \"the doctrine of maturity.\" Please explain: (a) Which kind of relationship does traditional sanctification chiefly focus on (the vertical relationship between the individual and God, or the transmission between life and life)? (b) What dimension—traditionally overlooked—does \"you ought to be teachers\" in Hebrews 5:12 add to \"maturity\"? (c) Why does the author say that under the New Testament's judgment, a believer with deep knowledge can still be \"feeding on milk\"?",
+              "This chapter uses three of Jesus' cases (Caesarea Philippi, the road to Capernaum, the shore of the Sea of Tiberias) to argue for \"dialogue within context.\" Choose any one of the cases and explain: why are the **form** Jesus used (private, specific, one-on-one or small-group conversation) and the **capacity** He aimed to shape (discernment, humility, restoration) inseparable?",
+              "This chapter points out that an educational system whose sole logic is \"content progression\" will idolize knowledge itself—knowledge changes from a tool into a \"spiritual diploma.\" Drawing on what you have observed, discuss: when knowledge is idolized, which group in the church is most easily overlooked? Which genuine spiritual qualities are instead underestimated?",
+              "The author proposes that \"retaining people\" and \"sending people out\" erode each other on the scales of ministry. Please explain: (a) What is the end point of Paul's relationship with Timothy (a lifelong assistant, or being sent out to fight independently)? (b) Why does the author use the \"leaving\" of Genesis 2:24 to show that healthy nurturing aims at \"preparing for departure\"? (c) Why does the author say the church's evaluation system often \"rewards immaturity and punishes maturity\"?",
+              "This chapter points out that \"discernment\" is displaced by \"obedience.\" Please explain: (a) What level of discernment is Paul asking for when he prays in Philippians 1:9-10 to \"discern what is best\"? (b) In the original text, the \"weigh what is said\" of 1 Corinthians 14:29 is an imperative—what challenge does this pose to the claim \"I am just obeying the leaders\"?"
             ],
             "exploratory": [
-              "（经验对照）回顾你自己的属灵成长：你\"判断力\"上的长进，更多来自听道与读书，还是来自在真实处境中一次次尝试、犯错、再被人陪着复盘？这对你理解\"分辨力像肌肉一样被磨出来\"有何印证或挑战？",
-              "（现状诊断）你所在的群体，是否存在\"信主越久＝知道越多\"却不必然\"判断越准\"的现象？若有，你认为根源是\"教什么\"的问题，还是\"怎么教\"的问题？",
-              "（深度反思）作者引用来 5:14 指出，\"心窍习练得通达\"——分辨力像运动员的肌肉一样被训练出来。在你的信仰经历中，有没有哪一次\"判断失误\"后来反而成为你成长的关键节点？如果有人正在经历\"错误判断后的羞耻\"，你会怎样帮助他把失败转化为习练的阶梯？",
-              "（立场回应）有人说：\"教会当然要尽力留住人，流失意味着牧养失败。\"请根据本章的论证回应：作者否定的究竟是\"关心人留下\"，还是\"把留住人放在差派人之上\"？二者的差别在哪里？",
-              "（自我省察）在你的群体里，\"顺服、不制造麻烦\"是否常被当作\"属灵成熟\"的标志？一个敢于拿着圣经发问的人，通常会得到怎样的对待？这反映了怎样的成熟观？"
+              "(Experiential comparison) Look back on your own spiritual growth: has your progress in \"judgment\" come more from listening to sermons and reading, or from trying again and again in real situations, making mistakes, and then having someone walk alongside you in reviewing what happened? How does this confirm or challenge your understanding that \"discernment is worn out like a muscle\"?",
+              "(Diagnosis of the present situation) In your group, is there a phenomenon in which \"the longer one believes, the more one knows\"—yet this does not necessarily mean \"the more accurate one's judgments\"? If so, do you think the root cause is a question of \"what is taught\" or a question of \"how it is taught\"?",
+              "(Deep reflection) Citing Hebrews 5:14, the author points out that their \"powers of discernment [are] trained by constant practice\"—discernment is trained like an athlete's muscle. In your faith journey, has there ever been a \"misjudgment\" that later became a pivotal point of growth for you? If someone is currently experiencing \"shame after a wrong judgment,\" how would you help him turn failure into a ladder of practice?",
+              "(Position response) Some say: \"Of course the church must do its best to retain people; attrition means the failure of shepherding.\" Based on this chapter's argument, respond: is what the author rejects precisely \"caring that people stay,\" or \"placing the retention of people above sending them out\"? Where is the difference between the two?",
+              "(Self-examination) In your group, are \"obedience and not causing trouble\" often treated as a mark of \"spiritual maturity\"? How is a person who dares to raise questions with the Bible in hand usually treated? What view of maturity does this reflect?"
             ],
             "practical": [
-              "本周尝试一次\"处境中的对话\"而非\"单向的教导\"：找一位你正在带领或同行的弟兄姊妹，不急于给答案，而是就他当下真实的一个处境，用提问帮助他自己作出属灵判断，并陪他一起回到圣经。"
+              "This week, try once \"dialogue within context\" rather than \"one-way teaching\": find a brother or sister you are currently leading or walking alongside, and without rushing to give answers, take one real situation they are currently in, use questions to help them make their own spiritual judgment, and walk with them back to the Scriptures."
             ]
           }
         },
         {
           "id": "chapter12",
-          "title": "第十二章 门徒栽培的原则——回归圣经的原型",
-          "kicker": "第五部 生命的传递",
+          "title": "Chapter 12: Principles of Discipleship",
+          "kicker": "Part 5: The Transmission of Life",
           "href": "../book2/chapter12.html",
-          "summary": "本章从圣经中提取门徒栽培的经典原则。它以申命记 6 章为原型（该原型的释经已在第四章完成，本章只提取其操作含义），归纳出四条原则：门训者自己的生命先于门训的内容；教导是\"磨\"进去的（shanan）而非\"讲完\"就算；四个生活场景（坐、行、躺、起）使全部生活成为门训的舞台；父亲——而非宗教专家——是第一执行者。随后，本章循着耶稣（同在先于差派、以问题代替答案、浸泡式共同生活）与保罗（提后 3:10-11 所证的\"教导与示范合一\"，didaskalia与typos缺一不可）的实践把原则坐实。在此基础之上，本章进一步展开三个关键推论：亲密关系的三重递进（委身→信任→敞开）决定了门训所能抵达的深度，且只能在家庭式的盟约关系中实现；全人塑造的原则要求门训涵盖生活的全部面向，超出课堂的辐射半径；长老的首要角色是装备父亲而非取代父亲，以\"交托\"（提后 2:2）取代\"代劳\"。",
+          "summary": "This chapter draws the classic principles of discipleship out of Scripture. Taking Deuteronomy 6 as its prototype (the exegesis of that prototype was completed in chapter four; this chapter only draws out its operational implications), it sums up four principles: the discipler's own life comes before the content of discipleship; teaching is \"ground into\" (*shanan*) rather than finished the moment it has been \"talked through\"; four life scenarios (sitting, walking, lying down, rising up) make all of life the stage for discipleship; and the father—not the religious expert—is the first executor. The chapter then anchors these principles in the practice of Jesus (being with precedes sending out, questions take the place of answers, immersive shared life) and of Paul (the \"unity of teaching and example\" witnessed in 2 Tim 3:10-11, in which *didaskalia* and *typos* are each indispensable). On this foundation, the chapter unfolds three further key inferences: the threefold progression of intimacy (commitment → trust → openness) determines the depth that discipleship can reach, and it can only be realized within a family-like covenant relationship; the principle of whole-person formation requires discipleship to cover every dimension of life, beyond the reach of a classroom; and the elders' primary role is to equip fathers rather than replace them, substituting \"entrusting\" (2 Tim 2:2) for \"doing it for them.\"",
           "outline": [
             {
               "level": 3,
-              "text": "一、从原型到原则——申命记 6 章交给今日门训者的四件事"
+              "text": "I. From Prototype to Principles—Four Things Deuteronomy 6 Gives to Today's Disciple-Makers"
             },
             {
               "level": 3,
-              "text": "二、耶稣与保罗——把原型化为可传承的方法"
+              "text": "II. Jesus and Paul—Transforming the Prototype into a Transmissible Method"
             },
             {
               "level": 4,
-              "text": "1. 耶稣的流动 Oikos——申命记 6 章的属灵家庭化"
+              "text": "1. Jesus' Mobile Oikos—The Spiritual Family Application of Deuteronomy 6"
             },
             {
               "level": 4,
-              "text": "2. 保罗：教导与示范的合一"
+              "text": "2. Paul: The Unity of Teaching and Demonstration"
             },
             {
               "level": 3,
-              "text": "三、亲密关系——委身、信任、敞开的三重递进"
+              "text": "III. Intimate Relationship—Commitment, Trust, Openness in Three Progressive Steps"
             },
             {
               "level": 3,
-              "text": "四、家庭是信仰传承的主阵地"
+              "text": "IV. The Household Is the Primary Site of Faith Transmission"
             },
             {
               "level": 3,
-              "text": "五、全人塑造——门训涵盖信仰与生活的全部"
+              "text": "V. Whole-Person Formation—Discipleship Covers All of Faith and Life"
             },
             {
               "level": 3,
-              "text": "六、长老的角色——装备父亲，而非取代父亲"
+              "text": "VI. The Role of Elders—Equipping Fathers, Not Replacing Them"
             },
             {
               "level": 3,
-              "text": "本章小结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [
-            "提摩太后书 2:2",
-            "申命记 6:6"
+            "2 Tim 2:2",
+            "Deut 6:6"
           ],
           "keyTerms": [
-            "共同生活",
-            "交托",
-            "透镜",
-            "血缘限制",
-            "看见",
-            "经历",
-            "深度",
-            "替换",
-            "包办一切教导"
+            "shared life",
+            "entrusting",
+            "lens",
+            "limits of bloodline",
+            "seeing",
+            "experiencing",
+            "depth",
+            "replacement",
+            "doing it for them"
           ],
           "questions": {
             "guided": [
-              "本章把申命记 6 章提取为四条操作原则。请任选两条说明：（甲）\"门训者的生命先于门训的内容\"为什么是整段经文的第一前提？（乙）shanan（磨快）所预设的\"重复、不止息\"如何否定了以\"课程\"为核心的现代门训逻辑？",
-              "保罗在提后 3:10-11 列举了\"教训\"与\"品行、志向、信心、宽容、爱心、忍耐\"两个层次。请解释：为什么第一层（didaskalia）可以写在纸上交付，第二层（typos，被击打出来的印子）却\"必须被看见\"？\"没有教导的示范\"与\"没有示范的教导\"各自的缺陷是什么？",
-              "作者提出亲密关系的三重递进——委身、信任、敞开。请解释这三者为何是\"层层生发\"而非彼此并列；并说明现代堂会中\"行政性的委身\"与\"礼仪性的委身\"为什么无法承载真正的门训。",
-              "本章主张\"家庭是信仰传承的主阵地，大聚会只能辅助\"，同时为辅助机制留出了正当的位置。请说明：（甲）儿童主日学、青少年事工在什么情形下是\"必需的补位\"？（乙）作者所要否定的，为什么不是机制的存在，而是它\"被当成 A 计划\"？（丙）\"长老装备父亲而非取代父亲\"（提后 2:2）如何纠正\"长老包办教导\"的结构性错误？",
-              "作者提出亲密关系的三重递进——委身、信任、敞开。请解释：（甲）\"行政性的委身\"（填表、宣誓、排班）与\"对具体之人的委身\"（属灵父子/母女）之间，本质区别是什么？（乙）为什么作者说\"委身生信任、信任生敞开\"是一条层层生发的链条，抽掉第一环后面的就无从谈起？（丙）这种深度在大型堂会的结构中为何在结构上被排除？",
-              "作者在\"全人塑造\"一节中论证，摩西律法所规范的不只是宗教生活，而是全部生活（饮食、土地、借贷、婚姻、司法、公共卫生）。请解释：（甲）这一事实如何说明信仰与生活不可分割？（乙）为什么\"先阐释真理、再补上几条应用\"的讲道模式，与申命记 6 章\"信仰浸泡在全部生活里\"的逻辑背道而驰？（丙）保罗在提多书 2 章对不同角色（老年妇人、少年妇人、提多自己）的具体训诲，如何进一步支持\"门训必须是全人塑造\"？"
+              "This chapter distills Deuteronomy 6 into four operational principles. Please choose any two and explain: (a) Why is \"the discipler's life comes before the content of discipleship\" the first premise of the whole passage? (b) How does the \"repetition, unceasingness\" presupposed by *shanan* (to sharpen) negate the modern, \"curriculum\"-centered logic of discipleship?",
+              "In 2 Tim 3:10-11 Paul lists two levels, \"teaching\" and \"conduct, aim in life, faith, patience, love, steadfastness.\" Please explain: why can the first level (*didaskalia*) be written on paper and handed over, while the second (*typos*, the impression struck into someone) \"must be seen\"? What are the respective defects of \"example without teaching\" and \"teaching without example\"?",
+              "The author proposes a threefold progression of intimacy—commitment, trust, openness. Please explain why these three \"give rise to one another layer by layer\" rather than standing side by side; and explain why \"administrative commitment\" and \"ritual commitment\" in the modern church are unable to carry true discipleship.",
+              "This chapter argues that \"the family is the main front for passing on faith; large gatherings can only assist,\" while still leaving a legitimate place for assisting mechanisms. Please explain: (a) In what circumstances are children's Sunday school and youth ministry \"necessary supplementation\"? (b) Why is what the author negates not the existence of mechanisms, but their \"being treated as Plan A\"? (c) How does \"elders equip fathers rather than replace fathers\" (2 Tim 2:2) correct the structural error of \"elders monopolizing the teaching\"?",
+              "The author proposes a threefold progression of intimacy—commitment, trust, openness. Please explain: (a) What is the essential difference between \"administrative commitment\" (filling out forms, taking oaths, scheduling shifts) and \"commitment to a specific person\" (spiritual father-son / mother-daughter)? (b) Why does the author say \"commitment gives birth to trust, trust gives birth to openness\" is a chain that generates itself layer by layer, so that if the first link is removed, the rest become impossible to speak of? (c) Why is this depth structurally excluded in the structure of the large church?",
+              "In the \"whole-person formation\" section, the author argues that what Moses' law regulated was not merely religious life but all of life (food, land, lending, marriage, justice, public health). Please explain: (a) How does this fact show that faith and life cannot be separated? (b) Why does the preaching model of \"first expound the truth, then tack on a few applications\" run directly counter to Deuteronomy 6's logic that \"faith is soaked into all of life\"? (c) How do Paul's specific instructions to different roles in Titus 2 (older women, younger women, Titus himself) further support that \"discipleship must be whole-person formation\"?"
             ],
             "exploratory": [
-              "（经验对照）在你的信仰传承中，哪些东西是你\"听讲理解\"得来的，哪些是你长期\"看见并吸收\"一位属灵长者而来的？这两类收获在你生命中的分量是否相同？",
-              "（现状诊断）你所在群体的门训，更接近\"固定时间＋固定地点＋固定教材＋结束\"的课程，还是\"坐、行、躺、起\"渗透全部生活的陪伴？要向后者靠近，最现实的第一步是什么？",
-              "（立场回应）有人说：\"门训交给专业同工更有保障，普通父母又没受过训练。\"请根据本章回应：父母\"不会\"门训，在多大程度上是\"被制造出来的结果\"？教会真正该做的是替父母把活干了，还是装备父母自己？",
-              "（场景推演）若你要在自己的 Oikos 里恢复\"以家庭为主阵地\"的门训，你会怎样既邀请父母重新承担第一教师的责任，又不让那些处境特殊（单亲、配偶不信）的家庭感到被论断？",
-              "（实践辨别）作者论证\"长老装备父亲而非取代父亲\"（提后 2:2）。在具体处境中，请试着分辨以下两种牧养方式之间的差异：（甲）一位长老看到某位父亲不会教导孩子，就主动把所有孩子接去亲自教导——这是\"代劳\"还是\"装备\"？（乙）另一位长老花时间与这位父亲一起读经，邀请他旁听自己如何与孩子对话，然后鼓励他下一次自己尝试——这是\"代劳\"还是\"装备\"？两者在短期和长期分别会产生什么不同的果效？"
+              "(Experience comparison) In your faith tradition, which things did you receive by \"hearing and understanding,\" and which did you gain over a long time by \"seeing and absorbing\" an older spiritual figure? Do these two kinds of gain carry equal weight in your life?",
+              "(Current situation diagnosis) Is the discipleship in your community closer to a course of \"fixed time + fixed place + fixed materials + an ending,\" or to accompaniment that permeates all of life—\"sitting, walking, lying down, rising up\"? To move toward the latter, what is the most realistic first step?",
+              "(Position response) Some say: \"Discipleship is more reliable in the hands of professional staff; ordinary parents have never been trained.\" Please respond in light of this chapter: to what extent is parents' \"inability\" to disciple a \"manufactured result\"? Is what the church really should do to do the work for parents, or to equip the parents themselves?",
+              "(Scenario extrapolation) If you were to restore \"the family as the main front\" of discipleship within your own Oikos, how would you invite parents to take up again the responsibility of being the first teacher, without letting families in special situations (single parents, an unbelieving spouse) feel judged?",
+              "(Practice discernment) The author argues that \"elders equip fathers rather than replace fathers\" (2 Tim 2:2). In a concrete situation, try to discern the difference between the following two pastoral approaches: (a) An elder sees that a father cannot teach his children, and so takes the initiative to gather all the children and teach them himself—is this \"doing it for them\" or \"equipping\"? (b) Another elder spends time reading Scripture with the father, invites him to sit in and observe how he talks with his own children, and then encourages him to try it himself next time—is this \"doing it for them\" or \"equipping\"? What different fruit, in the short term and in the long term, do the two approaches produce?"
             ],
             "practical": [
-              "本周在一个真实的生活场景（餐桌、车上、睡前）里，与你的孩子或一位属灵儿女自然地谈论一次神的话——不设\"上课\"与\"下课\"，只把你白天所经历的同一个现实，邀请对方进入。"
+              "This week, in one real life setting (at the dinner table, in the car, before bed), naturally talk about God's word once with your child or a spiritual child—without setting \"class start\" and \"class end\"; simply invite the other person into the same reality you experienced during your day."
             ]
           }
         },
         {
           "id": "chapter13",
-          "title": "第十三章 门徒栽培的目标——分辨力与属灵生养",
-          "kicker": "第五部 生命的传递",
+          "title": "Chapter 13: The Goal of Discipleship—Discernment and Spiritual Reproduction",
+          "kicker": "Part 5: The Transmission of Life",
           "href": "../book2/chapter13.html",
-          "summary": "本章回答门徒栽培的原点问题：它究竟要栽培出什么？作者提出两个不可分割的核心目标。其一是指向内的分辨力——不是知识的总和，而是在复杂、彼此竞争的处境中辨明神旨意的实践智慧（phronesis）；它只能通过长期在处境中的\"习练\"获得，并通过对一切教导的\"慎思明辨\"（林前 14:29——保罗在此以命令式要求每一个听道者作独立判断）成为教会群体免疫系统的细胞，因而是对\"听话即成熟\"的彻底否定。其二是指向外的属灵生养力——创造使命的\"生养众多\"与救赎使命的\"使万民作门徒\"是同一条生命法则的两次颁布；一个成熟的门徒不仅能分辨，更能以示范传递信仰，从\"被生\"走向\"能生\"（提后 2:2 的四代传承），并在服侍、造就、拓张、治理四个方面受训，预备好被差派去建立新的 Oikos。两个目标在目的上完全统一：分辨力保护生养的纯度（免疫系统），生养力验证分辨力的成熟。每一个 Oikos，本质上都既是分辨力的训练场，又是生养力的发射台。",
+          "summary": "This chapter answers the origin question of discipleship: what, precisely, is it meant to produce? The author proposes two inseparable core goals. The first is inward-facing **discernment**—not the sum of knowledge, but the practical wisdom (*phronesis*) that discerns God's will in complex, competing situations; it can only be gained through long-term \"practice\" in actual situations, and through \"careful weighing\" of all teaching (1 Cor 14:29—where Paul, in the imperative, requires every listener to make an independent judgment) it becomes a cell of the church's corporate immune system; it is thus a thorough negation of \"obedience equals maturity.\" The second is outward-facing **capacity for spiritual reproduction**—the \"be fruitful and multiply\" of the creation mandate and the \"make disciples of all nations\" of the redemption mandate are two promulgations of the same law of life; a mature disciple can not only discern, but can also transmit faith by example, moving from \"being born\" to \"being able to give birth\" (the four-generation transmission of 2 Tim 2:2), and is trained in the four areas of service, building up, expansion, and governance, prepared to be sent out to establish a new Oikos. The two goals are completely unified in purpose: discernment protects the purity of reproduction (the immune system), and reproduction verifies the maturity of discernment. Every Oikos is, in essence, both a training ground for discernment and a launchpad for reproduction.",
           "outline": [
             {
               "level": 3,
-              "text": "一、目标一：属灵成熟——成为一个有分辨力的人"
+              "text": "I. Goal One: Spiritual Maturity—Becoming a Person of Discernment"
             },
             {
               "level": 4,
-              "text": "1. 从\"知道\"到\"判断\"——实践智慧的养成"
+              "text": "1. From \"Knowing\" to \"Judging\"—The Cultivation of Practical Wisdom"
             },
             {
               "level": 4,
-              "text": "2. 从\"听话\"到\"慎思明辨\"——成熟地参与教会生活"
+              "text": "2. From \"Obedience\" to \"Weighing What Is Said\"—Mature Participation in Church Life"
             },
             {
               "level": 3,
-              "text": "二、目标二：属灵生养——能够建立新的属灵家庭"
+              "text": "II. Goal Two: Spiritual Reproduction—Being Able to Establish a New Spiritual Household"
             },
             {
               "level": 4,
-              "text": "1. 从\"被生\"到\"能生\"——成熟造就门徒的能力"
+              "text": "1. From \"Being Born\" to \"Bearing\"—The Mature Capacity to Make Disciples"
             },
             {
               "level": 4,
-              "text": "2. 服侍、造就、拓张、治理——预备建立新的 Oikos"
+              "text": "2. Serving, Edifying, Expanding, Governing—Preparing to Establish a New Oikos"
             },
             {
               "level": 3,
-              "text": "三、两个目标之间的关系——分辨与生养的内在统一"
+              "text": "III. The Relationship Between the Two Goals—The Inner Unity of Discernment and Reproduction"
             },
             {
               "level": 3,
-              "text": "本章小结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [
-            "提摩太后书 2:2",
-            "腓立比书 1:9-10"
+            "2 Tim 2:2",
+            "Phil 1:9-10"
           ],
           "keyTerms": [
-            "慎思明辨",
-            "命令式",
-            "群体免疫力",
-            "四代传承结构",
-            "吸收",
-            "管道",
-            "建造人",
-            "免疫系统",
-            "分辨力",
-            "属灵生养力"
+            "deliberative discernment (phronesis)",
+            "imperative",
+            "corporate immunity",
+            "four-generation transmission structure",
+            "absorption",
+            "channel",
+            "people-building (oikodomeo)",
+            "immune system",
+            "discernment",
+            "spiritual reproductive capacity"
           ],
           "questions": {
             "guided": [
-              "作者区分\"知道\"与\"判断\"。请解释：（甲）腓立比书 1:9-10 的\"分别是非\"为什么不是\"善恶二分\"，而是在多个都有圣经依据的好选项之间的辨别？（乙）以林前 8 章\"在信心软弱者家中吃那道菜\"为例，说明\"知识告诉你原则、分辨力告诉你这一次当怎样行\"的差别。",
-              "耶稣常以提问（\"你们说我是谁\"\"你们给他们吃吧\"\"这经你们没有念过吗\"）把门徒推回\"自己必须判断\"的位置。请说明这种方法的目标，为什么不是\"让门徒能背诵答案\"，而是\"在没有老师在旁时也能自己判断\"。",
-              "本章新增了\"从听话到慎思明辨\"这一节，深入展开林前 14:29 的神学含义。请解释：（甲）保罗为什么用命令式要求\"其余的就当慎思明辨\"——使徒命令的是什么？（乙）\"群体免疫力\"的比喻中，每一个信徒相当于一个\"免疫细胞\"——如果一个信徒失去了主动分辨的能力，他在接触属灵毒素时会发生什么？（丙）在家教会的 Oikos 中，为什么从最初就鼓励发问和讨论的生态，比\"先听满几年再提问\"的生态更能培养出有分辨力的门徒？",
-              "作者用\"从被生到能生\"描述生命的自然顶点，并以提后 2:2 的四代传承说明\"倍增\"的语法。请解释：（甲）为什么\"你必须生产出一批能再生产的人\"不同于\"你自己把教导做到底\"？（乙）林前 4:15\"师傅（paidagogos）\"与\"为父\"的根本差别是什么（注意paidagogos是看顾管教的监护人，而非传授学问的教师）？",
-              "一个预备被差派的门徒需要在服侍、造就、拓张、治理四方面受训。请任选两项，说明它为何\"只能在真实的关系与处境中\"被操练，而不能仅靠课程获得。",
-              "本章详细展开\"服侍、造就、拓张、治理\"四方面的具体含义。请你根据实际处境判断：在你的 Oikos 或教会群体中，这四方面哪一项最容易被跳过或忽略？如果这一项长期缺失，会导致什么样的问题？"
+              "The author distinguishes \"knowing\" from \"judging.\" Please explain: (a) Why is \"approving what is excellent\" in Philippians 1:9-10 not a \"good/evil dichotomy,\" but a discernment among several good options each of which has biblical support? (b) Using the example in 1 Corinthians 8 of \"eating that food in the home of one who is weak in faith,\" explain the difference between \"knowledge tells you the principle; discernment tells you how to act this time.\"",
+              "Jesus often used questions (\"Who do you say I am?\" \"You give them something to eat\" \"Have you not read ...?\") to push his disciples back into the position of \"you must judge for yourselves.\" Please explain why the goal of this method is not \"to enable the disciples to recite the answer,\" but \"to be able to judge for themselves when no teacher is present.\"",
+              "This chapter adds the section \"From Obedience to Careful Discernment,\" unfolding in depth the theological meaning of 1 Cor 14:29. Please explain: (a) Why does Paul require \"let the others weigh what is said\" in the **imperative**—what is the apostle commanding? (b) In the metaphor of \"corporate immunity,\" each believer is an \"immune cell\"—if a believer loses the capacity for active discernment, what happens when he comes into contact with spiritual toxins? (c) In the Oikos of the house church, why does an ecology that encourages questioning and discussion from the very beginning cultivate disciples with discernment better than an ecology of \"first listen for several years, then ask questions\"?",
+              "The author describes the natural apex of life with \"from being born to being able to give birth,\" and uses the four-generation transmission of 2 Tim 2:2 to explain the grammar of \"multiplication.\" Please explain: (a) Why is \"you must produce a generation that can itself reproduce\" different from \"you yourself carry the teaching through to the end\"? (b) What is the fundamental difference between the \"guide\" (*paidagogos*) and the \"father\" in 1 Cor 4:15 (note that *paidagogos* is a guardian who watches over and disciplines, not a teacher who imparts learning)?",
+              "A disciple prepared to be sent out needs training in the four areas of service, building up, expansion, and governance. Choose any two and explain why each \"can only be exercised within real relationships and situations,\" and cannot be gained by courses alone.",
+              "This chapter unfolds in detail the concrete meaning of the four areas \"service, building up, expansion, and governance.\" Please judge according to your actual situation: in your Oikos or church community, which of these four areas is most easily skipped or neglected? If this area is missing for a long time, what kind of problems would result?"
             ],
             "exploratory": [
-              "（经验对照）你是否经历过一个\"两难却都说得出经文\"的抉择？回头看，真正决定你属灵成熟与否的，是你最终选了哪一个，还是你在抉择过程中内心的真实动态？",
-              "（现状诊断）\"群体免疫\"需要每一个信徒都是一个会反应的\"免疫细胞\"。你所在群体若听见一个\"似是而非\"的教导，多数人会本能地分辨，还是会因不确定或怕得罪人而消化它？",
-              "（自我省察）在你生命的影响之下，是否看得出有另一个人正慢慢长成一个成熟、能分辨的门徒？若暂时没有，本章对\"被生者\"与\"能生者\"的区分，对你是提醒还是压力？该如何健康地理解这一区分（参本章关于\"内在驱力而非机械考核\"的限定）？",
-              "（场景推演）假设你被差派到一个没有任何现成架构的新环境，要从零开始建立一个 Oikos。凭着本章所说的四方面装备，你预计最先遇到的困难是什么？你会从哪一项开始？",
-              "（整合思考）作者在最后一节论证分辨力与生养力的内在统一——\"分辨力保护生养的纯度，生养力验证分辨力的成熟\"。请思考：如果一个信徒分辨力很强（教义纯全、判断准确）却从未生养过任何门徒，他的完整性问题出在哪里？反过来，如果一个信徒很有\"生养\"的热情、带了不少人，但在分辨力上有明显缺陷，可能出现什么危险的后果？这两个目标为何不能分开？"
+              "(Experience comparison) Have you gone through a decision that was a dilemma and yet \"both sides could quote Scripture\"? Looking back, what truly determined your spiritual maturity—which option you finally chose, or the inner movement of your heart during the process of choosing?",
+              "(Current situation diagnosis) \"Corporate immunity\" requires every believer to be a responsive \"immune cell.\" If your community heard a \"plausible-sounding\" teaching, would most people discern instinctively, or swallow it because of uncertainty or fear of offending others?",
+              "(Self-examination) Under the influence of your life, can you see another person slowly growing into a mature disciple who can discern? If not yet, does this chapter's distinction between \"the one who is born\" and \"the one who gives birth\" feel like a reminder or a pressure to you? How should this distinction be understood healthily (see this chapter's qualification about \"inner drive rather than mechanical assessment\")?",
+              "(Scenario extrapolation) Suppose you were sent to a new environment with no ready-made structures and had to build an Oikos from scratch. Relying on the four areas of equipping described in this chapter, what difficulty do you predict you would meet first? Which area would you start with?",
+              "(Integrative thinking) In the final section the author argues for the inner unity of discernment and reproduction—\"discernment protects the purity of reproduction; reproduction verifies the maturity of discernment.\" Consider: if a believer has strong discernment (pure doctrine, accurate judgment) but has never reproduced a single disciple, where does the problem lie in his completeness? Conversely, if a believer has great \"reproduction\" zeal and has brought many people in, but has obvious defects in discernment, what dangerous consequences might arise? Why can these two goals not be separated?"
             ],
             "practical": [
-              "本周做两件小事：（一）就一个你正面对的具体抉择，向神求问\"你此刻对我的呼召是什么\"，而非\"求你批准我的决定\"；（二）为一个比你软弱的人做一件\"没有证书的爱的行动\"，不让任何人知道是你做的。"
+              "This week do two small things: (1) regarding a specific decision you are facing, ask God \"What is Your calling for me right now?\" rather than \"Please approve my decision\"; (2) do one \"act of love without a certificate\" for someone weaker than you, and let no one know it was you."
             ]
           }
         }
       ]
     },
     {
-      "title": "第六部 实践与生活",
+      "title": "Part 6: Practice and Life",
       "chapters": [
         {
           "id": "chapter14",
-          "title": "第十四章 祭坛的转移",
-          "kicker": "第六部 实践与生活",
+          "title": "Chapter 14: The Shift of the Altar",
+          "kicker": "Part 6: Practice and Life",
           "href": "../book2/chapter14.html",
-          "summary": "本章从一个根本性的问题入手：教会的聚会究竟是为了什么？作者指出，当代教会深层危机在于用\"礼拜焦点\"窃取了\"门徒焦点\"——聚会本身变成了目的，信徒被结构性地训练为\"宗教消费者\"。本章首先从建筑神学切入，论证君士坦丁时代以降的\"剧场式空间\"从根本上锁死了信徒与信徒之间的人际距离，使真实的生命敞开几乎不可能发生；而家庭的\"客厅\"作为\"亲密距离\"的空间，才是新约聚会的原始形态（徒 2:46）。其次，本章从领袖角色入手，对比\"宗教专业人士\"与\"属灵父母\"这两种截然不同的牧养范式：前者在聚光灯下完成每周四十分钟的表演，后者像保罗那样\"如同母亲乳养孩子\"，在日常生活的每一个场景中陪伴门徒成长。最后，本章将洗礼和教会纪律重新定位为生命性的\"出生证明\"与\"洁净机制\"，而非行政手续或法律判决，展示了祭坛从讲台转移到生命本身的完整图景。",
+          "summary": "This chapter begins with a fundamental question: what, ultimately, is the purpose of the church's gatherings? The author points out that the deep crisis of the contemporary church lies in the way a \"worship focus\" has displaced a \"discipleship focus\" — the gathering itself has become the end, and believers have been structurally trained to be \"religious consumers.\" The chapter first approaches from the theology of architecture, arguing that the \"theater-style space\" that has prevailed since the Constantinian era has fundamentally locked in the interpersonal distance between believers, making genuine openness of life nearly impossible; by contrast, the family \"living room,\" as a space of \"intimate distance,\" is the original form of the New Testament gathering (Acts 2:46). Second, the chapter turns to the role of leadership, contrasting two utterly different paradigms of shepherding — the \"religious professional\" and the \"spiritual parent\": the former performs a forty-minute show each week under the spotlight, while the latter, like Paul, \"nourishes her children as a nursing mother,\" accompanying disciples in their growth in every scene of daily life. Finally, the chapter repositions baptism and church discipline as life-bearing \"birth certificates\" and \"cleansing mechanisms,\" rather than administrative procedures or legal verdicts, presenting the complete picture of the altar's transfer from the platform to life itself.",
           "outline": [
             {
               "level": 3,
-              "text": "一、空间的去魅:从\"剧场\"到\"客厅\""
+              "text": "I. The Disenchantment of Space: From \"Theater\" to \"Living Room\""
             },
             {
               "level": 4,
-              "text": "1. 历史的歧途:巴西利卡与剧场模式"
+              "text": "1. The Historical Wrong Turn: Basilica and Theater Model"
             },
             {
               "level": 4,
-              "text": "2. 距离的神学社会学:从\"公共空间\"到\"私密介入\""
+              "text": "2. The Theology-Sociology of Distance: From \"Public Space\" to \"Private Intrusion\""
             },
             {
               "level": 4,
-              "text": "3. 客厅神学:环形视线与物理平等"
+              "text": "3. Living Room Theology: Circular Sightlines and Physical Equality"
             },
             {
               "level": 4,
-              "text": "4. 国度扩张的战略维度:极具韧性的低成本"
+              "text": "4. The Strategic Dimension of Kingdom Expansion: Low Cost with Great Resilience"
             },
             {
               "level": 3,
-              "text": "二、祭坛的本质:从\"宗教消费\"到\"生命生产\""
+              "text": "II. The Nature of the Altar: From \"Religious Consumption\" to \"Life Production\""
             },
             {
               "level": 4,
-              "text": "1. 新约祭坛的双重定义:身体与团契"
+              "text": "1. The New Testament Dual Definition of the Altar: Body and Fellowship"
             },
             {
               "level": 4,
-              "text": "2. 讲台中心制的危机:旧约祭司制度的复辟与消费者的诞生"
+              "text": "2. The Crisis of the Pulpit-Centered Model: The Restoration of the Old Testament Priesthood and the Birth of the Consumer"
             },
             {
               "level": 4,
-              "text": "3. 聚会的重新定义:加油站与终点站"
+              "text": "3. Redefining the Gathering: Gas Station vs. Destination"
             },
             {
               "level": 4,
-              "text": "4. \"成全\"的真义:Katartismos"
+              "text": "4. The True Meaning of \"Equipping\": Katartismos"
             },
             {
               "level": 3,
-              "text": "三、领袖的角色:从\"礼拜主持\"到\"建立家庭\""
+              "text": "III. The Role of Leaders: From \"Worship Host\" to \"Establishing a Household\""
             },
             {
               "level": 4,
-              "text": "1. 牧养的场景与身份革命:从\"宗教专业人士\"到\"属灵父母\""
+              "text": "1. The Scene of Shepherding and Identity Revolution: From \"Religious Professional\" to \"Spiritual Parent\""
             },
             {
               "level": 4,
-              "text": "2. Philoxenia:创造自由的空间"
+              "text": "2. Philoxenia: Creating Space for Freedom"
             },
             {
               "level": 3,
-              "text": "四、祭坛的边界与入门:洗礼与纪律的本体回归"
+              "text": "IV. The Boundary and Entry of the Altar: The Ontological Return of Baptism and Discipline"
             },
             {
               "level": 4,
-              "text": "1. 洗礼:门徒的\"出生证明\",而非入会手续"
+              "text": "1. Baptism: The Disciple's \"Birth Certificate,\" Not a Membership Procedure"
             },
             {
               "level": 4,
-              "text": "2. 纪律:祭坛的\"洁净机制\",而非司法判决"
+              "text": "2. Discipline: The \"Purification Mechanism\" of the Altar, Not a Judicial Sentence"
             },
             {
               "level": 3,
-              "text": "五、时间与形式的去魅:从\"律法\"到\"动力\""
+              "text": "V. The Disenchantment of Time and Form: From \"Law\" to \"Dynamics\""
             },
             {
               "level": 4,
-              "text": "1. 时间的救赎:解构\"基督教安息日\""
+              "text": "1. The Redemption of Time: Deconstructing the \"Christian Sabbath\""
             },
             {
               "level": 4,
-              "text": "2. 形式的重构:从\"敬虔的外貌\"到\"彼此的实质\""
+              "text": "2. Restructuring Form: From \"the Form of Godliness\" to \"the Substance of Mutuality\""
             },
             {
               "level": 3,
-              "text": "本章小结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [
-            "以弗所书 4:11-12",
-            "使徒行传 2:46",
-            "加拉太书 4:10",
-            "哥林多前书 16:19",
-            "哥林多前书 1:17",
-            "哥林多前书 5:11",
-            "希伯来书 13:10",
-            "帖撒罗尼迦前书 2:7-11",
-            "申命记 6:7",
-            "约翰福音 4:2",
-            "罗马书 12:1",
-            "罗马书 16:5",
-            "腓利门书 1:2"
+            "Eph 4:11-12",
+            "Acts 2:46",
+            "Gal 4:10",
+            "1 Cor 16:19",
+            "1 Cor 1:17",
+            "1 Cor 5:11",
+            "Heb 13:10",
+            "1 Thess 2:7-11",
+            "Deut 6:7",
+            "John 4:2",
+            "Rom 12:1",
+            "Rom 16:5",
+            "Phlm 1:2"
           ],
           "keyTerms": [
-            "结构本身",
-            "整合"
+            "the structure itself",
+            "integration"
           ],
           "questions": {
             "guided": [
-              "本章论证当代教会用\"礼拜焦点\"取代了\"门徒焦点\"，并将讲台中心制描述为\"旧约祭司制度的不自觉复辟\"。请解释：（甲）什么叫\"祭司制度的复辟\"？这种复辟在结构上是如何发生的？（乙）以弗所书 4:12 中 Katartismos（成全）的原意是什么？它与\"增加知识\"或\"增添体验\"有何本质区别？（丙）按照本章的标准，衡量一间教会是否成功的核心指标应该是什么，而不是\"座位数\"？",
-              "本章将聚会的功能定位为\"加油站\"而非\"终点站\"。请解释：（甲）如果聚会是\"加油站\"，那么\"出发点\"和\"目的地\"分别指什么？（乙）本章如何评价那些让人在聚会中\"感觉真好\"却没有让人\"必须改变\"的聚会？（丙）\"从聚会中带走的东西\"应该如何在周一到周六的生活中显现出来？",
-              "本章引用人类学家 Edward Hall 的\"人际距离\"理论，将教堂与客厅定位为两种截然不同的空间类型。请解释：（甲）\"公共距离\"与\"亲密距离\"各指什么？（乙）这两种距离分别如何影响一个人是否愿意卸下面具、敞开真实的生命状态？（丙）为什么作者说\"一个人在教堂里坐了十年……却从来没有向身边的弟兄敞开过自己最深的挣扎\"——这是个人问题还是空间结构问题？",
-              "本章追溯了\"巴西利卡\"进入教会历史的过程，并称之为\"静悄悄的神学政变\"。请解释：（甲）巴西利卡原本是什么用途的建筑？其空间格局有什么特征？（乙）当教会搬进巴西利卡后，聚会中\"面对面\"的关系被什么取代了？（丙）为什么作者称这是\"政治便利的代价\"？在这个历史决策背后，什么样的神学真理被牺牲了？"
+              "This chapter argues that the contemporary church has replaced a \"discipleship focus\" with a \"worship focus,\" and describes the pulpit-centered system as the \"unconscious restoration of the Old Testament priesthood.\" Please explain: (a) What is meant by the \"restoration of the priesthood\"? How does this restoration occur structurally? (b) What is the original meaning of Katartismos (\"perfecting\") in Ephesians 4:12? In what essential way does it differ from \"increasing knowledge\" or \"adding experiences\"? (c) According to this chapter's standard, what should be the core indicator of a church's success, rather than \"number of seats\"?",
+              "This chapter positions the function of the gathering as a \"gas station\" rather than a \"terminal station.\" Please explain: (a) If the gathering is a \"gas station,\" what do the \"point of departure\" and the \"destination\" refer to respectively? (b) How does this chapter evaluate gatherings that make people \"feel really good\" during the service yet do not require them to \"change\"? (c) How should \"what you take away from the gathering\" manifest in the Monday-to-Saturday rhythms of life?",
+              "This chapter cites anthropologist Edward Hall's theory of \"interpersonal distance,\" positioning the church and the living room as two utterly different types of space. Please explain: (a) What do \"public distance\" and \"intimate distance\" each refer to? (b) How does each of these two distances affect whether a person is willing to take off the mask and open up the true state of his life? (c) Why does the author say that \"a person can sit in church for ten years... yet never open up his deepest struggles to the brother beside him\" — is this a personal problem or a problem of spatial structure?",
+              "This chapter traces the process by which the \"basilica\" entered church history, calling it a \"quiet theological coup.\" Please explain: (a) What was the basilica originally used for as a building? What were the features of its spatial layout? (b) When the church moved into the basilica, what replaced the \"face-to-face\" relationships of the gathering? (c) Why does the author call this \"the price of political convenience\"? What theological truth was sacrificed behind this historical decision?"
             ],
             "exploratory": [
-              "（经验对照）你是否有过这样的经历：在某个不正式的场合——一顿饭、一次散步、一段同行的车程——比在精心预备的礼拜中更深刻地经历了生命被触动？这种经历如何帮助你理解本章所说的\"在生活中教导生活\"？",
-              "（后果分析）本章描述了\"宗教消费者\"的形成机制：信徒坐了二十年，仍不会自己读经、不会带领别人信主，因为从来没有被赋予空间和期待。你认为这种\"属灵巨婴化\"在你所观察的教会环境中有哪些具体表现？其长期后果是什么？",
-              "（场景推演）如果一间习惯了传统讲台模式的教会想要推动\"从礼拜焦点到门徒焦点\"的转移，你认为第一步应该是什么？哪些群体的阻力最大？哪些人最可能率先被激活？",
-              "（经验对照）对比你在大型礼堂聚会和小型家庭聚会中的实际经历：在哪种环境里，你更愿意分享自己的困难或软弱？你认为这种差异是纯粹的个性偏好，还是空间本身产生的结构性影响？",
-              "（立场回应）有人说：\"空间只是中性的容器，真正决定关系深度的是人的心，而不是房间大小。大型教会一样可以建立深度的小组关系。\"请根据本章关于\"固定特征空间\"塑造行为模式的论证，分析这个反驳的合理成分与局限。",
-              "（后果分析）本章指出\"客厅神学\"打破了\"圣俗二元论\"——上帝不只在宏伟圣殿，也在充满油烟味和孩子哭闹声的日常生活中同在。这个视角如何改变你对\"哪些时间和空间是属灵的\"这一问题的理解？"
+              "(Experiential Reflection) Have you ever had such an experience: at some informal occasion — a meal, a walk, a stretch of shared car ride — you were more deeply touched in life than in a carefully prepared worship service? How does this experience help you understand what this chapter calls \"teaching life through life\"?",
+              "(Consequence Analysis) This chapter describes the formation mechanism of \"religious consumers\": believers sit for twenty years and still cannot read the Bible on their own or lead others to Christ, because they were never given the space and the expectation. In what concrete ways do you think this \"spiritual infantilization\" manifests in the church environments you observe? What are its long-term consequences?",
+              "(Scenario Projection) If a church accustomed to the traditional pulpit model wants to promote the shift \"from a worship focus to a discipleship focus,\" what do you think the first step should be? Which groups would resist the most? Who would most likely be activated first?",
+              "(Experiential Reflection) Compare your actual experiences of gathering in a large auditorium and in small home gatherings: in which environment are you more willing to share your difficulties or weaknesses? Do you think this difference is purely a personality preference, or is it a structural effect produced by the space itself?",
+              "(Stance Response) Some people say: \"Space is only a neutral container; what truly determines the depth of relationships is the human heart, not the size of the room. Large churches can just as well build deep small-group relationships.\" Based on this chapter's argument about how \"fixed-feature space\" shapes behavioral patterns, analyze the reasonable elements and the limitations of this rebuttal.",
+              "(Consequence Analysis) This chapter points out that \"living-room theology\" breaks the \"sacred-secular dualism\" — God is present not only in the magnificent temple, but also in everyday life filled with the smell of cooking oil and the cries of children. How does this perspective change your understanding of the question \"which times and spaces are spiritual\"?"
             ],
             "practical": []
           }
         },
         {
           "id": "chapter15",
-          "title": "第十五章 神圣爱宴",
-          "kicker": "第六部 实践与生活",
+          "title": "Chapter 15: The Sacred Feast",
+          "kicker": "Part 6: Practice and Life",
           "href": "../book2/chapter15.html",
-          "summary": "本章论证家教会恢复\"神圣爱宴\"（Agape Feast）不是对初代教会形式的机械模仿，而是对深刻神学真理的有机恢复。作者首先从圣经神学的纵向视角建立爱宴的根基：基督徒的聚餐基因密码来自逾越节而非希腊宴会，每一次爱宴都是对羔羊婚筵（启 19 章）的\"带妆彩排\"；并援引 Gordon Fee 的注释证明，保罗所说的\"主的晚餐\"（Kyriakon Deipnon）指的是一顿真实的全餐，而非五分钟的象征性仪式。其次，本章从横向神学审视圣餐被历史性抽象化的过程：仪式化的\"碎屑\"剥夺了爱宴打破阶级、发现肢体的两大不可替代功能。第三，本章处理\"谁有权擘饼\"的问题，引用路 22:19 和彼前 2:9 驳斥\"圣职垄断论\"，并以 Fee 对\"分辨身体\"的重新诠释指出：圣餐最核心的要素是群体的相认而非个人的内省。最后，本章将餐桌定位为\"福音试金石\"——引用保罗在安提阿指责彼得\"行得不正，与福音的真理不合\"的事件，论证餐桌上的隔离就是对福音的背叛。",
+          "summary": "This chapter argues that the house church's recovery of the \"sacred feast\" (Agape Feast) is not a mechanical imitation of the forms of the early church, but an organic recovery of a profound theological truth. The author first establishes the foundation of the feast from the vertical perspective of biblical theology: the genetic code of Christians' shared meals comes from the Passover rather than from Greek banquets, and every feast is a \"dress rehearsal\" for the wedding feast of the Lamb (Revelation 19); he also cites Gordon Fee's commentary to demonstrate that what Paul calls the \"Lord's Supper\" (Kyriakon Deipnon) refers to a real, full meal, rather than a five-minute symbolic ritual. Second, the chapter examines, from a horizontal theology, the process by which the Lord's Supper was historically abstracted: the ritualized \"crumbs\" stripped the feast of its two irreplaceable functions of breaking down class barriers and discovering fellow members of the Body. Third, the chapter addresses the question of \"who has the right to break the bread,\" citing Luke 22:19 and 1 Peter 2:9 to refute the \"clerical monopoly\" view, and, through Fee's reinterpretation of \"discerning the body,\" points out that the most essential element of the Lord's Supper is the mutual recognition of the community rather than individual introspection. Finally, the chapter positions the table as the \"touchstone of the gospel\" — citing the incident in which Paul rebuked Peter at Antioch for \"walking not uprightly, not in line with the truth of the gospel,\" it argues that segregation at the table is a betrayal of the gospel.",
           "outline": [
             {
               "level": 3,
-              "text": "一、原型与纵向神学:复活节的婚筵预演"
+              "text": "I. Prototype and Vertical Theology: The Wedding Feast Prelude of Easter"
             },
             {
               "level": 4,
-              "text": "1. 聚会原型:逾越节的延续与超越"
+              "text": "1. The Gathering Prototype: Continuation and Transcendence of the Passover"
             },
             {
               "level": 4,
-              "text": "2. Deipnon(正餐)而非 Morsel(碎屑)"
+              "text": "2. Deipnon (Full Meal) Not Morsel"
             },
             {
               "level": 4,
-              "text": "3. 终末论视角:羔羊婚筵的\"带妆彩排\""
+              "text": "3. Eschatological Perspective: The \"Dress Rehearsal\" of the Lamb's Wedding Feast"
             },
             {
               "level": 3,
-              "text": "二、形式与横向神学:从\"圣餐仪式\"到\"神圣爱宴\"的恢复"
+              "text": "II. Form and Horizontal Theology: From \"Sacramental Ritual\" to \"Sacred Love Feast\""
             },
             {
               "level": 4,
-              "text": "1. 历史的退化:从全餐到象征性碎屑"
+              "text": "1. Historical Degeneration: From Full Meal to Symbolic Crumbs"
             },
             {
               "level": 4,
-              "text": "2. 恢复全餐的神学必要性:打破阶级与发现肢体"
+              "text": "2. The Theological Necessity of Restoring the Full Meal: Breaking Class and Discovering Members"
             },
             {
               "level": 3,
-              "text": "三、擘饼与杯:从\"宗教仪式\"回归\"盟约实体\""
+              "text": "III. Breaking Bread and the Cup: From \"Religious Ritual\" to \"Covenant Reality\""
             },
             {
               "level": 4,
-              "text": "1. 去魅:打破\"圣礼主义\"的迷思"
+              "text": "1. Disenchantment: Breaking the Myth of \"Sacramentalism\""
             },
             {
               "level": 4,
-              "text": "2. 有效性的真义:群体性的\"分辨身体\""
+              "text": "2. The True Meaning of Validity: Corporate \"Discerning the Body\""
             },
             {
               "level": 4,
-              "text": "3. 复魅:意向性的神圣重构"
+              "text": "3. Re-enchantment: Intentional Sacred Reconstruction"
             },
             {
               "level": 3,
-              "text": "四、爱宴的伦理:圣洁的盟约生活与文化救赎"
+              "text": "IV. The Ethics of the Love Feast: Holy Covenant Life and Cultural Redemption"
             },
             {
               "level": 4,
-              "text": "1. \"彼此等待\"的颠覆性"
+              "text": "1. The Subversiveness of \"Waiting for One Another\""
             },
             {
               "level": 4,
-              "text": "2. 当代应用:对\"酒桌文化\"的救赎"
+              "text": "2. Contemporary Application: Redeeming \"Banquet Culture\""
             },
             {
               "level": 3,
-              "text": "五、盟约与横向神学:餐桌作为\"福音试金石\""
+              "text": "V. Covenant and Horizontal Theology: The Table as the \"Touchstone of the Gospel\""
             },
             {
               "level": 4,
-              "text": "1. 共餐的人类学深度:平安祭与生命分享"
+              "text": "1. The Anthropological Depth of Shared Meals: Peace Offering and Life Sharing"
             },
             {
               "level": 4,
-              "text": "2. 福音试金石:彼得在安提阿的退席"
+              "text": "2. The Gospel Touchstone: Peter's Withdrawal at Antioch"
             },
             {
               "level": 4,
-              "text": "3. 家教会的应用:真理必须在餐桌上兑现"
+              "text": "3. Application for the Household Church: Truth Must Be Actualized at the Table"
             },
             {
               "level": 3,
-              "text": "六、宣教的动力:餐桌作为福音的入口"
+              "text": "VI. The Dynamic of Mission: The Dining Table as the Gateway of the Gospel"
             },
             {
               "level": 4,
-              "text": "1. 心理动力学:从\"宗教入侵\"到\"被接纳的客人\""
+              "text": "1. Psychodynamics: From \"Religious Invasion\" to \"Honored Guest\""
             },
             {
               "level": 4,
-              "text": "2. 策略次序:Belong before Believe"
+              "text": "2. Strategic Order: Belong before Believe"
             },
             {
               "level": 4,
-              "text": "3. 耶稣的榜样:罪人的朋友"
+              "text": "3. Jesus' Example: Friend of Sinners"
             },
             {
               "level": 3,
-              "text": "本章小结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [
-            "使徒行传 20:7",
-            "加拉太书 2:11-14",
-            "哥林多前书 11:20",
-            "哥林多前书 11:21-22",
-            "哥林多前书 11:29",
-            "彼得前书 2:9"
+            "Acts 20:7",
+            "Gal 2:11-14",
+            "1 Cor 11:20",
+            "1 Cor 11:21-22",
+            "1 Cor 11:29",
+            "1 Pet 2:9"
           ],
           "keyTerms": [],
           "questions": {
             "guided": [
-              "本章引用 Gordon Fee 的注释，指出\"主的晚餐\"（Kyriakon Deipnon）中的 Deipnon 在希腊文中特指一天中的正餐。请解释：（甲）今天大多数教会的\"圣餐仪式\"与保罗描述的\"主的晚餐\"之间存在怎样的本质性差距？（乙）本章认为这一差距不是\"形式上的微调\"，而是\"本质上的断裂\"——这个判断的依据是什么？（丙）全餐式爱宴具有象征性碎屑\"永远无法替代\"的两个具体功能是什么？",
-              "本章论证初代教会的聚餐基因来自逾越节而非希腊宴会文化。请解释：（甲）出埃及记 12 章的逾越节场景有哪三个关键细节，与后来基督徒的聚餐直接对应？（乙）逾越节之餐与基督徒爱宴之间发生了怎样的\"神学升华\"？（丙）Howard Snyder 关于\"教会是天国的样品展示\"的论述，如何赋予爱宴一种终末论的意义？",
-              "本章以\"面具\"作为核心意象贯穿始终——\"一个人在讲台上可以戴面具，在走廊里可以保持客气，但在餐桌上……面具就很难维持了\"。请解释：（甲）餐桌具体有哪些物理和社会学特征，使面具难以维持？（乙）本章援引 Wayne Meeks 对罗马帝国宴会文化的研究，指出哥林多教会的哪种做法是对这一文化的妥协？（丙）保罗\"彼此等待\"的命令在当时的社会背景下为何具有\"彻底的非暴力颠覆性\"？",
-              "本章以加拉太书 2:11-14 彼得在安提阿退席一事为核心案例，论证餐桌团契与福音本质直接相关。请解释：（甲）彼得的行为具体是什么？他的动机是什么？（乙）保罗为何不将此视为\"饮食习惯\"的小事，而是用\"与福音的真理不合\"来形容？（丙）N.T. Wright 关于\"餐桌团契是早期教会最核心的边界标记\"的论述，其深层含义是什么？"
+              "This chapter cites Gordon Fee's commentary, pointing out that in \"the Lord's Supper\" (Kyriakon Deipnon), Deipnon in Greek specifically refers to the main meal of the day. Please explain: (a) What essential gap exists between the \"Eucharist ritual\" of most churches today and the \"Lord's Supper\" Paul describes? (b) This chapter holds that this gap is not a \"minor adjustment of form\" but a \"rupture in essence\" — what is the basis for this judgment? (c) What are the two specific functions of a full-meal feast that symbolic crumbs \"can never replace\"?",
+              "This chapter argues that the genetic code of the early church's shared meals comes from the Passover rather than from the culture of Greek banquets. Please explain: (a) Which three key details of the Passover scene in Exodus 12 directly correspond to the later shared meals of Christians? (b) What \"theological elevation\" took place between the Passover meal and the Christian feast? (c) How does Howard Snyder's statement that \"the church is a sample exhibition of the Kingdom\" give the feast an eschatological significance?",
+              "This chapter uses the \"mask\" as its core image throughout — \"a person can wear a mask on the platform, can stay courteous in the corridor, but at the table... the mask becomes very hard to maintain.\" Please explain: (a) What specific physical and sociological features of the table make the mask hard to maintain? (b) Citing Wayne Meeks's research on the banquet culture of the Roman Empire, which practice of the Corinthian church does this chapter point out as a compromise with this culture? (c) Why, in the social context of that time, was Paul's command to \"wait for one another\" thoroughly and non-violently subversive?",
+              "This chapter uses the incident of Peter withdrawing from the table at Antioch (Galatians 2:11-14) as its central case, arguing that table fellowship is directly connected to the essence of the gospel. Please explain: (a) What exactly was Peter's behavior, and what was his motive? (b) Why does Paul not treat this as a trivial matter of \"eating habits,\" but describe it as \"not in line with the truth of the gospel\"? (c) What is the deeper meaning of N.T. Wright's statement that \"table fellowship was the most central boundary marker of the early church\"?"
             ],
             "exploratory": [
-              "（经验对照）你所在的教会如何实践\"圣餐\"？读了本章之后，你认为这种实践与保罗笔下的\"主的晚餐\"相比，在神学意义的承载上有哪些可能的得失？",
-              "（后果分析）本章指出，圣餐被高度仪式化之后，\"关注点完全转向个人内省，失去了群体连接的维度\"——一个人可以在圣餐中深刻反省自我，却完全不需要看一眼坐在身边的弟兄。这种个人化圣餐实践的长期后果，对Koinonia（生命相交）的建立会产生什么影响？",
-              "（场景推演）如果你的小组决定尝试将某次聚会改为全餐式爱宴，你会在实践层面做哪些具体安排，使这顿饭保持本章所说的\"意向性\"——既不沦为普通的聚餐（Potluck），也不变成刻板的宗教仪式？",
-              "（经验对照）回顾你自己的经历：是否有过在一顿饭或一次共同的日常活动中，意外地与某人产生了比多次正式聚会更深的生命连接？你认为这种\"意外的深度\"背后有什么结构性原因？",
-              "（立场回应）有人说：\"在中国文化中，餐桌本来就是权力和面子的演练场——座次、敬酒顺序无一不在强化等级。家教会的爱宴如何能真正'救赎'这种文化，而不是被它所同化？\"请根据本章关于\"彼此等待\"和\"在中国语境中的颠覆性\"的论述，回应这个挑战。",
-              "（后果分析）本章最后将家教会餐桌定位为\"向世界展示福音已拆毁一切隔断墙的橱窗\"。如果这个定位成立，那么在餐桌上维持阶级或社会隔离（例如知识分子不愿与农村信徒同席）对一间教会的宣教见证具体意味着什么？"
+              "(Experiential Reflection) How does your church practice \"the Lord's Supper\"? After reading this chapter, what possible gains and losses in the carrying of theological meaning do you think this practice has, compared with the \"Lord's Supper\" in Paul's writing?",
+              "(Consequence Analysis) This chapter points out that after the Lord's Supper was highly ritualized, \"the focus turned entirely to individual introspection, losing the dimension of communal connection\" — a person can reflect deeply on himself during the Lord's Supper without ever needing to look at the brother sitting beside him. What impact will the long-term consequences of this individualized practice have on the establishment of Koinonia (life fellowship)?",
+              "(Scenario Projection) If your small group decides to try turning one of its gatherings into a full-meal feast, what concrete arrangements would you make at the practical level to keep this meal holding the \"intentionality\" this chapter speaks of — so that it neither degenerates into an ordinary shared meal (Potluck) nor becomes a rigid religious ritual?",
+              "(Experiential Reflection) Review your own experience: has there ever been a time when, over a meal or in some shared everyday activity, you unexpectedly formed a deeper life connection with someone than across many formal gatherings? What structural reasons do you think lie behind this \"unexpected depth\"?",
+              "(Stance Response) Some people say: \"In Chinese culture, the table has always been a practice ground for power and face — seating order, the order of toasting, everything reinforces hierarchy. How can the house church's sacred feast truly 'redeem' this culture rather than be assimilated by it?\" Based on this chapter's discussion of \"waiting for one another\" and \"subversiveness in the Chinese context,\" respond to this challenge.",
+              "(Consequence Analysis) At the end of this chapter, the house church's table is positioned as \"a shop window showing the world that the gospel has torn down every dividing wall.\" If this positioning holds, what does maintaining class or social segregation at the table (for example, intellectuals who refuse to sit at the same table with rural believers) concretely mean for a church's evangelistic witness?"
             ],
             "practical": []
           }
         },
         {
           "id": "chapter16",
-          "title": "第十六章 互动式聚会",
-          "kicker": "第六部 实践与生活",
+          "title": "Chapter 16: Interactive Gatherings",
+          "kicker": "Part 6: Practice and Life",
           "href": "../book2/chapter16.html",
-          "summary": "本章是全书\"实践与生活\"部分的第三步，也是最具操作性的一章。作者论证，若聚会的空间已从剧场回归客厅（第十四章）、聚会的核心已从讲道恢复为爱宴（第十五章），却仍然维持\"一人讲、众人静听\"的单向模式，则只是在家里开了一间\"微型教堂\"，并未触及 Oikos 的动力核心。本章以哥林多前书 14:26 为\"聚会宪章\"，从三个角度论证互动式聚会是新约的规范性模式：（一）\"各人或有\"的 Hekastos（每一个人）确立了全体成员的参与权；（二）希腊文 dialegomai（对话）是使徒时代教导的默认方式，而非单向演讲；（三）以第二章三层判断标准检验，三个层面完全收敛于同一结论。本章随后讨论真理的护卫机制，提出\"群体免疫\"模式（通过公开的慎思明辨 Diakrino 生成真理抗体）优于\"无菌室\"模式（圣职垄断），并以使徒性校准作为安全防线。最后，本章正面建立合乎圣经的性别秩序：拆毁讲台的本体论革命同时消解了\"妇女能否站讲台\"的争论焦点，女性在\"各人或有\"的圆桌上自由参与，但不担任父老的权柄性教导角色，以属灵母亲的身份在广阔的服侍空间中成全身体。",
+          "summary": "This chapter is the third step in the book's \"Practice and Life\" section, and the most hands-on chapter of all. The author argues that if the space of the gathering has already returned from the theater to the living room (Chapter 14), and the center of the gathering has already been restored from the sermon to the love feast (Chapter 15), yet the one-way pattern of \"one person speaks, everyone listens in silence\" is still maintained, then one has only opened a \"miniature church\" in the home—without ever touching the dynamic core of the Oikos. This chapter takes 1 Corinthians 14:26 as the \"charter of the gathering\" and argues from three angles that the interactive gathering is the normative pattern of the New Testament: (1) the Hekastos (\"each one\") of \"each one has\" establishes the right of every member to participate; (2) the Greek word dialegomai (dialogue) was the default mode of teaching in the apostolic era, not one-way lecturing; (3) tested against the three-tier criteria of Chapter 2, all three levels converge on the same conclusion. The chapter then discusses the mechanism for guarding truth, proposing that the \"herd immunity\" model (producing truth antibodies through public, careful discernment—Diakrino) is superior to the \"sterile room\" model (clerical monopoly), with apostolic calibration serving as the safety line. Finally, the chapter positively establishes a biblical order for the sexes: the ontological revolution of tearing down the pulpit simultaneously dissolves the point of contention over \"whether women may stand behind the pulpit.\" Women participate freely around the round table of \"each one has,\" but do not take up the authoritative teaching role of the elders; as spiritual mothers they build up the Body within a broad space of service.",
           "outline": [
             {
               "level": 3,
-              "text": "一、聚会的宪章:对哥林多前书 14 章的深度解构"
+              "text": "I. The Constitution of the Gathering: A Deep Deconstruction of 1 Corinthians 14"
             },
             {
               "level": 4,
-              "text": "1. 参与的主体:\"各人或有\"的普遍性"
+              "text": "1. The Subject of Participation: The Universality of \"Each One Has\""
             },
             {
               "level": 4,
-              "text": "2. 聚会的元素:五种有机的恩赐表达"
+              "text": "2. The Elements of the Gathering: Five Organic Expressions of Gifts"
             },
             {
               "level": 4,
-              "text": "3. 聚会的秩序:\"坐下\"的伦理与反霸权"
+              "text": "3. The Order of the Gathering: The Ethics of \"Sitting Down\" and Anti-Hegemony"
             },
             {
               "level": 3,
-              "text": "二、沟通范式的转移:从\"专业演讲\"回归\"朴素对话\""
+              "text": "II. A Paradigm Shift in Communication: From \"Professional Speech\" Back to \"Simple Dialogue\""
             },
             {
               "level": 4,
-              "text": "1. 专业主义的瓶颈:希腊修辞术的残留"
+              "text": "1. The Bottleneck of Professionalism: The Residue of Greek Rhetoric"
             },
             {
               "level": 4,
-              "text": "2. 场景的混淆:布道(Kerygma)与教导(Didache)的错位"
+              "text": "2. Confused Settings: The Displacement of Proclamation (Kerygma) and Teaching (Didache)"
             },
             {
               "level": 4,
-              "text": "3. 语言学见证:Dialegomai——使徒时代的沟通常态"
+              "text": "3. The Linguistic Witness: Dialegomai—The Communication Norm of the Apostolic Age"
             },
             {
               "level": 3,
-              "text": "三、引导的艺术:在圣灵里驾驭对话"
+              "text": "III. The Art of Guidance: Steering Dialogue in the Spirit"
             },
             {
               "level": 4,
-              "text": "1. 从\"程序驱动\"到\"圣灵驱动\""
+              "text": "1. From \"Program-Driven\" to \"Spirit-Driven\""
             },
             {
               "level": 4,
-              "text": "2. 引导者的实操转型"
+              "text": "2. The Practical Transformation of the Facilitator"
             },
             {
               "level": 3,
-              "text": "四、真理的护卫:免疫系统与外部校准"
+              "text": "IV. The Protection of Truth: Immune System and External Calibration"
             },
             {
               "level": 4,
-              "text": "1. 教导的权柄:体现为\"恩赐的协作\""
+              "text": "1. The Authority of Teaching: Manifested as \"Collaboration of Gifts\""
             },
             {
               "level": 4,
-              "text": "2. 免疫系统:从\"无菌室\"到\"抗体生成\""
+              "text": "2. Immune System: From \"Sterile Room\" to \"Antibody Generation\""
             },
             {
               "level": 4,
-              "text": "3. 安全机制:使徒性校准"
+              "text": "3. Safety Mechanism: Apostolic Calibration"
             },
             {
               "level": 3,
-              "text": "五、释经护栏:女性的参与、单一讲员制的消解与聚会秩序"
+              "text": "V. Hermeneutical Guardrails: Women's Participation, the Dissolution of the Single-Speaker Model, and Gathering Order"
             },
             {
               "level": 4,
-              "text": "1. 释经学澄清:是\"特定秩序\"而非\"绝对禁声\""
+              "text": "1. Hermeneutical Clarification: A \"Specific Order,\" Not \"Absolute Silence\""
             },
             {
               "level": 4,
-              "text": "2. 本体论解构:单一讲员制的伪命题"
+              "text": "2. Ontological Deconstruction: The False Premise of the Single-Speaker Model"
             },
             {
               "level": 4,
-              "text": "3. 创造秩序中的性别设计"
+              "text": "3. Gender Design in the Creation Order"
             },
             {
               "level": 4,
-              "text": "4. 实践原则:不主导,也不静默,乃是守秩序"
+              "text": "4. Practical Principle: Neither Dominate Nor Be Silent, But Keep Order"
             },
             {
               "level": 4,
-              "text": "5. 女性作为属灵母亲:广阔的服侍空间"
+              "text": "5. Women as Spiritual Mothers: A Broad Space for Service"
             },
             {
               "level": 4,
-              "text": "6. 警惕的三个方向"
+              "text": "6. Three Directions to Guard Against"
             },
             {
               "level": 3,
-              "text": "本章小结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [
-            "使徒行传 20:7",
-            "使徒行传 2:42",
-            "加拉太书 3:28",
-            "哥林多前书 14:26",
-            "哥林多前书 14:26-33",
-            "哥林多前书 14:29",
-            "哥林多前书 14:34",
-            "哥林多前书 2:4",
-            "希伯来书 10:24-25",
-            "提多书 2:3-5",
-            "提摩太前书 2:12",
-            "歌罗西书 3:16"
+            "Acts 20:7",
+            "Acts 2:42",
+            "Gal 3:28",
+            "1 Cor 14:26",
+            "1 Cor 14:26-33",
+            "1 Cor 14:29",
+            "1 Cor 14:34",
+            "1 Cor 2:4",
+            "Heb 10:24-25",
+            "Titus 2:3-5",
+            "1 Tim 2:12",
+            "Col 3:16"
           ],
           "keyTerms": [],
           "questions": {
             "guided": [
-              "本章以哥林多前书 14:26 为\"聚会宪章\"，并特别强调\"各人\"（希腊文 Hekastos）的含义。请解释：（甲）Hekastos的字面意思是什么？在这个语境中，它排除了哪种聚会模式、确立了哪种聚会责任分配？（乙）保罗列举的五种聚会元素（诗歌、教训、启示、方言、翻方言）中，为什么没有一种叫做\"讲道\"？这个\"缺席\"说明什么？（丙）本章的\"属灵的百家宴\"比喻是什么含义——如果每个人都空手而来，会发生什么？",
-              "本章援引新约希腊文 dialegomai（对话）来论证使徒时代的教导模式。请解释：（甲）dialegomai与现代意义上的\"讲道\"在沟通结构上有什么本质区别？（乙）本章从使徒行传中找到了哪些使用 dialegomai 的具体场合，以证明这是保罗教导的\"默认模式\"？（丙）使徒行传 20:7 特罗亚的聚会被本章如何解读，以反驳\"保罗是在讲道\"的传统理解？",
-              "本章以两种真理保护模式进行对比：传统教会的\"无菌室\"模式与保罗的\"群体免疫\"模式。请解释：（甲）\"无菌室\"模式的运作逻辑是什么？它的短期效果和长期副作用各是什么？（乙）保罗在哥林多前书 14:29 所要求的\"慎思明辨\"（Diakrino）在聚会中如何运作？（丙）\"打疫苗\"的比喻如何说明公开纠正错误观点比私下审查更能建立信徒的\"真理抗体\"？",
-              "本章对\"妇女在会中要闭口不言\"（林前 14:34）提供了一个释经学解释，并进而论证\"单一讲员制\"的本体论消解才是处理这一争议的根本路径。请解释：（甲）保罗在同一章中三次使用\"闭口\"（Sigato）分别针对哪三类情况？这说明\"闭口\"是绝对的还是场景性的？（乙）本章如何用\"拆毁讲台本身\"来\"降维打击\"关于女性讲道权的争论？（丙）家教会对女性参与的立场是什么——什么是被鼓励的，什么是有所限制的？"
+              "This chapter takes 1 Corinthians 14:26 as the \"charter of the gathering\" and places special emphasis on the meaning of \"each one\" (the Greek Hekastos). Please explain: (a) What is the literal meaning of Hekastos? In this context, which pattern of gathering does it exclude, and which distribution of responsibility for the gathering does it establish? (b) Of the five elements Paul lists (hymn, lesson, revelation, tongue, interpretation), why is none of them called \"preaching\"? What does this \"absence\" indicate? (c) What is the meaning of this chapter's metaphor of the \"spiritual potluck feast\"—if everyone comes empty-handed, what happens?",
+              "This chapter cites the New Testament Greek word dialegomai (dialogue) to argue for the mode of teaching in the apostolic era. Please explain: (a) In what essential way does dialegomai differ from modern \"preaching\" in its communication structure? (b) Which specific occasions of dialegomai does this chapter find in the Acts of the Apostles, in order to prove that this was Paul's \"default mode\" of teaching? (c) How does this chapter interpret the gathering at Troas in Acts 20:7, in order to refute the traditional understanding that \"Paul was preaching\"?",
+              "This chapter contrasts two models of protecting truth: the \"sterile room\" model of the traditional church and Paul's \"herd immunity\" model. Please explain: (a) What is the operating logic of the \"sterile room\" model? What are its short-term effects and its long-term side effects? (b) How does the \"careful discernment\" (Diakrino) that Paul requires in 1 Corinthians 14:29 operate within the gathering? (c) How does the \"vaccination\" metaphor show that publicly correcting erroneous views builds believers' \"truth antibodies\" more effectively than private censorship?",
+              "This chapter offers an exegetical interpretation of the command that \"women should keep silent in the churches\" (1 Corinthians 14:34), and goes on to argue that the ontological dissolution of the \"single-speaker system\" is the fundamental path for resolving this controversy. Please explain: (a) Paul uses the word \"keep silent\" (Sigato) three times in the same chapter—what three categories of situations do they respectively address? Does this show that \"silence\" is absolute or situational? (b) How does this chapter use \"tearing down the pulpit itself\" to deliver a \"dimensional strike\" against the debate over women's right to preach? (c) What is the house church's stance on women's participation—what is encouraged, and what is restricted?"
             ],
             "exploratory": [
-              "（经验对照）你是否经历过真正的\"互动式\"信仰讨论——在那次讨论中，你从其他参与者身上领受了你自己无法独立得出的洞见？这种经历如何帮助你理解\"多人的看见才能逼近真理的整全\"这句话？",
-              "（后果分析）本章指出，将教会增长完全系于\"有恩赐的讲员\"这个稀缺资源，是导致教会难以倍增的结构性原因。如果互动式聚会真的将\"带领教会\"的门槛从\"培养专业传道人\"降至\"成为一个愿意预备、敢于开口的普通肢体\"，这对教会在资源匮乏或受逼迫地区的传播速度会产生什么影响？",
-              "（场景推演）想象你第一次主持一次家教会的互动式聚会，开场抛出问题之后，全场陷入长达两分钟的沉默。本章建议\"拥抱沉默\"，但这对大多数人来说非常不舒服。你会如何在心理上和实践上处理这段沉默？你认为这种沉默对参与者可能意味着什么？",
-              "（立场回应）有人担忧：\"每个人都可以说话，教义必然泛滥成灾——没有受过神学训练的普通信徒，如何分辨真理与错误？互动式聚会在神学上是高度危险的。\"请根据本章\"群体免疫\"与\"使徒性校准\"的双重机制，系统回应这个担忧，并指出这个反对意见本身包含了什么隐性假设。",
-              "（后果分析）本章指出，在\"无菌室\"环境中成长的信徒，一旦离开受控的教会环境，面对世俗思潮往往毫无抵抗力，因为他们的\"真理抗体\"从未在实战中被训练过。你认为这一诊断在今天中国教会的年轻一代中是否成立？有哪些可观察到的现象支持或质疑这一判断？",
-              "（场景推演）假设在一次家教会的互动式聚会中，一位肢体分享了一个神学上有明显偏差的观点（例如\"我祷告之后感到上帝告诉我，我可以离婚再娶，因为神爱我希望我幸福\"）。作为引导者，你如何在当场既让\"慎思明辨\"发生（邀请其他肢体参与），又保护这位肢体不受公开羞辱，同时确保错误得到清晰的纠正？"
+              "(Experience comparison) Have you ever experienced a genuinely \"interactive\" faith discussion—one in which you received insights from the other participants that you could not have arrived at on your own? How does that experience help you understand the saying that \"only the insight of many can approach the wholeness of truth\"?",
+              "(Consequence analysis) This chapter points out that tying church growth entirely to the scarce resource of the \"gifted speaker\" is a structural reason why churches struggle to multiply. If the interactive gathering truly lowers the bar for \"leading a church\" from \"training professional preachers\" to \"becoming an ordinary member who is willing to prepare and bold enough to speak,\" what impact would this have on the speed of the church's spread in regions lacking resources or facing persecution?",
+              "(Scenario exercise) Imagine that you are hosting an interactive house church gathering for the first time. After you throw out the opening question, the whole room falls into a silence that lasts two full minutes. This chapter advises \"embracing the silence,\" yet for most people this is highly uncomfortable. How would you handle that silence, both psychologically and practically? What do you think the silence might mean for the participants?",
+              "(Position response) Some worry: \"If everyone can speak, doctrine will inevitably run riot—how can ordinary believers without theological training distinguish truth from error? Interactive gatherings are theologically highly dangerous.\" Please respond systematically to this concern based on this chapter's dual mechanisms of \"herd immunity\" and \"apostolic calibration,\" and point out what hidden assumptions the objection itself contains.",
+              "(Consequence analysis) This chapter points out that believers who grow up in a \"sterile room\" environment, once they leave the controlled church environment, often have no resistance against secular currents of thought, because their \"truth antibodies\" were never trained in real combat. Do you think this diagnosis holds for the younger generation of today's Chinese church? What observable phenomena support or call this judgment into question?",
+              "(Scenario exercise) Suppose that during an interactive house church gathering, a member shares a view that is clearly theologically off (for example: \"After I prayed, I felt God telling me that I can divorce and remarry, because God loves me and wants me to be happy\"). As the facilitator, how do you on the spot let \"careful discernment\" take place (inviting other members to participate), while protecting this member from public humiliation, and at the same time ensuring that the error is clearly corrected?"
             ],
             "practical": []
           }
         },
         {
           "id": "chapter17",
-          "title": "第十七章 从孤立到联结",
-          "kicker": "第六部 实践与生活",
+          "title": "Chapter 17: From Isolation to Connection",
+          "kicker": "Part 6: Practice and Life",
           "href": "../book2/chapter17.html",
-          "summary": "本章论证孤立是家教会运动最危险的结构性疾病。一个脱离身体的 Oikos，必然面临内卷化、教义漂移和权力异化三重陷阱——正如脱离身体的细胞要么凋亡要么癌变。作者以\"蒲公英\"为喻，描绘使徒性网络的有机结构：Oikos（基本节点）、属灵家族（区域集群）、使徒性网络（跨区域连接）三层相互支撑，实现自治与互赖的动态平衡。这种去中心化但高度互联的网络，不仅比孤立的 Oikos 更坚韧，更能在逼迫和危机中将局部的痛苦转化为全局的复兴燃料。",
+          "summary": "This chapter argues that isolation is the most dangerous structural disease of the house church movement. An Oikos cut off from the Body inevitably faces a threefold trap of involution, doctrinal drift, and the corruption of authority—just as a cell detached from the body either withers (apoptosis) or becomes cancerous. Using the \"dandelion\" as an image, the author depicts the organic structure of an apostolic network: three layers—the Oikos (basic node), the spiritual family (regional cluster), and the apostolic network (cross-regional connection)—supporting one another to achieve a dynamic balance between autonomy and interdependence. Such a decentralized yet highly interconnected network is not only more resilient than an isolated Oikos; it can also, in times of persecution and crisis, turn local suffering into fuel for worldwide revival.",
           "outline": [
             {
               "level": 3,
-              "text": "一、必须先设立的神学护栏：\"使徒性\"不是一个职位"
+              "text": "I. A Necessary Theological Guardrail: \"Apostolic\" Is Not a Position"
             },
             {
               "level": 3,
-              "text": "二、孤立主义的三重陷阱：封闭系统为何必然走向衰败"
+              "text": "II. The Threefold Trap of Isolation: Why Closed Systems Inevitably Decline"
             },
             {
               "level": 4,
-              "text": "第一重陷阱：内卷化——属灵的\"熵增\""
+              "text": "First Trap: Involution—Spiritual \"Entropy\""
             },
             {
               "level": 4,
-              "text": "第二重陷阱：教义的漂移——回音室里的\"独特亮光\""
+              "text": "Second Trap: Doctrinal Drift—\"Unique Insights\" in an Echo Chamber"
             },
             {
               "level": 4,
-              "text": "第三重陷阱：权力的异化——\"微型教皇\"的诞生"
+              "text": "Third Trap: Alienation of Power—The Birth of the \"Mini-Pope\""
             },
             {
               "level": 3,
-              "text": "三、使徒性网络的有机结构：蒲公英的智慧"
+              "text": "III. The Organic Structure of the Apostolic Network: The Wisdom of the Dandelion"
             },
             {
               "level": 4,
-              "text": "第一层：Oikos——网络的基本节点"
+              "text": "First Level: Oikos—The Basic Node of the Network"
             },
             {
               "level": 4,
-              "text": "第二层：属灵家族——区域性的有机集群"
+              "text": "Second Level: Spiritual Family—Regional Organic Clusters"
             },
             {
               "level": 4,
-              "text": "第三层：使徒性网络——跨区域的国度连接"
+              "text": "Third Level: Apostolic Network—Cross-Regional Kingdom Connection"
             },
             {
               "level": 3,
-              "text": "四、自治与互赖：网络治理的核心张力"
+              "text": "IV. Autonomy and Interdependence: The Core Tension of Network Governance"
             },
             {
               "level": 3,
-              "text": "五、网络如何放大坚韧性：从\"能生存\"到\"不可摧毁\""
+              "text": "V. How the Network Amplifies Resilience: From \"Able to Survive\" to \"Indestructible\""
             },
             {
               "level": 3,
-              "text": "六、网络的财务逻辑：轻装上阵的国度军队"
+              "text": "VI. The Financial Logic of the Network: A Lightly Equipped Kingdom Army"
             },
             {
               "level": 3,
-              "text": "本章总结"
+              "text": "Chapter Summary"
             }
           ],
           "scriptures": [
-            "以弗所书 4:11-12"
+            "Eph 4:11-12"
           ],
           "keyTerms": [
-            "成全圣徒",
-            "拓荒宣教",
-            "教义校准"
+            "equipping the saints",
+            "pioneering missions",
+            "doctrinal calibration"
           ],
           "questions": {
             "guided": [
-              "本章开篇用细胞生物学做类比，指出孤立 Oikos 的命运只有两种：\"凋亡\"或\"癌变\"。请解释：（甲）一个\"凋亡型\"孤立 Oikos 在现实中呈现出哪些可观察到的症状？（乙）一个\"癌变型\"孤立 Oikos 又有哪些典型特征？（丙）本章将约翰三书中的丢特腓归入哪一类型？理由是什么？",
-              "本章诊断了孤立主义的三重陷阱：内卷化、教义漂移、权力异化。请用本章的论证解释：（甲）为什么内卷化的 Oikos 在纽比金的定义下已经\"不再是教会\"？（乙）教义漂移为什么往往不在核心教义上发生，而偏偏在\"次要议题\"上蔓延？（丙）一位起初动机真诚的 Oikos 带领者，是通过什么样的机制一步步退化为\"微型教皇\"的？",
-              "本章在展开使徒性网络的论述之前，先花了大量篇幅区分\"使徒性\"与\"新使徒改革运动\"（NAR）。请解释：（甲）NAR 运动的核心逻辑是什么？它的\"使徒\"拥有什么样的权力？（乙）本书所说的\"使徒性\"由哪三个短语来界定？这三个短语与 NAR 的逻辑有何根本性的不同？（丙）本章如何用以弗所书 4:11-12 来论证使徒的目标是\"成全圣徒各尽其职\"而非\"让圣徒依附于使徒\"？",
-              "本章描绘了使徒性网络的三层结构——Oikos、属灵家族、使徒性网络——并强调三层之间的关系是生态意义上的\"更大圈层\"而非权力意义上的\"上下级\"。请解释：（甲）属灵家族层次承担了哪三项单个 Oikos 无法独自完成的功能？（乙）使徒性网络层次承担了哪三项属灵家族层次无法完成的宏观功能？（丙）本章以金字塔与渔网的对比来说明使徒性网络与宗派体制的区别，这个对比揭示了权力的什么本质差异？"
+              "This chapter opens with an analogy from cell biology, noting that the fate of an isolated Oikos has only two possibilities: \"apoptosis\" or \"cancer.\" Please explain: (a) What observable symptoms does an \"apoptotic\" isolated Oikos exhibit in reality? (b) What are the typical characteristics of a \"cancerous\" isolated Oikos? (c) Which type does this chapter assign Diotrephes of 3 John to, and on what grounds?",
+              "This chapter diagnoses the threefold trap of isolationism: involution, doctrinal drift, and the corruption of authority. Please use this chapter's argument to explain: (a) Why is an involuting Oikos, under Newbigin's definition, already \"no longer a church\"? (b) Why does doctrinal drift so often occur not on core doctrines but precisely on \"secondary issues\"? (c) Through what mechanism does an Oikos leader who begins with sincere motives gradually degenerate into a \"mini-pope\"?",
+              "Before unfolding its discussion of the apostolic network, this chapter spends considerable space distinguishing \"apostolic\" from the New Apostolic Reformation (NAR). Please explain: (a) What is the core logic of the NAR movement? What kind of power do its \"apostles\" hold? (b) By which three phrases does this book define \"apostolic\"? In what fundamental way do these three phrases differ from NAR's logic? (c) How does this chapter use Ephesians 4:11-12 to argue that the goal of the apostle is \"equipping the saints for the work of ministry\" rather than \"making the saints dependent on the apostle\"?",
+              "This chapter depicts the three-layer structure of the apostolic network—the Oikos, the spiritual family, and the apostolic network—and stresses that the relationship between the layers is ecological, a \"larger circle,\" rather than a \"superior-subordinate\" relationship of power. Please explain: (a) What three functions does the spiritual family layer carry that a single Oikos cannot accomplish on its own? (b) What three macro-level functions does the apostolic network layer carry that the spiritual family layer cannot accomplish? (c) This chapter contrasts the pyramid with the fishing net to illustrate the difference between an apostolic network and a denominational system—what essential difference in power does this contrast reveal?"
             ],
             "exploratory": [
-              "（经验对照）你是否见过或听说过一个因孤立而走向衰败的小型信仰群体？回顾那段历史，你能辨认出本章所描述的哪一重陷阱最先出现？孤立与衰败之间，存在着怎样的因果链条？",
-              "（场景推演）假设你是一个已经运作三年的家教会的带领者，有一天你意识到：聚会越来越封闭，成员对外部观点越来越防御，而你自己的话语在群体中也越来越少受到质疑。根据本章的分析，你会采取哪些具体的行动来打破这种结构性封闭？",
-              "（后果分析）本章援引潘霍华的话：\"凡不能在团契中的，就当小心独处。\"如果一个 Oikos 的带领者长期拒绝进入任何形式的外部问责关系，这对他带领的群体在五年、十年之后最可能产生什么影响？",
-              "（立场回应）有人认为：\"任何形式的外部联结都会引入妥协和污染，我们只需要圣灵的引导。\"请根据本章的神学论证和丢特腓的案例，系统回应这种孤立主义神学的核心错误在哪里。",
-              "（经验对照）结合你对中国教会历史或现实的了解，你是否见过以\"使徒\"名义建立的权力结构？那些结构在实践中更接近本章所批判的 NAR 模式，还是本章所倡导的\"为父心肠\"模式？两者在日常互动中有什么可观察到的区别？",
-              "（场景推演）想象你所在的属灵家族（五至十个 Oikos 的集群）正在讨论：是否要邀请一位在更大范围内被认可的\"使徒性\"工人来定期牧养网络。你会提出哪些具体的条件或机制，以确保这种连接带来的是\"问责与校准\"，而不是\"新的金字塔\"？",
-              "（后果分析）本章指出使徒性网络具有\"将局部的牺牲转化为全局的复兴燃料\"的功能。如果中国家教会在下一次大规模逼迫中以联网状态应对，与以孤立状态应对相比，结果最可能有哪些不同？"
+              "(Experience comparison) Have you ever seen or heard of a small faith community that declined into ruin because of isolation? Looking back at that history, can you identify which of the traps described in this chapter appeared first? What chain of causation runs between isolation and decline?",
+              "(Scenario exercise) Suppose you are the leader of a house church that has been running for three years, and one day you realize: the gatherings are becoming more and more closed, the members are increasingly defensive toward outside viewpoints, and your own words are less and less questioned within the group. Based on this chapter's analysis, what concrete actions would you take to break this structural closure?",
+              "(Consequence analysis) This chapter cites Bonhoeffer's words: \"Let him who cannot be in community beware of being alone.\" If an Oikos leader persistently refuses to enter any form of external accountability relationship, what is the most likely impact on the community he leads five or ten years down the road?",
+              "(Position response) Some hold that \"any form of external connection will bring in compromise and contamination; we only need the guidance of the Holy Spirit.\" Based on this chapter's theological argument and the case of Diotrephes, respond systematically: where lies the core error of this isolationist theology?",
+              "(Experience comparison) Drawing on your knowledge of Chinese church history or its present reality, have you seen power structures built in the name of \"apostle\"? In practice, are those structures closer to the NAR pattern this chapter criticizes, or to the \"father's heart\" pattern this chapter advocates? What observable differences exist between the two in everyday interaction?",
+              "(Scenario exercise) Imagine that the spiritual family you belong to (a cluster of five to ten Oikos groups) is discussing whether to invite a worker recognized as \"apostolic\" on a wider scale to come and pastor the network on a regular basis. What concrete conditions or mechanisms would you propose, to ensure that this connection brings \"accountability and calibration\" rather than \"a new pyramid\"?",
+              "(Consequence analysis) This chapter points out that the apostolic network has the function of \"turning local sacrifice into fuel for worldwide revival.\" If Chinese house churches face the next large-scale persecution in a networked state, compared with facing it in an isolated state, what differences in outcome are most likely?"
             ],
             "practical": []
           }
         },
         {
           "id": "chapter18",
-          "title": "第十八章 功能的分化与协作",
-          "kicker": "第六部 实践与生活",
+          "title": "Chapter 18: Functional Differentiation and Collaboration",
+          "kicker": "Part 6: Practice and Life",
           "href": "../book2/chapter18.html",
-          "summary": "本章解决家教会网络的功能整全问题：一个十五人的 Oikos 无法单独承担教育、经济、福利、司法等所有社会功能，但寻求\"全能机构\"的解决方案又会窒息 Oikos 的有机生命力。作者引入宣教学家拉尔夫·温特的\"双重构架\"理论——Modality（本体单元，即 Oikos）与 Sodality（使命导向的专门事工）——论证两者在功能上的分界线是一条本体论边界：Oikos 承担不可外包的生命功能，专门事工提供 Oikos 力所不及的专业支持。同时，本章设立了重要的神学护栏：家教会的社会功能是内循环强度的外溢影响，而非向外夺权的政治策略。",
+          "summary": "This chapter addresses the question of functional wholeness in a house church network: a fifteen-person Oikos cannot by itself bear every social function—education, economics, welfare, justice—and yet a solution that seeks an \"all-capable institution\" would suffocate the organic vitality of the Oikos. The author introduces missiologist Ralph Winter's \"two structures\" theory—Modality (the organic unit, i.e., the Oikos) and Sodality (the mission-oriented specialized ministry)—arguing that the functional boundary between the two is an ontological one: the Oikos bears life functions that cannot be outsourced, while specialized ministries provide the professional support that exceeds the Oikos's capacity. At the same time, this chapter sets up an important theological guardrail: the social functions of the house church are the overflow effect of the strength of its internal circulation, not a political strategy of reaching outward to seize power.",
           "outline": [
             {
               "level": 3,
-              "text": "一、在深入之前必须设立的神学护栏：\"替代性社会\"不是\"神权政治\""
+              "text": "I. A Necessary Theological Guardrail Before Proceeding: \"Alternative Society\" Is Not \"Theocracy\""
             },
             {
               "level": 3,
-              "text": "二、双重构架的运作原则：本体与工具的分界线"
+              "text": "II. Operating Principles of the Dual Structure: The Boundary between Ontology and Instrument"
             },
             {
               "level": 3,
-              "text": "三、教育功能：从交出下一代到赎回下一代"
+              "text": "III. Educational Function: From Handing Over the Next Generation to Redeeming It"
             },
             {
               "level": 4,
-              "text": "Oikos 的不可替代角色：父母是第一任拉比"
+              "text": "The Irreplaceable Role of Oikos: Parents as the First Rabbis"
             },
             {
               "level": 4,
-              "text": "专门事工的支持角色：微型学房——国度的军校"
+              "text": "The Supporting Role of Specialized Ministry: Micro-Schools—the Military Academies of the Kingdom"
             },
             {
               "level": 3,
-              "text": "四、国度经济：从玛门的奴仆到国度的管家"
+              "text": "IV. Kingdom Economy: From Slaves of Mammon to Stewards of the Kingdom"
             },
             {
               "level": 4,
-              "text": "Oikos 层面的经济原则：盟约中的慷慨"
+              "text": "Economic Principles at the Oikos Level: Generosity in Covenant"
             },
             {
               "level": 4,
-              "text": "网络层面的经济协作：国度企业与经济微循环"
+              "text": "Network-Level Economic Collaboration: Kingdom Businesses and Economic Micro-Circulation"
             },
             {
               "level": 3,
-              "text": "五、司法功能：盟约中的内部治理"
+              "text": "V. Judicial Function: Internal Governance within Covenant"
             },
             {
               "level": 4,
-              "text": "保罗对哥林多的申斥：为什么信徒不应在外人面前求审"
+              "text": "Paul's Rebuke to Corinth: Why Believers Should Not Seek Judgment Before Unbelievers"
             },
             {
               "level": 4,
-              "text": "马太福音 18 章的层次性机制"
+              "text": "The Layered Mechanism of Matthew 18"
             },
             {
               "level": 3,
-              "text": "六、福利与救济：Koinonia 的实体化见证"
+              "text": "VI. Welfare and Relief: The Tangible Witness of Koinonia"
             },
             {
               "level": 4,
-              "text": "从\"慈善\"到\"盟约供给\""
+              "text": "From \"Charity\" to \"Covenantal Provision\""
             },
             {
               "level": 4,
-              "text": "跨区域的救济：身体的血液循环"
+              "text": "Cross-Regional Relief: The Blood Circulation of the Body"
             },
             {
               "level": 3,
-              "text": "本章总结：生态系统，而非全能机构"
+              "text": "Chapter Summary: An Ecosystem, Not an All-Capable Institution"
             }
           ],
           "scriptures": [],
           "keyTerms": [
-            "生活方式",
-            "恢复",
-            "盟约供给"
+            "way of life",
+            "restoration",
+            "covenant provision"
           ],
           "questions": {
             "guided": [
-              "本章论证\"全能机构\"的逻辑是自我毁灭的——为实现功能整全而不断膨胀行政体系，最终窒息 Oikos 的有机生命力。请解释：（甲）麦克尼尔所说的\"教会文化取代国度文化\"是什么意思？它在全能机构中是怎样发生的？（乙）本章用什么比喻说明 Oikos 的生命功能\"不可外包\"的本质——为什么把心脏从身体里取出来会杀死功能本身？（丙）一个专门事工一旦开始要求 Oikos 将核心功能（门训、爱宴、圣餐）外包给自己，意味着它越过了什么边界？",
-              "本章在讨论教育功能时，对父母的责任做了明确的定位。请解释：（甲）申命记 6:7 所描述的教育模式为什么无法被任何机构所复制？（乙）保罗如何证明提摩太的信仰是\"在家庭的生命流中被传递的\"，而非在任何学校里学来的？（丙）\"父母是第一任拉比\"这一立场，如何改变我们评估一个教会的教育事工是否成功的标准？",
-              "本章引用拉尔夫·温特的双重构架理论，并将其转译到家教会的语境。请解释：（甲）温特的 Modality 和 Sodality 在本书中分别对应什么？（乙）旧约中的哪些结构是 Modality，哪些是 Sodality 的原型？（丙）本章总结的核心命题\"Oikos 是教会的本体，专门事工是国度的工具；本体不可外包，工具不可僭越\"具体意味着什么？",
-              "本章从司法和福利两个领域阐述了 Oikos 与专门事工的协作关系。请解释：（甲）保罗在哥林多前书 6:1-8 的论证逻辑是什么——为什么信徒在外人面前求审是对教会能力的贬低？（乙）马太福音 18:15-17 的层次性冲突解决机制，在家教会网络中如何具体对应 Oikos 内部、属灵家族和使徒性网络三个层次？（丙）本章如何区分\"慈善\"（单向临时援助）与\"盟约供给\"（关系驱动的持续恢复），为什么前者是冷的而后者是活的？"
+              "This chapter argues that the logic of the \"all-capable institution\" is self-destructive—continually expanding the administrative system in order to achieve functional wholeness ends up suffocating the organic vitality of the Oikos. Please explain: (a) What does McNeil mean by \"church culture replacing Kingdom culture\"? How does this happen within the all-capable institution? (b) What analogy does this chapter use to illustrate the \"non-outsourceable\" nature of the Oikos's life functions—why does taking the heart out of the body kill the function itself? (c) When a specialized ministry begins to require the Oikos to outsource its core functions (discipleship, love feasts, the Lord's Supper) to itself, what boundary has it crossed?",
+              "In discussing the educational function, this chapter gives a clear account of the parents' responsibility. Please explain: (a) Why is the educational model described in Deuteronomy 6:7 impossible for any institution to replicate? (b) How does Paul demonstrate that Timothy's faith was \"passed on in the stream of family life,\" rather than learned in any school? (c) How does the stance that \"parents are the child's first rabbis\" change the criteria by which we evaluate whether a church's educational ministry is succeeding?",
+              "This chapter draws on Ralph Winter's two-structure theory and translates it into the context of the house church. Please explain: (a) What do Winter's Modality and Sodality correspond to, respectively, in this book? (b) Which structures in the Old Testament are prototypes of the Modality, and which are prototypes of the Sodality? (c) What does this chapter's core thesis concretely mean: \"The Oikos is the essence of the church, and specialized ministry is the tool of the Kingdom; the essence cannot be outsourced, and the tool must not overstep\"?",
+              "This chapter explains the collaborative relationship between the Oikos and specialized ministries in two domains: justice and welfare. Please explain: (a) What is the logic of Paul's argument in 1 Corinthians 6:1–8—why is it a demeaning of the church's capacity for believers to seek judgment before outsiders? (b) How does the layered conflict-resolution mechanism of Matthew 18:15–17 map concretely onto the three levels of the house church network—within the Oikos, the spiritual family, and the apostolic network? (c) How does this chapter distinguish \"charity\" (one-way, temporary aid) from \"covenant provision\" (relationship-driven, sustained restoration), and why is the former cold while the latter is alive?"
             ],
             "exploratory": [
-              "（经验对照）回顾你自己的信仰成长历程：哪些最深刻的属灵影响来自机构性的教导（主日学、神学院、培训课程），哪些来自具体的生命关系（父母、属灵导师、Oikos 的同伴）？两类影响在你生命中的比重如何？这与本章的论证是否相符？",
-              "（后果分析）假设一个家教会网络决定建立一所正式的神学院，提供全时间的神学训练。根据本章的双重构架原则，这所神学院有哪些运作方式会危及 Oikos 的生命力，又有哪些方式能够真正服务于 Oikos 的成熟？划出这条线的标准是什么？",
-              "（场景推演）你的 Oikos 中有几位孩子到了学龄，家长们正在讨论是否共同建立一个微型学房（家庭教育合作社）。讨论中出现了两种声音：一种说\"学房的目标是提供最优质的学术教育\"，另一种说\"学房首先是门徒训练的延伸\"。根据本章的论证，你会如何回应这两种立场？",
-              "（立场回应）有人批评：\"既然 Oikos 的功能这么有限，需要这么多外部支持，家教会模式不就跟机构化教会一样，只是换了一个名称吗？\"请根据本章关于本体与工具之分界线的论证，回应这一质疑的关键错误在哪里。",
-              "（经验对照）你是否见过宣教机构（Sodality）与地方教会（Modality）之间关系健康的例子？也见过关系紧张或本末倒置的例子？在后一种情况中，问题通常出在哪里——是 Sodality 的越界，还是 Modality 的失职，还是双方缺乏清晰的角色共识？",
-              "（场景推演）你所在的家教会网络中有一位姐妹具有法律专业背景，她愿意义务为网络中的成员提供法律咨询。有人建议把这个服务正式化、建立\"网络法律援助中心\"并接受外部捐款。根据本章的专门事工原则，你会支持还是反对这一建议？需要设置哪些界限，以确保它作为\"工具\"而不是\"准教会\"运作？",
-              "（后果分析）本章最后描绘了\"替代性社会\"的正确含义——不是用教会权力去替代世俗权力，而是用教会的存在展示另一种生活的可能性。如果一个家教会网络在教育、经济、福利、司法四个领域都有健康运作的专门事工，周围的非信徒社区最可能观察到什么？这种\"可见性\"会如何影响福音的传播？"
+              "(Experiential comparison) Reflect on the course of your own spiritual growth: which of your deepest spiritual influences came from institutional teaching (Sunday school, seminary, training courses), and which came from concrete life relationships (parents, spiritual mentors, companions in your Oikos)? What is the relative weight of these two kinds of influence in your life? Does this align with the argument of this chapter?",
+              "(Consequence analysis) Suppose a house church network decides to establish a formal seminary offering full-time theological training. According to the two-structure principle in this chapter, in what ways of operating would this seminary endanger the vitality of the Oikos, and in what ways could it genuinely serve the maturation of the Oikos? What is the standard for drawing this line?",
+              "(Scenario extrapolation) Several children in your Oikos have reached school age, and the parents are discussing whether to jointly establish a miniature study house (a home-education cooperative). Two voices have emerged in the discussion: one says, \"The goal of the study house is to provide the highest-quality academic education,\" while the other says, \"The study house is first of all an extension of discipleship.\" Based on the argument of this chapter, how would you respond to these two positions?",
+              "(Position response) Someone criticizes: \"Since the functions of the Oikos are so limited and it needs so much external support, isn't the house church model just the same as the institutional church under a different name?\" Based on this chapter's argument about the boundary between the essence and the tool, where exactly is the key error in this objection?",
+              "(Experiential comparison) Have you seen examples of healthy relationships between mission organizations (Sodality) and local churches (Modality)? Have you also seen examples of strained or inverted relationships? In the latter case, where does the problem usually lie—the Sodality's overstepping, the Modality's failure of duty, or a lack of clear role consensus between the two sides?",
+              "(Scenario extrapolation) In your house church network there is a sister with a professional legal background who is willing to offer free legal counsel to members of the network. Someone suggests formalizing this service, establishing a \"network legal aid center,\" and accepting outside donations. Based on this chapter's principles for specialized ministry, would you support or oppose this proposal? What boundaries would need to be set to ensure that it operates as a \"tool\" rather than a \"quasi-church\"?",
+              "(Consequence analysis) At the end of this chapter, the correct meaning of the \"alternative society\" is depicted—not replacing secular power with church power, but using the existence of the church to display the possibility of another way of life. If a house church network has specialized ministries operating healthily in all four domains—education, economics, welfare, and justice—what are the surrounding communities of non-believers most likely to observe? How would this \"visibility\" affect the spread of the gospel?"
             ],
             "practical": []
           }
@@ -2014,740 +2014,740 @@ window.COURSEWARE_DATA = Object.freeze({
       ]
     },
     {
-      "title": "结语 / 附录",
+      "title": "Conclusion / Appendix",
       "chapters": [
         {
           "id": "conclusion",
-          "title": "结语：回归唯独圣经的彻底性",
-          "kicker": "结语 / 附录",
+          "title": "Conclusion: The Radical Return to Sola Scriptura",
+          "kicker": "Conclusion / Appendix",
           "href": "../book2/conclusion.html",
-          "summary": "结语首先以一封坦诚的说明开篇，承认本书的批判是\"从内部发出的叹息\"而非\"从高处俯瞰的裁决\"，向忠心事奉于机构化教会中的弟兄姊妹致以敬意。随后，结语正面回应了最强的反对意见：机构化教会在历史上承担了保存圣经、传播福音的巨大贡献，这是值得感恩的事实。然而，核心神学区分不可回避：上帝的主权使用（Sovereign Use）不等于上帝的设计认可（Design Endorsement）——上帝用过巴兰的驴，但驴子不是先知职分的规范样式。结语进而澄清家教会并非创新，而是一次彻底的\"回源\"——将\"唯独圣经\"原则从救恩论延伸到教会论，让圣经来定义教会的形态。最终，Oikos、Koinonia、Oikonomia三角指向耶稣大祭司祷告（约 17:21）的终极目标：合一的见证。结语以庄严的呼召结束：走出形式主义的旧皮袋，进入简朴、有机、自发倍增的使徒性生命。",
+          "summary": "The Conclusion opens with a candid statement of intent, acknowledging that the critique in this book is \"a sigh from within\" rather than \"a verdict from on high,\" and pays tribute to the brothers and sisters who serve faithfully in institutional churches. It then directly addresses the strongest objection: institutional churches have made enormous historical contributions in preserving Scripture and spreading the gospel—a fact for which we should be grateful. However, the core theological distinction cannot be avoided: **God's sovereign use (Sovereign Use)** is not equal to God's design endorsement (Design Endorsement)—God used Balaam's donkey, but the donkey is not the normative pattern of the prophetic office. The Conclusion further clarifies that the house church is not an innovation but a thorough \"return to the source\"—extending the principle of Sola Scriptura from soteriology to ecclesiology, letting Scripture define the shape of the church. In the end, the Oikos, Koinonia, and Oikonomia triangle points to the ultimate goal of Jesus' high-priestly prayer (John 17:21): the witness of unity. The Conclusion closes with a solemn call: step out of the old wineskins of formalism and enter into a simple, organic, spontaneously multiplying apostolic life.",
           "outline": [
             {
               "level": 3,
-              "text": "一、认可与保留：对机构化教会的神学评估"
+              "text": "I. Affirmation and Reservation: A Theological Assessment of the Institutional Church"
             },
             {
               "level": 3,
-              "text": "二、并非创新，而是顺服：回归\"山上指示的样式\""
+              "text": "II. Not Innovation but Obedience: Returning to the \"Pattern Shown on the Mountain\""
             },
             {
               "level": 3,
-              "text": "三、Oikos、Koinonia、Oikonomia的重构：回应耶稣的祷告"
+              "text": "III. The Reconstruction of Oikos, Koinonia, and Oikonomia: Answering Jesus' Prayer"
             },
             {
               "level": 3,
-              "text": "四、历史的辩证与代际的托付"
+              "text": "IV. The Dialectic of History and the Stewardship of Generations"
             },
             {
               "level": 3,
-              "text": "五、呼召：走出巴比伦，进入新皮袋"
+              "text": "V. The Call: Come Out of Babylon, Enter the New Wineskins"
             }
           ],
           "scriptures": [
-            "出埃及记 25:40",
-            "希伯来书 8:5"
+            "Ex 25:40",
+            "Heb 8:5"
           ],
           "keyTerms": [],
           "questions": {
             "guided": [
-              "结语提出本书最核心的神学区分：\"上帝的主权使用不等于上帝的设计认可\"。请解释：（甲）\"巴兰的驴\"这个例子如何说明两者的差异？（乙）同样的逻辑如何应用于对机构化教会的评估——上帝在机构化教会中做了大事，这证明了什么，又不能证明什么？（丙）如果不把握这个区分，对机构化教会的讨论会陷入怎样的逻辑困局？",
-              "结语对机构化教会的历史贡献给予了明确的肯定，同时指出其结构性偏移的诊断焦点。请解释：（甲）结语列举了机构化教会哪三类主要的历史贡献？（乙）结语诊断机构化教会出现\"从使命群体退化为自我维持组织\"的标志性症状是什么？（丙）作者最终对身处机构化教会的读者提出了怎样分情形的不同邀请？",
-              "结语第二节的标题是\"并非创新，而是顺服\"。请解释：（甲）\"Ad Fontes\"（回源）这个概念在历史上与哪场运动有关？（乙）作者认为家教会运动与宗教改革有什么相似的精神——\"唯独圣经\"的原则如何从救恩论延伸到教会论？（丙）结语如何用三层判断标准（显式教导、反复性、救赎历史轨迹）来支撑\"家教会是圣经规范\"而非\"个人创意\"的主张？",
-              "结语第三节将 Oikos、Koinonia、Oikonomia与约翰福音 17 章的大祭司祷告连接起来。请解释：（甲）\"Perichoresis\"（互渗）描述的是三一神内部怎样的关系，为什么 Oikos 比大堂聚会更能作为这种合一的容器？（乙）Koinonia 如何将三一神的爱\"实体化\"为世人可见的见证，使\"叫世人可以信\"成为可能？（丙）耶稣在约翰福音 17:22 说父将荣耀赐给子、子将荣耀赐给教会——这个\"向下分赐\"的逻辑如何颠覆了\"向上集中\"的权力模式？"
+              "The Conclusion presents this book's most central theological distinction: \"God's sovereign use is not equal to God's design endorsement.\" Please explain: (a) How does the example of \"Balaam's donkey\" illustrate the difference between the two? (b) How does the same logic apply to the evaluation of institutional churches—if God has done great things within institutional churches, what does this prove, and what does it not prove? (c) If this distinction is not grasped, what logical impasse does the discussion of institutional churches fall into?",
+              "The Conclusion gives clear affirmation of the historical contributions of institutional churches, while at the same time pointing to the diagnostic focus of their structural drift. Please explain: (a) What are the three main categories of historical contribution that the Conclusion lists for institutional churches? (b) What is the signature symptom by which the Conclusion diagnoses that institutional churches have \"degenerated from a mission community into a self-perpetuating organization\"? (c) What differentiated invitations, according to differing circumstances, does the author finally extend to readers who find themselves in institutional churches?",
+              "The title of the second section of the Conclusion is \"Not Innovation, but Obedience.\" Please explain: (a) With which historical movement is the concept of \"Ad Fontes\" (back to the sources) associated? (b) In what spirit does the author see the house church movement as similar to the Reformation—how is the principle of Sola Scriptura extended from soteriology to ecclesiology? (c) How does the Conclusion use a three-layered standard of judgment (explicit teaching, recurrence, the trajectory of redemptive history) to support the claim that \"the house church is the biblical norm\" rather than \"personal creativity\"?",
+              "The third section of the Conclusion connects Oikos, Koinonia, and Oikonomia to the high-priestly prayer of John 17. Please explain: (a) What relationship within the triune God does \"Perichoresis\" (mutual indwelling) describe, and why is the Oikos a better container for this unity than a large hall gathering? (b) How does Koinonia \"incarnate\" the love of the triune God into a witness visible to the world, making \"so that the world may believe\" possible? (c) Jesus says in John 17:22 that the Father gave glory to the Son, and the Son gives glory to the church—how does this logic of \"downward distribution\" overturn the power model of \"upward concentration\"?"
             ],
             "exploratory": [
-              "（经验对照）回顾你信仰成长的环境：你是否亲历过上帝在某种你认为\"不理想\"的教会形态或事奉模式中做了真实的工作？这个经历是否会让你倾向于为该形态辩护为\"上帝认可\"？如果接受\"主权使用≠设计认可\"的区分，你的解读会有什么改变？",
-              "（场景推演）一位牧者对你说：\"我们教会每年都有人信主、每月都有洗礼，这不正说明上帝在使用我们现行的模式吗？\"根据结语的神学区分，你会如何既尊重这位牧者的见证，又诚实地回应这个推论的逻辑问题？",
-              "（后果分析）历史显示每次属灵复兴都伴随着对既有机构的某种解构——宗教改革、循道派兴起、全球南方教会的爆发。如果这个历史规律成立，今天中国的家教会运动扮演着怎样的历史角色？这场变革对机构化教会可能带来什么\"带着爱的刺\"？",
-              "（立场回应）有人批评：\"家教会运动是现代人对传统教会的不满情绪的产物，骨子里是一种时代精神而非圣经呼召。\"根据结语的论证，你会从哪几个层面来区分\"出于异象的回归\"与\"出于情绪的出走\"？两者在动机、方法和目标上各有什么不同的标志？",
-              "（经验对照）结语中有一段关于\"代际托付\"的论述：我们这一代或许是在为将来的建造预备材料的\"大卫一代\"，看不到全部果实，但忠心地铺路。你对自己在这场变革中所处代际位置有什么感受？这种\"看不到全部果实\"的托付，是让你感到沮丧还是反而给你一种更扎实的动力？",
-              "（场景推演）你的属灵同伴看完本书后说：\"这本书说的都对，但我实在割舍不下现在的教会——我在那里服事了十五年，那里有我最深的关系。\"根据结语最后\"分情形邀请\"的立场，你会如何回应他？你认为\"回归\"与\"在机构内部革新\"之间的边界应当怎样划定？"
+              "(Experiential comparison) Reflect on the environment in which you grew in faith: have you personally witnessed God doing genuine work in some church form or ministry pattern that you consider \"less than ideal\"? Does this experience tend to make you defend that form as \"endorsed by God\"? If you accept the distinction \"sovereign use ≠ design endorsement,\" how would your interpretation change?",
+              "(Scenario extrapolation) A pastor says to you: \"Every year people come to faith in our church, and we have baptisms every month—doesn't this show that God is using our current model?\" Based on the theological distinction in the Conclusion, how would you both honor this pastor's testimony and honestly respond to the logical problem in this inference?",
+              "(Consequence analysis) History shows that every spiritual revival has been accompanied by some kind of deconstruction of established institutions—the Reformation, the rise of Methodism, the explosive growth of the church in the global South. If this historical pattern holds, what historical role is today's house church movement in China playing? What \"thorn of love\" might this transformation bring to institutional churches?",
+              "(Position response) Someone criticizes: \"The house church movement is a product of modern people's discontent with the traditional church; at its core it is a spirit of the age rather than a biblical calling.\" Based on the argument of the Conclusion, on what levels would you distinguish \"a return born of vision\" from \"a departure born of emotion\"? What different markers do the two have in motive, method, and goal?",
+              "(Experiential comparison) The Conclusion contains a passage on \"generational trusteeship\": our generation may be the \"David generation\" that prepares materials for a future building, not seeing the full harvest, but faithfully paving the way. How do you feel about your own generational position in this transformation? Does this trusteeship of \"not seeing the full harvest\" make you feel discouraged, or does it instead give you a more grounded motivation?",
+              "(Scenario extrapolation) After finishing this book, your spiritual companion says: \"Everything in this book is right, but I truly cannot bring myself to leave my current church—I have served there for fifteen years, and my deepest relationships are there.\" Based on the \"circumstance-differentiated invitation\" at the end of the Conclusion, how would you respond to him? How do you think the boundary between \"return\" and \"renewal from within the institution\" should be drawn?"
             ],
             "practical": []
           }
         },
         {
           "id": "appendix",
-          "title": "附录：家教会启动路线图",
-          "kicker": "结语 / 附录",
+          "title": "Appendix: Household Church Launch Roadmap",
+          "kicker": "Conclusion / Appendix",
           "href": "../book2/appendix.html",
-          "summary": "附录承担全书理论到实践的桥接功能。作者在开篇做出两项关键声明：这不是僵硬的公式，圣灵在每个处境中的引导永远优先；家教会是一种生命而非项目，附录所提供的是\"园丁的笔记\"而非\"工程师的蓝图\"。路线图分三个阶段：第一阶段（1—4周）\"预备与自我评估\"，包括领袖个人灵命预备、召聚核心同工、以及群体神学共识会议；第二阶段（5—12周）\"结构的转变\"，涵盖长老团队重组、从讲台到圆桌的聚会模式试验、平信徒赋能、以及问责与申诉机制的建立；第三阶段（13—24周）\"深化与扩展\"，聚焦门训与生命倍增、使徒性网络的初步建立、以及群体文化与对外见证的形塑。附录末尾坦诚列出六大常见陷阱（混乱无序、沉默冷场、新讲台、姊妹角色失衡、教义偏差、增长后复杂性）及应对智慧，并提供长老团队每月定期反思的六项自审问题。",
+          "summary": "The Appendix bridges the book's movement from theory to practice. The author makes two key declarations at the outset: this is not a rigid formula — the Holy Spirit's guidance in every context always takes precedence; and a house church is a life rather than a project, so what the Appendix offers is \"a gardener's notes\" rather than \"an engineer's blueprint.\" The roadmap has three stages. Stage One (weeks 1–4), \"Preparation and Self-Assessment,\" includes the leaders' personal spiritual preparation, gathering the core co-workers, and a meeting for the group's theological consensus. Stage Two (weeks 5–12), \"Structural Transition,\" covers restructuring the elder team, experimenting with a gathering pattern that moves from the pulpit to the round table, empowering lay believers, and establishing accountability and complaint mechanisms. Stage Three (weeks 13–24), \"Deepening and Expansion,\" focuses on discipleship and life multiplication, the initial building of apostolic networks, and the shaping of the group's culture and outward witness. At the end, the Appendix candidly lists six common pitfalls (disorder and chaos, silence and dead air, a new pulpit, imbalance in the sisters' role, doctrinal deviation, and complexity after growth) along with wisdom for addressing them, and provides the elder team with six self-review questions for regular monthly reflection.",
           "outline": [
             {
               "level": 3,
-              "text": "第一阶段：预备与自我评估（第 1—4 周）"
+              "text": "Phase 1: Preparation and Self-Assessment (Weeks 1-4)"
             },
             {
               "level": 3,
-              "text": "第二阶段：结构的转变（第 5—12 周）"
+              "text": "Phase 2: Structural Transition (Weeks 5-12)"
             },
             {
               "level": 3,
-              "text": "第三阶段：深化与扩展（第 13—24 周）"
+              "text": "Phase 3: Deepening and Expansion (Weeks 13-24)"
             },
             {
               "level": 3,
-              "text": "常见的陷阱与应对智慧"
+              "text": "Common Pitfalls and Coping Wisdom"
             },
             {
               "level": 3,
-              "text": "定期回顾的反思性问题"
+              "text": "Reflective Questions for Regular Review"
             },
             {
               "level": 3,
-              "text": "结语：园丁的祷告"
+              "text": "Conclusion: The Gardener's Prayer"
             }
           ],
           "scriptures": [
-            "提摩太前书 3:5"
+            "1 Tim 3:5"
           ],
           "keyTerms": [],
           "questions": {
             "guided": [
-              "附录将启动路线图分为三个明确阶段。请回顾：（甲）第一阶段的核心目的是什么——为什么\"种子必须先在黑暗中扎根\"，外在行动必须等待内在预备？（乙）第二阶段的结构转变为什么要\"循序渐进\"而非\"一步到位\"——作者用什么比喻来说明信徒从被动听道突然转为主动参与时，需要的是时间而非强制？（丙）第三阶段\"深化与扩展\"为什么要同时进行\"向下扎根\"（门训）和\"向外伸枝\"（网络联结）这两个方向，缺少哪一个会有什么后果？",
-              "附录对\"领袖资格\"的标准做了明确论述。请解释：（甲）提摩太前书 3:5 所说的\"管理自己家\"如何成为评估长老的首要标准？（乙）附录建议用文字明确写下长老\"有权做什么\"与\"无权做什么\"，这一步骤的神学理由是什么，它防范的是哪种具体危险？（丙）\"一个好长老的成功标准是'我越来越不被需要'\"——这句话如何改变了我们对领袖\"成功\"的定义？",
-              "附录列举了六个常见陷阱。请解释其中三个的成因与应对方式：（甲）\"陷阱三：新的长老变成新的讲台\"——虽然取消了物理讲台，但话语权仍然可能被垄断，应对的关键是什么？（乙）\"陷阱四：姊妹的角色失衡\"有两个极端——压制和越界——附录建议父老的妻子扮演什么具体角色来校正这两个极端？（丙）\"陷阱六：增长后的复杂性\"为什么说分裂不是失败而是成功，附录建议在哪个时间节点开始预备，而不是等到被动反应？",
-              "附录提供了长老团队每月定期自审的六个问题。请回顾这六个问题分别关注哪些维度，并解释：（甲）为什么\"关于生命\"的问题要求的是\"生命的故事\"而非\"统计数字\"？（乙）\"关于姊妹\"为什么是一个单独的月度检查项目，而不是包含在\"关于赋能\"之中？（丙）\"关于网络\"的问题如何防范孤立的 Oikos 走向凋亡或癌变这两种极端命运？"
+              "The Appendix divides the launch roadmap into three distinct stages. Please review: (a) What is the core purpose of Stage One — why must \"the seed first take root in the darkness,\" and why must outward action wait on inward preparation? (b) Why must the structural transition of Stage Two proceed \"step by step\" rather than \"all at once\" — what analogy does the author use to show that when believers abruptly shift from passive listening to active participation, what they need is time rather than coercion? (c) In Stage Three, \"Deepening and Expansion,\" why must \"taking root downward\" (discipleship) and \"spreading branches outward\" (network connection) be pursued in both directions at once — and what would be the consequence of lacking either one?",
+              "The Appendix gives clear teaching on the standard of \"leadership qualification.\" Please explain: (a) How does \"managing one's own household\" in 1 Timothy 3:5 become the primary criterion for evaluating elders? (b) The Appendix recommends explicitly writing down what elders \"have the authority to do\" and what they \"do not have the authority to do\" — what is the theological rationale for this step, and what specific danger does it guard against? (c) \"The measure of a good elder's success is that 'I am needed less and less'\" — how does this statement change how we define leader \"success\"?",
+              "The Appendix lists six common pitfalls. Please explain the causes of and responses to three of them: (a) \"Pitfall Three: the new elders become a new pulpit\" — although the physical pulpit has been removed, the right to speak can still be monopolized; what is the key to responding to this? (b) \"Pitfall Four: imbalance in the sisters' role\" has two extremes — suppression and overstepping — what specific role does the Appendix suggest the elders' wives play to correct these two extremes? (c) Regarding \"Pitfall Six: complexity after growth,\" why does the Appendix say that division is not failure but success, and at what point in time does the Appendix recommend beginning preparation, rather than waiting to react passively?",
+              "The Appendix provides the elder team with six questions for regular monthly self-review. Please recall which dimensions each of the six questions focuses on, and explain: (a) Why do the questions \"about life\" require \"stories of life\" rather than \"statistics\"? (b) Why is the question \"about the sisters\" a separate monthly check item, rather than being included in the item \"about empowerment\"? (c) How does the question \"about the network\" guard an isolated Oikos against the two extreme fates of withering or becoming cancerous?"
             ],
             "exploratory": [
-              "（经验对照）回顾你曾经参与或观察过的某次教会转型或新群体建立的经历：这个过程是否经历过附录所描述的\"三个阶段\"？哪个阶段被跳过了，造成了什么问题？如果重来，哪个阶段应该被给予更多时间和重视？",
-              "（场景推演）你和三位朋友有意启动一个家教会，但你们面临一个分歧：一位认为应该先建立一套完整的治理框架和成文规则再邀请更多人加入，另一位认为应该先\"活起来\"——先有人、先有聚会、再谈制度。根据附录三阶段路线图的精神，你会如何平衡\"先扎根再长叶\"与\"边走边摸索\"这两种态度？",
-              "（后果分析）附录指出，当聚会人数超过十五到二十人，客厅开始拥挤，互动性开始下降，这是细胞该分裂的自然信号。如果一个 Oikos 刻意抵制分裂，维持一个越来越大的单一聚会，根据附录的分析，最可能出现的后果是什么？这与第七章\"乘法倍增\"的核心原理有什么关系？",
-              "（立场回应）一位读者说：\"这个路线图听起来很理想，但中国的现实是很多人根本找不到两到四位愿意一同走这条路的同伴——他们是孤独的。\"你会如何用附录中\"核心同工\"的标准和\"网络联结\"的资源，来回应这种孤独处境？附录的路线图是否为这种情形提供了出路？",
-              "（经验对照）你是否在华人教会文化背景中观察到\"陷阱二：沉默——人们就是不愿开口\"？这种沉默背后通常有哪些文化和心理原因？附录提出\"从更小的组开始、用开放式问题、有时点名邀请\"——在你的具体处境中，这些策略哪一个可能最有效，哪一个可能带来反效果？",
-              "（后果分析）附录明确指出：\"'我们靠圣灵引导就够了，何必搞这些制度？'这种想法本身就是一种危险的属灵天真。\"结合你所知道的华人教会历史或个人经历，你是否见过因为缺乏问责机制而出现权力伤害的案例？这种伤害通常是以什么方式被披上\"属灵\"外衣而长期不被发现的？",
-              "（场景推演）你所在的 Oikos 经过一年发展，已有十八人稳定聚会，一位年轻的长老李弟兄虽然没有明确垄断话语权，但每次讨论他总是最后一个发言，而他发言之后通常没有人再补充——大家似乎都默认以他的意见为准。这还没有达到\"陷阱三\"的明显程度，但你隐约感到担忧。根据附录的预防原则，你会采取什么具体步骤？",
-              "（立场回应）有人对附录的\"问责机制\"提出批评：\"家教会最美好的地方就是关系的亲密和自然，一旦建立这些正式机制，岂不是把家教会变成了你所批评的机构教会？\"请根据附录的论证，解释为什么\"制度\"与\"生命\"并不对立，以及保罗在哥林多前书 14 章和提摩太前书 5 章的实践如何支持这一立场。"
+              "(Experience comparison) Recall an experience of a church transition or the founding of a new group that you participated in or observed: did the process pass through the \"three stages\" the Appendix describes? Which stage was skipped, and what problems did that cause? If it were done over again, which stage should have been given more time and attention?",
+              "(Scenario exercise) You and three friends intend to launch a house church, but you face a disagreement: one of you thinks you should first establish a complete governance framework and written rules before inviting more people to join, while another thinks you should first \"come alive\" — first the people, first the gathering, and then talk about structures. In light of the spirit of the Appendix's three-stage roadmap, how would you balance the two attitudes of \"take root before you grow leaves\" and \"learn as you go\"?",
+              "(Consequence analysis) The Appendix points out that when a gathering exceeds fifteen to twenty people, the living room begins to feel crowded and interaction begins to decline — this is the natural signal that the cell should divide. If an Oikos deliberately resists division and maintains a single ever-larger gathering, based on the Appendix's analysis, what consequences are most likely to appear? How does this relate to the core principle of \"multiplication\" in Chapter Seven?",
+              "(Stance response) A reader says: \"This roadmap sounds very ideal, but the reality in China is that many people simply cannot find two to four companions willing to walk this path together — they are lonely.\" How would you use the standard of \"core co-workers\" and the resource of \"network connection\" in the Appendix to respond to this situation of loneliness? Does the Appendix's roadmap offer a way out for such a situation?",
+              "(Experience comparison) Have you observed \"Pitfall Two: silence — people just will not speak\" in a Chinese church cultural context? What cultural and psychological reasons usually lie behind this silence? The Appendix proposes \"starting with smaller groups, using open-ended questions, and sometimes inviting people by name\" — in your specific situation, which of these strategies is likely to be most effective, and which one might backfire?",
+              "(Consequence analysis) The Appendix clearly states: \"'We have the Holy Spirit's leading; isn't that enough? Why bother with these structures?' This way of thinking is itself a dangerous spiritual naïveté.\" Drawing on what you know of Chinese church history or personal experience, have you seen cases of abuse of power that occurred because of a lack of accountability mechanisms? In what ways is such abuse usually cloaked in a \"spiritual\" guise so that it remains undiscovered for a long time?",
+              "(Scenario exercise) Your Oikos has grown over a year and now has eighteen people gathering steadily. A young elder, Brother Li, has not explicitly monopolized the right to speak, but in every discussion he is always the last to speak, and after he speaks usually no one adds anything further — everyone seems to take his opinion as the final word by default. This has not yet reached the obvious degree of \"Pitfall Three,\" but you have a vague sense of unease. Based on the Appendix's preventive principles, what concrete steps would you take?",
+              "(Stance response) Someone criticizes the Appendix's \"accountability mechanisms\": \"The most beautiful thing about a house church is the intimacy and naturalness of relationships; once you establish these formal mechanisms, wouldn't you turn the house church into the institutional church you criticize?\" Based on the Appendix's argument, explain why \"structure\" and \"life\" are not opposites, and how Paul's practice in 1 Corinthians 14 and 1 Timothy 5 supports this position."
             ],
             "practical": []
           }
         },
         {
           "id": "guide",
-          "title": "学习讨论手册",
-          "kicker": "结语 / 附录",
+          "title": "Study and Discussion Handbook",
+          "kicker": "Conclusion / Appendix",
           "href": "../book2/guide.html",
-          "summary": "前言交代了本书写作的神学立场与处境出发点：作者以\"唯独圣经\"为核心信念，坚持圣经不仅裁定救恩论，也裁定教会的形态与治理方式。作者观察到当代中国教会正陷入\"范式错乱\"——身体被环境放回家中，神学却仍然停留在大堂里。这一困境的根源，是长期缺乏一套以圣经为基础的家教会本体论体系。前言同时透明地说明了全书四条释经原则：区分描述性与规范性陈述、主权使用不等于设计认可、Barna数据的辅助性定位、批判结构而非批判牧者。全书的批判终究是一种召集——呼唤弟兄姊妹一同回到\"山上指示的样式\"那里去。",
+          "summary": "The preface sets out the theological stance and contextual starting point of this book's writing: the author holds \"Sola Scriptura\" as his core conviction, insisting that Scripture settles not only soteriology but also the form and governance of the church. The author observes that the contemporary Chinese church has fallen into a \"paradigm disarray\" — its body has been sent home by circumstances, yet its theology still lingers in the great hall. The root of this predicament is the long-standing absence of a biblically grounded ontological system for the house church. The preface also transparently explains the book's four hermeneutical principles: distinguishing descriptive from normative statements, recognizing that sovereign use does not equal design approval, positioning Barna's data as merely auxiliary, and critiquing structures rather than pastors. In the end, the book's critique is a summons — calling brothers and sisters to return together to \"the pattern shown on the mountain.\"",
           "outline": [
             {
               "level": 3,
-              "text": "前言：中国教会的处境化呼唤"
+              "text": "Preface: The Contextual Call of the Chinese Church"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：教会形态是\"圣经规范\"还是\"文化选择\"？"
+              "text": "Theme One: Is the Form of the Church a \"Biblical Norm\" or a \"Cultural Choice\"?"
             },
             {
               "level": 4,
-              "text": "主题二：中国教会的危机出在哪里？"
+              "text": "Theme Two: Where Does the Crisis of the Chinese Church Lie?"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
-            },
-            {
-              "level": 3,
-              "text": "导言：从\"形式的困境\"到\"国度的呼唤\""
-            },
-            {
-              "level": 4,
-              "text": "本章概要"
-            },
-            {
-              "level": 4,
-              "text": "核心经文"
-            },
-            {
-              "level": 4,
-              "text": "主题一：\"神圣三角\"如何搭建全书框架？"
-            },
-            {
-              "level": 4,
-              "text": "主题二：从\"救赎中心\"到\"国度中心\"意味着什么？"
-            },
-            {
-              "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "第一章：身份的迷失"
+              "text": "Introduction: From the \"Dilemma of Form\" to the \"Call of the Kingdom\""
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：三大误解：我们对教会的认知偏差"
+              "text": "Theme One: How Does the \"Sacred Triangle\" Frame the Entire Book?"
             },
             {
               "level": 4,
-              "text": "主题二：\"殿宇情结\"如何吞噬使命？"
+              "text": "Theme Two: What Does It Mean to Move from \"Redemption-Centered\" to \"Kingdom-Centered\"?"
             },
             {
               "level": 4,
-              "text": "主题三：门徒还是观众？"
-            },
-            {
-              "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "第二章：寻找蓝图——\"山上指示的样式\"作为解释学钥匙"
+              "text": "Chapter 1: The Loss of Identity"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：\"山上的样式\"今天还有效吗？"
+              "text": "Theme One: Three Major Misunderstandings: Our Cognitive Distortions About the Church"
             },
             {
               "level": 4,
-              "text": "主题二：如何从描述推导规范？"
+              "text": "Theme Two: How Does \"the Temple Complex\" Devour Mission?"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
-            },
-            {
-              "level": 3,
-              "text": "第三章：上帝的计划与使命——独一国度的宏大叙事"
+              "text": "Theme Three: Disciples or Spectators?"
             },
             {
               "level": 4,
-              "text": "本章概要"
-            },
-            {
-              "level": 4,
-              "text": "核心经文"
-            },
-            {
-              "level": 4,
-              "text": "主题一：教会为谁而存在？"
-            },
-            {
-              "level": 4,
-              "text": "主题二：Oikos——国度扩张的原初载体"
-            },
-            {
-              "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "第四章：神圣的原型——Oikos 与有机的扩展原则"
+              "text": "Chapter 2: Searching for the Blueprint—\"The Pattern Shown on the Mountain\" as a Hermeneutical Key"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：家是上帝的原始设计还是备选方案？"
+              "text": "Theme One: Is \"The Pattern Shown on the Mountain\" Still Valid Today?"
             },
             {
               "level": 4,
-              "text": "主题二：加法与乘法——两种增长的命运"
+              "text": "Theme Two: How Do We Move from Description to Norms?"
             },
             {
               "level": 4,
-              "text": "主题三：海星的坚韧——逼迫下的生存力"
-            },
-            {
-              "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "第五章：国度社群的生态——Koinonia 与整全社会功能"
+              "text": "Chapter 3: God's Plan and Mission—The Grand Narrative of the One Kingdom"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：Koinonia 是团契活动还是完整社会生态？"
+              "text": "Theme One: For Whom Does the Church Exist?"
             },
             {
               "level": 4,
-              "text": "主题二：\"凡物公用\"在今天是否可行？"
+              "text": "Theme Two: Oikos—The Original Vehicle of Kingdom Expansion"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
-            },
-            {
-              "level": 3,
-              "text": "第六章：救赎史的轨迹：上帝同在模式的范式转移"
-            },
-            {
-              "level": 4,
-              "text": "本章概要"
-            },
-            {
-              "level": 4,
-              "text": "核心经文"
-            },
-            {
-              "level": 4,
-              "text": "主题一：上帝的同在从建筑走向了哪里？"
-            },
-            {
-              "level": 4,
-              "text": "主题二：圣殿被毁的神学意义"
-            },
-            {
-              "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "第七章：动态的策略：栽培自发倍增门徒的机制"
+              "text": "Chapter 4: The Sacred Prototype — Oikos and the Organic Principle of Expansion"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：保罗十五年 vs. 现代宣教一百年"
+              "text": "Theme One: Is the Family God's Original Design or an Alternative?"
             },
             {
               "level": 4,
-              "text": "主题二：蒲公英模式的机遇与护栏"
+              "text": "Theme Two: Addition and Multiplication — The Fate of Two Kinds of Growth"
             },
             {
               "level": 4,
-              "text": "主题三：谁来倍增？平信徒的角色转换"
+              "text": "Theme Three: The Starfish's Resilience — Survival under Persecution"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
-            },
-            {
-              "level": 3,
-              "text": "第八章：Oikonomia（上）：神家的神圣安排与秩序"
-            },
-            {
-              "level": 4,
-              "text": "本章概要"
-            },
-            {
-              "level": 4,
-              "text": "核心经文"
-            },
-            {
-              "level": 4,
-              "text": "主题一：教会治理是管理学还是神学？"
-            },
-            {
-              "level": 4,
-              "text": "主题二：权力的本质：集中还是分赐？"
-            },
-            {
-              "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "第九章：Oikonomia（下）：神家的领袖与权力关系"
+              "text": "Chapter 5: The Ecology of the Kingdom Community — Koinonia and the Integrated Function of Society"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：领袖的资格：学位还是生命？"
+              "text": "Theme One: Is Koinonia a Fellowship Activity or a Complete Social Ecology?"
             },
             {
               "level": 4,
-              "text": "主题二：契约与盟约：两种截然不同的跟随"
+              "text": "Theme Two: Is \"Having All Things in Common\" Feasible Today?"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "第十章：国度的权能：简朴与能力的倒置"
+              "text": "Chapter 6: The Trajectory of Redemptive History: A Paradigm Shift in the Pattern of God's Presence"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：简朴与能力的倒置：悖论还是法则？"
+              "text": "Theme One: Where Has God's Presence Gone Beyond Buildings?"
             },
             {
               "level": 4,
-              "text": "主题二：圣灵是唯一的动力核心"
+              "text": "Theme Two: The Theological Meaning of the Temple's Destruction"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "第十一章：门徒栽培的失落——被系统神学省略的环节"
+              "text": "Chapter 7: Dynamic Strategy: The Mechanism for Nurturing Spontaneously Multiplying Disciples"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：内容与形式的天花板"
+              "text": "Theme One: Paul's Fifteen Years vs. A Century of Modern Missions"
             },
             {
               "level": 4,
-              "text": "主题二：目标与标准的偏移"
+              "text": "Theme Two: The Opportunities and Guardrails of the Dandelion Model"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
+              "text": "Theme Three: Who Multiplies? The Role Shift of the Laity"
+            },
+            {
+              "level": 4,
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "第十二章：门徒栽培的原则——回归圣经的原型"
+              "text": "Chapter 8: Oikonomia (Part 1): The Sacred Arrangement and Order of the Household of God"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：从原型到方法——申命记 6 章、耶稣与保罗"
+              "text": "Theme One: Is Church Governance Management or Theology?"
             },
             {
               "level": 4,
-              "text": "主题二：亲密关系、家庭主阵地与长老的角色"
+              "text": "Theme Two: The Nature of Power: Centralized or Distributed?"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "第十三章：门徒栽培的目标——分辨力与属灵生养"
+              "text": "Chapter 9: Oikonomia (Part 2): Leadership and Power Relations in the Household of God"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：目标一——成为一个有分辨力的人"
+              "text": "Theme One: Qualifications of Leadership: Degrees or Life?"
             },
             {
               "level": 4,
-              "text": "主题二：目标二——能够建立新的属灵家庭"
+              "text": "Theme Two: Contract and Covenant: Two Radically Different Kinds of Following"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "第十四章：祭坛的转移：从\"礼拜焦点\"到\"门徒装备\""
+              "text": "Chapter 10: The Power of the Kingdom: The Inversion of Simplicity and Power"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：从\"维持礼拜\"到\"装备门徒\""
+              "text": "Theme One: The Inversion of Simplicity and Power: Paradox or Principle?"
             },
             {
               "level": 4,
-              "text": "主题二：从剧场到客厅：空间如何塑造关系？"
+              "text": "Theme Two: The Holy Spirit Is the Sole Engine of Power"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "第十五章：神圣爱宴：圣餐的原貌与餐桌的神学"
+              "text": "Chapter 11: The Loss of Discipleship—The Link Omitted by Systematic Theology"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：圣餐的原貌：仪式还是真实的一餐？"
+              "text": "Theme One: The Ceiling of Content and Form"
             },
             {
               "level": 4,
-              "text": "主题二：餐桌上的面具为何难以维持？"
+              "text": "Theme Two: The Drift of Goal and Standard"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "第十六章：互动式聚会：独白还是交响乐？"
+              "text": "Chapter 12: The Principles of Discipleship—Returning to the Biblical Prototype"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：独白还是交响乐？"
+              "text": "Theme One: From Prototype to Method—Deuteronomy 6, Jesus, and Paul"
             },
             {
               "level": 4,
-              "text": "主题二：慎思明辨的权柄属于谁？"
+              "text": "Theme Two: Intimacy, the Family as the Main Front, and the Role of Elders"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "第十七章：从孤立到联结——构建坚韧性的属灵网络"
+              "text": "Chapter 13: The Goal of Discipleship—Discernment and Spiritual Reproduction"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：脱离身体的细胞——凋亡还是癌变？"
+              "text": "Theme One: Goal One—Becoming a Person of Discernment"
             },
             {
               "level": 4,
-              "text": "主题二：使徒性网络不等于新使徒运动"
+              "text": "Theme Two: Goal Two—Being Able to Build a New Spiritual Family"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "第十八章：功能的分化与协作——整全国度社会的实现"
+              "text": "Chapter 14: The Transfer of the Altar: From \"Worship Focus\" to \"Discipleship Equipping\""
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：家教会不是全能组织"
+              "text": "Theme One: From \"Maintaining Worship\" to \"Equipping Disciples\""
             },
             {
               "level": 4,
-              "text": "主题二：Modality 与 Sodality 如何协作？"
+              "text": "Theme Two: From Theater to Living Room: How Does Space Shape Relationships?"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "结语：回归唯独圣经的彻底性"
+              "text": "Chapter 15: The Sacred Feast: The Original Face of the Lord's Supper and the Theology of the Table"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：\"主权使用\"≠\"设计认可\""
+              "text": "Theme One: The Original Face of the Lord's Supper: Ritual or a Real Meal?"
             },
             {
               "level": 4,
-              "text": "主题二：回归还是创新？"
+              "text": "Theme Two: Why Is It Difficult to Maintain a Mask at the Table?"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
             },
             {
               "level": 3,
-              "text": "附录：家教会启动路线图"
+              "text": "Chapter 16: Interactive Gathering: Monologue or Symphony?"
             },
             {
               "level": 4,
-              "text": "本章概要"
+              "text": "Chapter Overview"
             },
             {
               "level": 4,
-              "text": "核心经文"
+              "text": "Key Scriptures"
             },
             {
               "level": 4,
-              "text": "主题一：从认知到行动的四个阶段"
+              "text": "Theme One: Monologue or Symphony?"
             },
             {
               "level": 4,
-              "text": "主题二：最常见的坑在哪里？"
+              "text": "Theme Two: To Whom Does the Authority to Discern Belong?"
             },
             {
               "level": 4,
-              "text": "本周实践挑战"
+              "text": "This Week's Practice Challenge"
+            },
+            {
+              "level": 3,
+              "text": "Chapter 17: From Isolation to Connection—Building a Resilient Spiritual Network"
+            },
+            {
+              "level": 4,
+              "text": "Chapter Overview"
+            },
+            {
+              "level": 4,
+              "text": "Key Scriptures"
+            },
+            {
+              "level": 4,
+              "text": "Theme One: A Cell Cut Off from the Body—Apoptosis or Cancer?"
+            },
+            {
+              "level": 4,
+              "text": "Theme Two: An Apostolic Network Is Not the New Apostolic Movement"
+            },
+            {
+              "level": 4,
+              "text": "This Week's Practice Challenge"
+            },
+            {
+              "level": 3,
+              "text": "Chapter 18: Functional Differentiation and Collaboration—The Realization of an Integral Kingdom Society"
+            },
+            {
+              "level": 4,
+              "text": "Chapter Overview"
+            },
+            {
+              "level": 4,
+              "text": "Key Scriptures"
+            },
+            {
+              "level": 4,
+              "text": "Theme One: The House Church Is Not an All-Capable Organization"
+            },
+            {
+              "level": 4,
+              "text": "Theme Two: How Do Modality and Sodality Collaborate?"
+            },
+            {
+              "level": 4,
+              "text": "This Week's Practice Challenge"
+            },
+            {
+              "level": 3,
+              "text": "Conclusion: A Thorough Return to Sola Scriptura"
+            },
+            {
+              "level": 4,
+              "text": "Chapter Overview"
+            },
+            {
+              "level": 4,
+              "text": "Key Scriptures"
+            },
+            {
+              "level": 4,
+              "text": "Theme One: \"Sovereign Use\" ≠ \"Design Endorsement\""
+            },
+            {
+              "level": 4,
+              "text": "Theme Two: Return or Innovation?"
+            },
+            {
+              "level": 4,
+              "text": "This Week's Practice Challenge"
+            },
+            {
+              "level": 3,
+              "text": "Appendix: House Church Launch Roadmap"
+            },
+            {
+              "level": 4,
+              "text": "Chapter Overview"
+            },
+            {
+              "level": 4,
+              "text": "Key Scriptures"
+            },
+            {
+              "level": 4,
+              "text": "Theme One: The Four Stages from Knowing to Action"
+            },
+            {
+              "level": 4,
+              "text": "Theme Two: Where Are the Most Common Pitfalls?"
+            },
+            {
+              "level": 4,
+              "text": "This Week's Practice Challenge"
             }
           ],
           "scriptures": [
-            "以弗所书 1:10",
-            "以弗所书 3:10",
-            "以弗所书 3:9-10",
-            "以弗所书 4:11-12",
-            "以弗所书 4:12",
-            "以弗所书 4:16",
-            "以弗所书 4:28",
-            "以弗所书1:10",
-            "以弗所书3:2",
-            "以弗所书3:9-10",
-            "以西结书 11:16",
-            "使徒行传 17:24",
-            "使徒行传 19:9-10",
-            "使徒行传 1:8",
-            "使徒行传 20:32",
-            "使徒行传 20:7",
-            "使徒行传 2:44",
-            "使徒行传 2:44-45",
-            "使徒行传 2:46",
-            "使徒行传 4:31",
-            "使徒行传 4:34",
-            "使徒行传14:23",
-            "出埃及记 25:40",
-            "创世记 18:19",
-            "创世记 1:28",
-            "创世记 2:24",
-            "加拉太书 2:11-14",
-            "启示录 21:22",
-            "哥林多前书 11:20-29",
-            "哥林多前书 14:26",
-            "哥林多前书 14:29",
-            "哥林多前书 2:4-5",
-            "哥林多前书 4:15",
-            "哥林多前书 6:1-2",
-            "哥林多前书 6:1-8",
-            "哥林多后书 12:9-10",
-            "哥林多后书 8:4",
-            "希伯来书 10:24-25",
-            "希伯来书 12:27",
-            "希伯来书 5:12",
-            "希伯来书 5:12-14",
-            "希伯来书 8:5",
-            "彼得前书 2:5",
-            "彼得前书 2:9",
-            "彼得前书 5:2-3",
-            "提摩太前书 3:5",
-            "提摩太后书 1:5",
-            "提摩太后书 2:2",
-            "提摩太后书 3:10-11",
-            "歌罗西书 3:16",
-            "民数记 22:28",
-            "申命记 15:4",
-            "申命记 6:6-7",
-            "申命记 6:7",
-            "箴言 27:17",
-            "约翰一书 4:20",
-            "约翰福音 17:21",
-            "约翰福音 17:22",
-            "约翰福音 2:16",
-            "约翰福音 2:19-21",
-            "约翰福音 3:30",
-            "约翰福音 4:21",
-            "罗马书 12:1",
-            "腓立比书 1:9-10",
-            "马太福音 18:15-17",
-            "马太福音 28:18-20",
-            "马太福音 28:19"
+            "Eph 1:10",
+            "Eph 3:10",
+            "Eph 3:9-10",
+            "Eph 4:11-12",
+            "Eph 4:12",
+            "Eph 4:16",
+            "Eph 4:28",
+            "Eph 1:10",
+            "Eph 3:2",
+            "Eph 3:9-10",
+            "Ezek 11:16",
+            "Acts 17:24",
+            "Acts 19:9-10",
+            "Acts 1:8",
+            "Acts 20:32",
+            "Acts 20:7",
+            "Acts 2:44",
+            "Acts 2:44-45",
+            "Acts 2:46",
+            "Acts 4:31",
+            "Acts 4:34",
+            "Acts 14:23",
+            "Ex 25:40",
+            "Gen 18:19",
+            "Gen 1:28",
+            "Gen 2:24",
+            "Gal 2:11-14",
+            "Rev 21:22",
+            "1 Cor 11:20-29",
+            "1 Cor 14:26",
+            "1 Cor 14:29",
+            "1 Cor 2:4-5",
+            "1 Cor 4:15",
+            "1 Cor 6:1-2",
+            "1 Cor 6:1-8",
+            "2 Cor 12:9-10",
+            "2 Cor 8:4",
+            "Heb 10:24-25",
+            "Heb 12:27",
+            "Heb 5:12",
+            "Heb 5:12-14",
+            "Heb 8:5",
+            "1 Pet 2:5",
+            "1 Pet 2:9",
+            "1 Pet 5:2-3",
+            "1 Tim 3:5",
+            "2 Tim 1:5",
+            "2 Tim 2:2",
+            "2 Tim 3:10-11",
+            "Col 3:16",
+            "Num 22:28",
+            "Deut 15:4",
+            "Deut 6:6-7",
+            "Deut 6:7",
+            "Prov 27:17",
+            "1 John 4:20",
+            "John 17:21",
+            "John 17:22",
+            "John 2:16",
+            "John 2:19-21",
+            "John 3:30",
+            "John 4:21",
+            "Rom 12:1",
+            "Phil 1:9-10",
+            "Matt 18:15-17",
+            "Matt 28:18-20",
+            "Matt 28:19"
           ],
           "keyTerms": [
-            "形式",
-            "内容",
-            "目标",
-            "标准",
-            "分辨力",
-            "属灵生养力",
-            "命令式"
+            "form",
+            "content",
+            "goal",
+            "standard",
+            "discernment",
+            "spiritual reproductive capacity",
+            "imperative"
           ],
           "questions": {
             "guided": [],

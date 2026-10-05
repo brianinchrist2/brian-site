@@ -39,7 +39,7 @@ window.Courseware = window.Courseware || {};
         for (var k = 0; k < questions.length; k++) {
           qas.push({
             question: questions[k],
-            answer: chAnswers[k] || '（未作答）',
+            answer: chAnswers[k] || '(Unanswered)',
           });
         }
         chs.push({ title: ch.title, questions: qas });
@@ -51,7 +51,7 @@ window.Courseware = window.Courseware || {};
 
     return {
       title: data.title,
-      generatedAt: new Date().toLocaleString('zh-CN'),
+      generatedAt: new Date().toLocaleString('en-US'),
       completed: completed.length,
       total: total,
       minutes: Math.round(s.minutes || 0),
@@ -75,11 +75,11 @@ window.Courseware = window.Courseware || {};
     var model = buildReportModel(data);
 
     var lines = [
-      '# ' + C.escapeMd(model.title) + ' 学习报告',
+      '# ' + C.escapeMd(model.title) + ' Study Report',
       '',
-      '生成时间：' + model.generatedAt,
-      '已完成章节：' + model.completed + ' / ' + model.total,
-      '累计学习：' + model.minutes + ' 分钟',
+      'Generated: ' + model.generatedAt,
+      'Chapters completed: ' + model.completed + ' / ' + model.total,
+      'Total study time: ' + model.minutes + ' min',
       '',
     ];
 
@@ -91,46 +91,46 @@ window.Courseware = window.Courseware || {};
         lines.push('### ' + C.escapeMd(ch.title));
         for (var k = 0; k < ch.questions.length; k++) {
           var qa = ch.questions[k];
-          lines.push('**问：** ' + C.escapeMd(qa.question));
+          lines.push('**Q:** ' + C.escapeMd(qa.question));
           lines.push('');
-          lines.push('**答：** ' + C.escapeMd(qa.answer));
+          lines.push('**A:** ' + C.escapeMd(qa.answer));
           lines.push('');
         }
       }
     }
 
     var blob = new Blob([lines.join('\n')], { type: 'text/markdown;charset=utf-8' });
-    downloadBlob(blob, '学习报告.md');
+    downloadBlob(blob, 'study-report.md');
   };
 
   C.exportText = function() {
     var data = window.COURSEWARE_DATA;
     var model = buildReportModel(data);
     var lines = [
-      model.title + ' 学习报告',
-      '生成时间：' + model.generatedAt,
-      '已完成章节：' + model.completed + ' / ' + model.total,
-      '累计学习：' + model.minutes + ' 分钟',
+      model.title + ' Study Report',
+      'Generated: ' + model.generatedAt,
+      'Chapters completed: ' + model.completed + ' / ' + model.total,
+      'Total study time: ' + model.minutes + ' min',
       '',
     ];
 
     for (var i = 0; i < model.parts.length; i++) {
       var part = model.parts[i];
-      lines.push('【' + part.title + '】');
+      lines.push('[' + part.title + ']');
       for (var j = 0; j < part.chapters.length; j++) {
         var ch = part.chapters[j];
         lines.push('  ' + ch.title);
         for (var k = 0; k < ch.questions.length; k++) {
           var qa = ch.questions[k];
-          lines.push('    问：' + qa.question);
-          lines.push('    答：' + qa.answer);
+          lines.push('    Q: ' + qa.question);
+          lines.push('    A: ' + qa.answer);
           lines.push('');
         }
       }
     }
 
     var blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
-    downloadBlob(blob, '学习报告.txt');
+    downloadBlob(blob, 'study-report.txt');
   };
 
   C.renderPrintView = function(container) {
@@ -138,9 +138,9 @@ window.Courseware = window.Courseware || {};
     var model = buildReportModel(data);
 
     var html = '<div class="print-header">' +
-      '<h1>' + C.escapeHtml(model.title) + ' 学习报告</h1>' +
-      '<p>生成时间：' + C.escapeHtml(model.generatedAt) + '</p>' +
-      '<p>已完成章节：' + model.completed + ' / ' + model.total + ' · 累计学习：' + model.minutes + ' 分钟</p>' +
+      '<h1>' + C.escapeHtml(model.title) + ' Study Report</h1>' +
+      '<p>Generated: ' + C.escapeHtml(model.generatedAt) + '</p>' +
+      '<p>Chapters completed: ' + model.completed + ' / ' + model.total + ' · Total study time: ' + model.minutes + ' min</p>' +
       '</div>';
 
     for (var i = 0; i < model.parts.length; i++) {
@@ -152,8 +152,8 @@ window.Courseware = window.Courseware || {};
         for (var k = 0; k < ch.questions.length; k++) {
           var qa = ch.questions[k];
           html += '<div class="print-qa">' +
-            '<p class="print-q"><strong>问：</strong>' + C.escapeHtml(qa.question) + '</p>' +
-            '<p class="print-a"><strong>答：</strong>' + C.escapeHtml(qa.answer).replace(/\n/g, '<br>') + '</p>' +
+            '<p class="print-q"><strong>Q:</strong> ' + C.escapeHtml(qa.question) + '</p>' +
+            '<p class="print-a"><strong>A:</strong> ' + C.escapeHtml(qa.answer).replace(/\n/g, '<br>') + '</p>' +
             '</div>';
         }
         html += '</section>';

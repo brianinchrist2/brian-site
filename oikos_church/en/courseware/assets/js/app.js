@@ -41,11 +41,11 @@ window.Courseware = window.Courseware || {};
         html += '<span class="card-title">' + C.escapeHtml(ch.title) + '</span>';
         html += '<div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; width: 100%;">';
         html += '<span class="card-meta" style="margin-top: 0;">';
-        if (isDone) html += '✓ 已完成';
-        else if (isVisited) html += '◎ 已浏览';
-        else html += '开始学习';
+        if (isDone) html += '✓ Completed';
+        else if (isVisited) html += '◎ Visited';
+        else html += 'Start Study';
         html += '</span>';
-        html += '<a href="' + ch.href + '" class="card-read-link" onclick="event.stopPropagation();" style="font-size: 12px; color: var(--accent); font-family: var(--font-ui); text-decoration: none; font-weight: 500;" onmouseover="this.style.textDecoration=\'underline\'; this.style.color=\'var(--accent-ink)\'" onmouseout="this.style.textDecoration=\'none\'; this.style.color=\'var(--accent)\'">阅读正文 &rarr;</a>';
+        html += '<a href="' + ch.href + '" class="card-read-link" onclick="event.stopPropagation();" style="font-size: 12px; color: var(--accent); font-family: var(--font-ui); text-decoration: none; font-weight: 500;" onmouseover="this.style.textDecoration=\'underline\'; this.style.color=\'var(--accent-ink)\'" onmouseout="this.style.textDecoration=\'none\'; this.style.color=\'var(--accent)\'">Read Text &rarr;</a>';
         html += '</div>';
         html += '</div>';
       }
@@ -60,7 +60,7 @@ window.Courseware = window.Courseware || {};
       if (!next) next = C.getNextIncompleteChapter(completed);
       if (next) {
         var span = resumeBtn.querySelector('.btn-primary');
-        if (span) span.textContent = '继续学习：' + next.title;
+        if (span) span.textContent = 'Continue: ' + next.title;
         resumeBtn.href = 'chapter.html?c=' + encodeURIComponent(next.id);
         resumeBtn.style.display = 'inline-flex';
       } else {
@@ -112,6 +112,6 @@ window.Courseware = window.Courseware || {};
   } catch (err) {
     console.error(err);
     var container = document.getElementById('parts-container');
-    if (container) container.innerHTML = '<p class="error">课件数据加载失败，请确认已运行 build_courseware.py</p>';
+    if (container) container.innerHTML = '<p class="error">Failed to load courseware data. Make sure build_courseware.py has been run.</p>';
   }
 })();

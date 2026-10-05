@@ -8,17 +8,17 @@ window.Courseware = window.Courseware || {};
     var terms = C.shuffle(C.collectAllTerms(parts)).slice(0, 12);
 
     if (!terms.length) {
-      container.innerHTML = '<p class="empty">暂无关键术语</p>';
+      container.innerHTML = '<p class="empty">No key terms yet</p>';
       return;
     }
 
-    var html = '<h2>关键术语闪卡</h2>' +
-      '<p class="hint">点击卡片查看提示</p>' +
+    var html = '<h2>Key Term Flashcards</h2>' +
+      '<p class="hint">Click a card to reveal the hint</p>' +
       '<div class="flashcard-grid">';
     for (var i = 0; i < terms.length; i++) {
       html += '<div class="term-flip" tabindex="0" role="button" aria-pressed="false">' +
         '<div class="term-front">' + C.escapeHtml(terms[i]) + '</div>' +
-        '<div class="term-back">（请回忆该术语在书中的解释）</div>' +
+        '<div class="term-back">(Recall how the book explains this term)</div>' +
         '</div>';
     }
     html += '</div>';
@@ -46,12 +46,12 @@ window.Courseware = window.Courseware || {};
     var saved = C.quizAnswers.get();
 
     if (!questions.length) {
-      container.innerHTML = '<p class="empty">暂无测验题目</p>';
+      container.innerHTML = '<p class="empty">No quiz questions yet</p>';
       return;
     }
 
-    var html = '<h2>随机自测</h2>' +
-      '<p class="hint">从全书引导性问题中随机抽取 5 题</p>' +
+    var html = '<h2>Random Self-Quiz</h2>' +
+      '<p class="hint">5 random picks from the guided questions across the book</p>' +
       '<div class="quiz-list">';
     for (var i = 0; i < questions.length; i++) {
       var q = questions[i];
@@ -60,13 +60,13 @@ window.Courseware = window.Courseware || {};
       html += '<div class="question-card">' +
         '<p class="question-meta">' + C.escapeHtml(q.chapterTitle) + '</p>' +
         '<p class="question-text">' + (i + 1) + '. ' + C.escapeHtml(q.question) + '</p>' +
-        '<textarea class="answer-input quiz-answer" data-qkey="' + qKey + '" rows="3" placeholder="试答…">' + C.escapeHtml(savedText) + '</textarea>' +
-        '<button class="btn-secondary reveal-answer">显示提示</button>' +
-        '<p class="answer-hint hidden">参考答案思路：请回到 ' + C.escapeHtml(q.chapterTitle) + ' 的相关章节，结合上下文思考。</p>' +
+        '<textarea class="answer-input quiz-answer" data-qkey="' + qKey + '" rows="3" placeholder="Try answering…">' + C.escapeHtml(savedText) + '</textarea>' +
+        '<button class="btn-secondary reveal-answer">Show Hint</button>' +
+        '<p class="answer-hint hidden">Suggested approach: return to the relevant section of ' + C.escapeHtml(q.chapterTitle) + ' and think it through in context.</p>' +
         '</div>';
     }
     html += '</div>' +
-      '<button id="new-quiz" class="btn-primary">换一批题目</button>';
+      '<button id="new-quiz" class="btn-primary">New Set of Questions</button>';
     container.innerHTML = html;
 
     container.querySelectorAll('.quiz-answer').forEach(function(textarea) {
@@ -81,7 +81,7 @@ window.Courseware = window.Courseware || {};
         var hint = btn.nextElementSibling;
         if (hint) {
           hint.classList.toggle('hidden');
-          btn.textContent = hint.classList.contains('hidden') ? '显示提示' : '隐藏提示';
+          btn.textContent = hint.classList.contains('hidden') ? 'Show Hint' : 'Hide Hint';
         }
       });
     });
@@ -95,11 +95,11 @@ window.Courseware = window.Courseware || {};
     var groups = C.collectScriptures(parts);
 
     if (!groups.length) {
-      container.innerHTML = '<p class="empty">暂无经文</p>';
+      container.innerHTML = '<p class="empty">No scriptures yet</p>';
       return;
     }
 
-    var html = '<h2>经文回顾</h2><div class="scripture-list">';
+    var html = '<h2>Scripture Review</h2><div class="scripture-list">';
     for (var i = 0; i < groups.length; i++) {
       var g = groups[i];
       html += '<details class="scripture-group">' +
@@ -134,6 +134,6 @@ window.Courseware = window.Courseware || {};
     setupTimeTracking();
   } catch (err) {
     console.error(err);
-    document.querySelector('main').innerHTML = '<p class="error">课件数据加载失败</p>';
+    document.querySelector('main').innerHTML = '<p class="error">Failed to load courseware data</p>';
   }
 })();
