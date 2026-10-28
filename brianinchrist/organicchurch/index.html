@@ -693,7 +693,7 @@
   <!-- ===== Footer ===== -->
   <footer class="footer">
     <div class="container">
-      <p>&copy; 2026 有机教会 · <span class="soli">Soli Deo Gloria</span></p>
+      <p>&copy; 2026 有机教会 · <span class="soli">Soli Deo Gloria</span> · <a href="/privacy" style="color:inherit;text-decoration:underline">隐私说明</a></p>
     </div>
   </footer>
 
@@ -915,10 +915,19 @@
     }
 
     // ---------- Search ----------
+    let searchEvT = 0;
     searchInput.addEventListener('input', (e) => {
       searchQuery = e.target.value;
       currentPage = 1;
       applyFilters();
+      const q = e.target.value;
+      clearTimeout(searchEvT);
+      searchEvT = setTimeout(() => {
+        const t = q.trim();
+        if (t.length >= 2) {
+          try { if (window.SiteEv && window.SiteEv.track) window.SiteEv.track('search', t + (filteredPosts.length ? '' : '#0')); } catch (ex) {}
+        }
+      }, 1500);
     });
 
     // ---------- Pagination ----------
@@ -942,6 +951,7 @@
     // ---------- Init ----------
     window.addEventListener('DOMContentLoaded', loadPosts);
   </script>
-<script src="assets/js/auth.js"></script>
+<script src="assets/js/auth.js?v=1"></script>
+<script src="/organicchurch/assets/js/ev.js?v=2" defer></script>
 </body>
 </html>

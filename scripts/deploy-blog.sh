@@ -4,8 +4,8 @@ set -euo pipefail
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 WORK="${TMPDIR:-/tmp}/cfdeploy-blog"
 # 守卫：不把未提交的后端改动随内容发布带上线
-if [ -n "$(git -C "$REPO" status --porcelain -- functions migrations wrangler-blog.toml brianinchrist/_routes.json)" ]; then
-  echo "functions/ migrations/ 或部署配置有未提交改动，拒绝部署"; exit 1
+if [ -n "$(git -C "$REPO" status --porcelain -- functions migrations migrations-analytics wrangler-blog.toml brianinchrist/_routes.json)" ]; then
+  echo "functions/ migrations/ migrations-analytics/ 或部署配置有未提交改动，拒绝部署"; exit 1
 fi
 # 守卫：brianinchrist/ 整棵树按工作区原样发布，未提交的内容改动默认拒绝（_routes.json 已由上一条守卫覆盖）
 # 有意带上这些改动发布时用 ALLOW_DIRTY_CONTENT=1 重跑

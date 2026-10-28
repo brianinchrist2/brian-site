@@ -349,6 +349,7 @@
 
     if (meta) renderHeader(meta);
     $('pt-body').innerHTML = renderMarkdown(stripFrontmatter(md));
+    try{if(window.SiteEv&&window.SiteEv.contentReady)window.SiteEv.contentReady()}catch(e){}
     if (meta && entries.length) renderNav(entries, indexOf);
 
     // Anchor links inside the body (if the source used any #fragments).

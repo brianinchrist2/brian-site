@@ -23,6 +23,8 @@
   function setLang(l) { lang = TEXT[l] ? l : 'zh'; }
   function tr(key) { return TEXT[lang][key]; }
 
+  function ev(n, k) { try { if (window.SiteEv && window.SiteEv.track) window.SiteEv.track(n, k); } catch (e) {} }
+
   function getToken() { try { return localStorage.getItem(TOKEN_KEY); } catch (e) { return null; } }
   function setToken(token) { try { localStorage.setItem(TOKEN_KEY, token); } catch (e) {} }
   function clearToken() { try { localStorage.removeItem(TOKEN_KEY); } catch (e) {} }
@@ -51,6 +53,7 @@
     if (!res.ok) throw new Error(data.error || tr('signInFailed'));
     setToken(data.token);
     _emitLogin(data);
+    ev('signin');
     return data;
   }
 
@@ -64,6 +67,7 @@
     try { data = await res.json(); } catch (e) { data = {}; }
     if (!res.ok) throw new Error(data.error || tr('signUpFailed'));
     if (data.token) { setToken(data.token); _emitLogin(data); }
+    ev('signup');
     return data;
   }
 
@@ -148,6 +152,7 @@
       toggleText.textContent = register ? tr('haveAccount') : tr('noAccount');
       toggleLink.textContent = register ? tr('signIn') : tr('signUp');
       err.textContent = '';
+      ev('auth_open', register ? 'signup' : 'signin');
     };
 
     modal.querySelector('.ra-close').onclick = function () { modal.hidden = true; };
@@ -174,6 +179,7 @@
 
     reset();
     modal.hidden = false;
+    ev('auth_open', 'signin');
     emailInput.focus();
     return modal;
   }

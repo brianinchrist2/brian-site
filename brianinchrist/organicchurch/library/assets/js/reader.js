@@ -32,6 +32,11 @@
     coursewareError: null  // courseware.json 加载失败的错误（面板显示"加载失败 + 重试"）
   };
 
+  // P3 行为事件去重：cw_open 同一章只报一次；cw_save 同一页同一题只报一次
+  var evCwOpen = {}, evCwSave = {};
+  function evTrack(n, k) { try { if (window.SiteEv && window.SiteEv.track) window.SiteEv.track(n, k); } catch (e) {} }
+  function evReady() { try { if (window.SiteEv && window.SiteEv.contentReady) window.SiteEv.contentReady(); } catch (e) {} }
+
   // 书目白名单：?book= 只接受 library/ 下真实存在的书（新增书目时同步这里）。
   // 名单外的值一律不发请求——否则 ?book=https://外站/x 会把外站的 manifest 和 MD 拉进来渲染（P1-3）。
   var KNOWN_BOOKS = ['oikos_church', 'oikos_church_en', 'lordship_gospel'];
@@ -108,7 +113,8 @@
       syncDown: '暂时无法同步：作答已存本地，稍后自动重试',
       syncAuth: '登录已过期，草稿已存本地',
       syncError: '有作答未能保存（可能内容过长），已保留在本地',
-      relogin: '重新登录'
+      relogin: '重新登录',
+      privacy: '隐私说明'
     },
     en: {
       htmlLang: 'en',
@@ -174,7 +180,8 @@
       syncDown: 'Cannot sync right now: your answers are stored on this device; retrying shortly',
       syncAuth: 'Your session has expired; drafts are stored on this device',
       syncError: 'Some answers could not be saved (possibly too long); they are kept on this device',
-      relogin: 'Sign in again'
+      relogin: 'Sign in again',
+      privacy: 'Privacy note'
     }
   };
   var uiLang = 'zh';
@@ -403,6 +410,7 @@
         '<div class="rdr-chapter-body">' + renderMarkdown(parts.body) + '</div>';
       renderToc(ch.id);
       showCoursewareFor(ch.cw);
+      evReady();
       localStorage.setItem('reader_last_page', window.location.href);
       decorateHeadings(qs('#rdr-content'));
       if (window.ReaderAnnotations) window.ReaderAnnotations.mount({ bookId: state.bookId, chapter: ch,
@@ -1209,6 +1217,8 @@
     }, function () { return 'down'; }).then(function (res) {
       if (ctx.inflight[key] === entry) delete ctx.inflight[key];
       if (res === 'ok') {
+        var sk = state.bookId + '/' + ctx.cwId + '/' + key;
+        if (!evCwSave[sk]) { evCwSave[sk] = 1; evTrack('cw_save', state.bookId + '/' + ctx.cwId); }
         ctx.known[key] = d.v;
         ctx.fp[key] = d.fp || null;
         var cur = cwGet(ctx, input);
@@ -1346,6 +1356,10 @@
   function showCoursewareFor(cwId) {
     var panel = qs('#rdr-cw-content');
     if (!panel) return;
+    if (cwId && state.bookId) {
+      var ck = state.bookId + '/' + cwId;
+      if (!evCwOpen[ck]) { evCwOpen[ck] = 1; evTrack('cw_open', ck); }
+    }
     var render = function () { renderCourseware(cwId); };
     if (state.coursewareData) { render(); return; }
     if (state.coursewareReady) {

@@ -14,3 +14,4 @@
 | [ADR-009](009-sharepoint-video-embed.md) | SharePoint 视频直嵌博客文章（embed.aspx iframe，仅改 7323.md） | Accepted | 2026-09-07 |
 | [ADR-010](010-two-level-categories.md) | 博客分类改为二级分类树（categories.json + posts/categories 叶子名 + index.html 可折叠树） | Accepted | 2026-09-26 |
 | [ADR-011](011-reader-annotations-same-origin-api.md) | 阅读器高亮笔记：博客项目同域挂最小 API（_routes 白名单 + 共享 D1 + 独立 JWT_SECRET），新表 reader_annotations | Proposed | 2026-10-03 |
+| [ADR-012](012-site-analytics-first-party.md) | 站点访问分析：第一方采集 ev.js + 独立 D1 统计库 brianinchrist-analytics + 同域 /admin/ 后台 | Accepted | 2026-10-28 |

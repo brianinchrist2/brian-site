@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>隐私说明 — 有机教会</title>
+<link rel="stylesheet" href="organicchurch/assets/css/vars.css">
+<style>
+  .pv-wrap { max-width: var(--measure); margin: 0 auto; padding: var(--space-xl) 20px var(--space-xxl); }
+  .pv-eyebrow { font-family: var(--font-ui); font-size: 13px; letter-spacing: .2em; color: var(--accent); margin-bottom: var(--space-xs); }
+  .pv-wrap h1 { font-size: 30px; line-height: 1.4; margin-bottom: var(--space-sm); }
+  .pv-lede { color: var(--muted); font-size: 16px; margin-bottom: var(--space-lg); }
+  .pv-wrap h2 { font-size: 20px; margin: var(--space-lg) 0 var(--space-sm); padding-top: var(--space-md); border-top: 1px solid var(--rule); }
+  .pv-wrap p, .pv-wrap li { font-size: 16px; }
+  .pv-wrap ul { list-style: disc; padding-left: 1.5em; margin: var(--space-xs) 0; }
+  .pv-wrap li { margin-bottom: 6px; }
+  .pv-back { font-family: var(--font-ui); font-size: 14px; }
+  .pv-back a { color: var(--accent); }
+  .pv-optout { margin-top: var(--space-lg); padding: var(--space-md); background: var(--surface); border: 1px solid var(--border); border-radius: 8px; font-family: var(--font-ui); }
+  .pv-optout p { font-size: 14px; margin-bottom: var(--space-sm); }
+  #pv-status { font-size: 14px; margin-bottom: var(--space-sm); color: var(--muted); }
+  #pv-btn { font-family: var(--font-ui); font-size: 15px; padding: 10px 22px; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; }
+  #pv-btn.off { background: transparent; color: var(--accent); }
+  .pv-note { font-size: 13px; color: var(--faint); margin-top: var(--space-sm); font-family: var(--font-ui); }
+</style>
+</head>
+<body>
+<main class="pv-wrap">
+  <p class="pv-back"><a href="/">← 返回首页</a></p>
+  <p class="pv-eyebrow">PRIVACY</p>
+  <h1>隐私说明</h1>
+  <p class="pv-lede">这个网站用自家的第一方统计（不接任何第三方），只为知道哪些内容真正帮到了读者。我们默认只收集最少的数据，你可以随时一键退出。</p>
+
+  <h2>我们收集什么</h2>
+  <ul>
+    <li>你访问了哪个页面（只记规范化后的页面标识，例如“某篇文章”“某书某章”，不记完整网址和查询串，密码重置链接里的令牌绝不会入库）。</li>
+    <li>有效阅读时长、最大滚动深度、是否读到末尾——用来分辨“认真读完”和“点开就走”。</li>
+    <li>大致地区（国家、省份，由服务器从网络位置推断）、设备类型（手机/电脑）、操作系统、浏览器、是否在微信等应用内打开、界面语言、屏幕大小分档。</li>
+    <li>你从哪里来：站内上一页、来源网站的域名（只记域名，不记完整地址）、分享链接里的活动标记（UTM）。</li>
+    <li>登录后访问会关联你的账号编号和角色，用于统计“登录读者占比”；匿名访问则只用一个随机编号区分访客。</li>
+    <li>少数交互事件：站外链接点击（只记目标域名）、站内文件下载、站内搜索词（P3 上线后）。</li>
+  </ul>
+
+  <h2>我们不收集什么</h2>
+  <ul>
+    <li>不收集 IP 地址（服务器用完即弃，不入库）。</li>
+    <li>不收集精确位置，只到省一级。</li>
+    <li>不做浏览器指纹，不跨站追踪，不接任何第三方统计、像素或广告 SDK。</li>
+    <li>不收集姓名、联系方式等身份信息（注册时你主动提供的账号资料除外，见注册相关说明）。</li>
+  </ul>
+
+  <h2>保存多久</h2>
+  <p>原始访问事件保留 90 天后删除，只留下不含任何个人标识的日汇总（例如“某天某篇文章被看了多少次”）。审计日志保留 1 年。</p>
+
+  <h2>谁能看</h2>
+  <p>汇总数字只有网站管理员能在后台看到。涉及“某个具体账号读了什么”的记录，只对站长本人开放，每次查看都会留下审计记录，并仅用于牧养跟进，不外传。实时和来源等聚合页面不显示任何用户身份。</p>
+
+  <h2>怎么退出</h2>
+  <ul>
+    <li>打开浏览器的“全局隐私控制”（GPC）或“请勿追踪”（DNT），本站会自动停止对你的统计，无需任何操作。</li>
+    <li>也可以用下面的本站开关，在这台设备上退出（或重新加入），立即生效，可随时撤销。</li>
+  </ul>
+  <div class="pv-optout">
+    <p id="pv-status">正在读取本机状态……</p>
+    <button id="pv-btn" type="button">本设备不参与统计</button>
+    <p class="pv-note">原理：在本浏览器写入 <span class="latin">localStorage.ev_optout = 1</span>；清除站点数据后该设置会一并清除。</p>
+  </div>
+
+  <h2>怎么要求删除</h2>
+  <p>如果你希望删除与你的账号关联的访问记录，或对本说明有任何疑问，请联系：<span class="latin">privacy@jiadongli.online</span>。请在邮件里注明你的注册邮箱，我们会在核实身份后处理。</p>
+  <p class="pv-back" style="margin-top:var(--space-lg)"><a href="/">← 返回首页</a></p>
+</main>
+<script>
+(function () {
+  var status = document.getElementById('pv-status');
+  var btn = document.getElementById('pv-btn');
+  function isOut() {
+    try { return localStorage.getItem('ev_optout') === '1'; } catch (e) { return false; }
+  }
+  function paint() {
+    var out = isOut();
+    status.textContent = out ? '当前状态：本设备已退出统计。你的访问不会被记录。' : '当前状态：本设备正在参与匿名统计。';
+    btn.textContent = out ? '重新加入统计' : '本设备不参与统计';
+    if (out) btn.classList.add('off'); else btn.classList.remove('off');
+  }
+  btn.addEventListener('click', function () {
+    try {
+      if (isOut()) localStorage.removeItem('ev_optout');
+      else localStorage.setItem('ev_optout', '1');
+    } catch (e) {}
+    paint();
+  });
+  paint();
+})();
+</script>
+</body>
+</html>

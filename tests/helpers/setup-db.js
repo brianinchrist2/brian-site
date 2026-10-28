@@ -82,11 +82,15 @@ function createD1FromSQLite(db) {
   };
 }
 
-export async function setupTestDB(migrationFiles = []) {
+export async function setupTestDB(migrationFiles = [], migrationsDir = 'migrations') {
   const db = new DatabaseSync(':memory:');
 
   for (const file of migrationFiles) {
-    const filePath = join(process.cwd(), 'migrations', file);
+    // 兼容两种写法：'001_init.sql'（拼 migrationsDir）与
+    // 'migrations-analytics/001_init.sql'（含目录，直接相对 cwd 解析）
+    const filePath = (file.includes('/') || file.includes('\\'))
+      ? join(process.cwd(), file)
+      : join(process.cwd(), migrationsDir, file);
     const sql = readFileSync(filePath, 'utf-8');
     db.exec(sql);
   }

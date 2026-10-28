@@ -1,5 +1,5 @@
 {
   "version": 1,
-  "include": ["/api/health", "/api/auth/*", "/api/user/*", "/api/courseware/*", "/api/reader/*"],
+  "include": ["/api/health", "/api/auth/*", "/api/user/*", "/api/courseware/*", "/api/reader/*", "/api/ev", "/api/admin/analytics/*"],
   "exclude": []
 }

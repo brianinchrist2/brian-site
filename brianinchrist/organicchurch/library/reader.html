@@ -117,11 +117,12 @@
         <div id="rdr-toc-extras" class="rdr-extras" hidden></div>
       </div>
       <a id="rdr-toc-bookshelf" href="../bookshelf/index.html" data-i18n="bookshelf">回到书籍总目录</a>
+      <a id="rdr-toc-privacy" href="/privacy" data-i18n="privacy" style="flex:none;display:flex;align-items:center;justify-content:center;margin:0 12px 12px;padding:9px 12px;font-size:.85em;color:var(--rdr-faint)">隐私说明</a>
     </aside>
 
     <!-- Center column: reading pane (this element scrolls, not body) -->
     <main id="rdr-main" class="rdr-col rdr-col-center" tabindex="-1">
-      <div id="rdr-content" class="rdr-col-body"></div>
+      <div id="rdr-content" class="rdr-col-body" data-ev-content></div>
 
       <button id="rdr-back-top" type="button" aria-label="回到顶部" data-i18n-aria="backTop">↑</button>
     </main>
@@ -141,10 +142,11 @@
 
   </div>
 
-  <script src="assets/js/reader-auth.js?v=3"></script>
-  <script src="assets/js/reader-annotations.js?v=5"></script>
+  <script src="assets/js/reader-auth.js?v=4"></script>
+  <script src="assets/js/reader-annotations.js?v=6"></script>
   <script src="assets/js/marked.min.js"></script>
   <script src="assets/js/purify.min.js"></script>
-  <script src="assets/js/reader.js?v=3"></script>
+  <script src="assets/js/reader.js?v=4"></script>
+<script src="/organicchurch/assets/js/ev.js?v=2" defer></script>
 </body>
 </html>

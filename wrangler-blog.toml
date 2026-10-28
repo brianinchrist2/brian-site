@@ -14,4 +14,10 @@ binding = "DB"
 database_name = "brianinchrist-db"          # 与 courses 共用：同一 users 表 = 同一账号体系
 database_id = "0d035c3d-d7f0-47ad-b733-c4cacab516f2"
 
+[[d1_databases]]
+binding = "ANALYTICS_DB"                    # 访问分析独立库（ADR-012）；迁移目录 migrations-analytics/
+database_name = "brianinchrist-analytics"
+database_id = "0ef8172c-82a9-47e8-9bdc-9d77158c688f"
+migrations_dir = "migrations-analytics"
+
 # JWT_SECRET：npx wrangler pages secret put JWT_SECRET --project-name brianinchrist-site（与 courses 使用不同值）

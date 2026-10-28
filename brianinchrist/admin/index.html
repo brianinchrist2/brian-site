@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>访问分析 · 后台管理</title>
+<link rel="stylesheet" href="../organicchurch/assets/css/vars.css">
+<link rel="stylesheet" href="admin.css">
+<script src="admin-charts.js" defer></script>
+<script src="admin.js" defer></script>
+</head>
+<body>
+<div id="adm-app">
+  <!-- 顶栏：标题 + 全局控件 -->
+  <header id="adm-topbar">
+    <button id="adm-nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="adm-nav">☰</button>
+    <span id="adm-brand">访问分析</span>
+    <span id="adm-site">jiadongli.online</span>
+    <div id="adm-top-controls">
+      <label class="adm-ctl">日期范围
+        <select id="adm-range">
+          <option value="today">今天</option>
+          <option value="yesterday">昨天</option>
+          <option value="7d">近 7 天</option>
+          <option value="30d" selected>近 30 天</option>
+          <option value="90d">近 90 天</option>
+          <option value="month">本月</option>
+          <option value="custom">自定义</option>
+        </select>
+      </label>
+      <label class="adm-ctl adm-custom-dates" hidden>自
+        <input id="adm-from" type="date">
+      </label>
+      <label class="adm-ctl adm-custom-dates" hidden>至
+        <input id="adm-to" type="date">
+      </label>
+      <label class="adm-ctl adm-check"><input id="adm-compare" type="checkbox"> 对比上一期</label>
+      <label class="adm-ctl adm-check"><input id="adm-admins" type="checkbox"> 包含管理员</label>
+      <button id="adm-filter-btn" type="button" aria-expanded="false" aria-controls="adm-filter-panel">筛选</button>
+      <span id="adm-user"></span>
+      <button id="adm-logout" type="button" hidden>退出</button>
+    </div>
+  </header>
+
+  <!-- 分群筛选面板 -->
+  <section id="adm-filter-panel" hidden aria-label="分群筛选">
+    <div class="adm-filters">
+      <label class="adm-ctl">登录状态
+        <select id="adm-seg-login">
+          <option value="">全部</option>
+          <option value="anon">匿名</option>
+          <option value="user">登录用户</option>
+        </select>
+      </label>
+      <label class="adm-ctl">角色 <input id="adm-seg-role" type="text" placeholder="如 student" list="adm-role-list"></label>
+      <datalist id="adm-role-list">
+        <option value="student"></option>
+        <option value="teacher"></option>
+        <option value="advisor"></option>
+        <option value="admin"></option>
+      </datalist>
+      <label class="adm-ctl">设备
+        <select id="adm-seg-device">
+          <option value="">全部</option>
+          <option value="mobile">手机</option>
+          <option value="tablet">平板</option>
+          <option value="desktop">电脑</option>
+        </select>
+      </label>
+      <label class="adm-ctl">应用内 <input id="adm-seg-inapp" type="text" placeholder="如 wechat"></label>
+      <label class="adm-ctl">国家 <input id="adm-seg-country" type="text" placeholder="如 CN" maxlength="2"></label>
+      <label class="adm-ctl">省份 <input id="adm-seg-region" type="text" placeholder="如 44 / 广东"></label>
+      <label class="adm-ctl">语言
+        <select id="adm-seg-lang">
+          <option value="">全部</option>
+          <option value="zh-Hans">简体</option>
+          <option value="zh-Hant">繁体</option>
+          <option value="en">英文</option>
+        </select>
+      </label>
+      <label class="adm-ctl">来源类型
+        <select id="adm-seg-reftype">
+          <option value="">全部</option>
+          <option value="direct">直接</option>
+          <option value="wechat">微信</option>
+          <option value="search">搜索</option>
+          <option value="social">社交</option>
+          <option value="internal">站内</option>
+          <option value="other">其他</option>
+        </select>
+      </label>
+    </div>
+    <div id="adm-seg-tags" aria-live="polite"></div>
+    <div class="adm-filter-actions">
+      <button id="adm-seg-apply" type="button">应用</button>
+      <button id="adm-seg-clear" type="button">清除筛选</button>
+    </div>
+  </section>
+
+  <div id="adm-body">
+    <!-- 左侧导航 -->
+    <nav id="adm-nav" aria-label="后台导航">
+      <a href="#/overview" data-page="overview">总览</a>
+      <a href="#/content" data-page="content">内容</a>
+      <a href="#/audience" data-page="audience">读者</a>
+      <a href="#/sources" data-page="sources">来源</a>
+      <a href="#/behavior" data-page="behavior">行为</a>
+      <a href="#/users" data-page="users">注册用户</a>
+      <a href="#/realtime" data-page="realtime">实时</a>
+      <a href="#/settings" data-page="settings">设置</a>
+    </nav>
+    <div id="adm-scrim" hidden></div>
+
+    <!-- 内容区 -->
+    <main id="adm-main" tabindex="-1">
+      <div id="adm-status" role="status" aria-live="polite"></div>
+      <div id="adm-content"></div>
+      <footer id="adm-footer">
+        <span>数据口径：UTC+8 切日；原始事件保留 90 天，日汇总永久保留。</span>
+        <a href="/privacy">隐私说明</a>
+      </footer>
+    </main>
+  </div>
+
+  <!-- 登录卡片（无 token 或 401 时显示） -->
+  <div id="adm-login-wrap" hidden>
+    <form id="adm-login" aria-label="管理员登录">
+      <h1>后台登录</h1>
+      <p class="adm-login-hint">与阅读器同一账号体系，需管理员权限。</p>
+      <label>邮箱 <input id="adm-email" type="email" required autocomplete="username"></label>
+      <label>密码 <input id="adm-password" type="password" required autocomplete="current-password"></label>
+      <p id="adm-login-error" role="alert" hidden></p>
+      <button type="submit">登录</button>
+    </form>
+  </div>
+</div>
+</body>
+</html>

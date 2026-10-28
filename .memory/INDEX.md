@@ -16,13 +16,16 @@
 - ✅ **SharePoint 视频直嵌交付**（2026-09-07，ADR-009）：`posts/7323.md` 顶部加 16:9 响应式 `embed.aspx?UniqueId=` iframe，`[点击链接]` 外链已删、仅保留 PDF 降级；本地 `post.html?id=7323` 验证播放器加载通过
 - ⏳ **待办**：7323.md 改动未部署（需 `npx wrangler pages deploy`）；books2/index.html 未 commit（工作区另有既有未提交改动：book2/*.html 编辑、courseware 生成文件、scripts/convert_lordship_gospel.py、backups/ 等，用户未要求提交）
 
-- 📝 **阅读器高亮 + 笔记：架构方案已出（2026-10-03，待评审）**：`docs/superpowers/specs/2026-10-03-reader-highlight-annotations-design.md`；ADR-011 Proposed（同域 API 方案 A′）。**前置阻塞**：生产博客无 Functions，`/api/*` 返回 HTML（P-005），课件登录与笔记线上不可用
+- ✅ **阅读器高亮 + 笔记 P0–P5 全部上线并验收**（2026-10-04）：设计 `docs/superpowers/specs/2026-10-03-reader-highlight-annotations-design.md`，ADR-011 已于 2026-10-03 获批（文件内为 Accepted）；代码 `a57a4e1`→`7dd5fc5`，迁移 016 已应用，线上验收矩阵全过（`sessions/2026-10-04_p5-acceptance.md`）。P-005（生产博客无 Functions）已由 `scripts/deploy-blog.sh` 解决，`/api/health` 返回 ok JSON
+- 🔍 **课件系统缺陷分析 + 构架更新**（2026-10-04，只读评审）：P1×4 / P2×9 / P3×6，报告 `sessions/2026-10-04_courseware-defects.md`；`project/architecture.md` 新增「课件系统」一节。要点：未同步草稿会丢、`?book=` DOM XSS、EN 课件管线只在 /tmp、zh 构建路径失效
+- 🔧 **课件系统修复**（2026-10-04）：第0步+第1批已复核并**部署上线**（`56f3fd5`→`478989c2`，线上实测 ✓）；第2批（i18n/指纹/同步）完成、复核通过、待部署——**EN 部署前先远端执行 017 迁移**；待决策：批注 UI 英文化
+- ✅ **站点访问分析系统：P1–P3 已实现**（2026-10-28，ADR-012 Accepted）：第一方 `ev.js` → `/api/ev`、独立 D1 `brianinchrist-analytics`、惰性日汇总、`/admin/` 八页后台、P3 行为事件；vitest 472 全绿。设计/上线清单 `docs/superpowers/specs/2026-10-28-site-analytics-design.md` §15。**待办**：wrangler 登录 → 建库/迁移 → 设置 `ANALYTICS_PII_ADMINS` → 替换隐私页联系邮箱 → WAF 规则 → 提交并部署
 
 ## Memory Map
 | Layer | File | Status | Last Modified |
 |-------|------|--------|---------------|
 | Session | sessions/2026-10-03_reader-annotations-design.md | ✅ Current | 2026-10-03 |
-| Architecture | project/architecture.md | ✅ Current | 2026-08-03 |
+| Architecture | project/architecture.md | ✅ Current（含课件系统一节） | 2026-10-04 |
 | Conventions | project/conventions.md | ✅ Current | 2026-07-23 |
 | Decisions | decisions/_index.md | ✅ 11 entries（011 Proposed） | 2026-10-03 |
 | Tasks | tasks/_in-progress.md | ✅ All Tasks Completed | 2026-07-23 |

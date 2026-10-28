@@ -242,6 +242,9 @@
   };
 
   function warn(e) { try { console.warn('[ReaderAnnotations]', e); } catch (_) { /* ignore */ } }
+  // P3 行为事件：新建高亮/笔记的 id（创建时登记，第一次 PUT 成功后上报并移除；编辑/删除不报）
+  var evNew = {};
+  function evTrack(n, k) { try { if (window.SiteEv && window.SiteEv.track) window.SiteEv.track(n, k); } catch (e) {} }
   function nowISO() { return new Date().toISOString(); }
   function isInt(n) { return typeof n === 'number' && isFinite(n) && Math.floor(n) === n && n >= 0; }
   function auth() { return window.ReaderAuth || null; }
@@ -913,14 +916,17 @@
       if (r.status === 401) return failAuth();
       if (r.status === 429) return failBusy(r.retryAfter);
       if (put && (r.status === 200 || r.status === 201) && r.data.success) {
-        qDone(uid, id, e); markSynced(id, r.data.annotation); return 'ok';
+        qDone(uid, id, e); markSynced(id, r.data.annotation);
+        if (evNew[id]) { delete evNew[id]; evTrack('anno_create', e.book + '/' + e.chapter); }
+        return 'ok';
       }
       if (!put && (r.status === 200 || r.status === 404)) {   // 404 视为已完成（§5.5）
-        qDone(uid, id, e); markSynced(id); return 'ok';
+        qDone(uid, id, e); markSynced(id); delete evNew[id]; return 'ok';
       }
       if (r.status >= 500 || r.status === 409) return failDown();
       // 其余 4xx：客户端侧无法靠重试恢复，出队并按 §5.5 处理本地
       qDone(uid, id, e);
+      delete evNew[id];
       if (!put) return 'ok';
       if (r.status === 403) toast(tr('limit'));
       else if (r.status === 404) toast(tr('cannotSync'));
@@ -1959,6 +1965,7 @@
     var iso = nowISO();
     var a = { id: uuid(), book: S.bookId, chapter: S.chapter.id, color: color, quote: p.r.quote, note: '',
       anchor: p.r.anchor, created_at: iso, updated_at: iso };
+    evNew[a.id] = 1;   // 首次 PUT 成功后报 anno_create（编辑/删除不报）
     if (loggedIn()) {
       S.server.push(a);
       render();

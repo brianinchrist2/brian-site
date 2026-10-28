@@ -21,6 +21,8 @@
     return localStorage.getItem('auth_token');
   }
 
+  function ev(n, k) { try { if (window.SiteEv && window.SiteEv.track) window.SiteEv.track(n, k); } catch (e) {} }
+
   /* ---------- Modal DOM creation (lazy, first-use) ---------- */
 
   function ensureModal() {
@@ -112,6 +114,8 @@
 
   window.switchAuthView = function (view) {
     ensureModal();
+    var modal = document.getElementById('auth-modal');
+    if (modal && modal.style.display === 'flex') ev('auth_open', view === 'signup' ? 'signup' : 'signin');
     var signinWrapper = document.getElementById('signin-form-wrapper');
     var signupWrapper = document.getElementById('signup-form-wrapper');
     var signinErr = document.getElementById('signin-error');
@@ -142,6 +146,7 @@
       currentUser = data.user;
       updateUserUI();
       window.toggleAuthModal(false);
+      ev('signin');
     } catch (err) {
       if (errorDiv) {
         errorDiv.innerText = err.message;
@@ -167,6 +172,7 @@
       if (!response.ok) throw new Error(data.error || 'Registration failed');
       window.switchAuthView('signin');
       document.getElementById('signin-email').value = email;
+      ev('signup');
       alert('注册成功！请登录。');
     } catch (err) {
       if (errorDiv) {
