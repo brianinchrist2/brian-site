@@ -664,6 +664,7 @@ P1 上线后就开始攒数据，后台晚几天做也不会丢历史；所以 P
 1. **邮箱转发**：`privacy@jiadongli.online` 目前没有收信能力（域名 MX 为空）。需在 Cloudflare 控制台 → Email Routing 启用并验证目标邮箱；否则读者无法通过该地址申请删除数据。
 2. **WAF 速率限制**：Cloudflare 控制台 → Security → WAF → Rate limiting rules，新建：路径等于 `/api/ev`，每 IP 10 秒 50 次，动作 Block，持续 10 秒（Free 计划含 1 条）。
 3. **首次登录验证**：用 `brianinchrist2023@proton.me`（admin）打开 `/admin/`，确认 KPI 与实时页有数据；首日数据需等真实访问产生后才有。
-4. 如需给其他账号后台权限：在 D1 `users.roles` 追加 `admin`；如需其查看具名用户数据，把该 users.id 追加到 `ANALYTICS_PII_ADMINS`（逗号分隔）。
+4. **Cloudflare Web Analytics**：当前自动注入仍开启（Token 无 RUM 写权限，无法代关）。隐私页已如实披露；如不需要，可在 Cloudflare 控制台 → Web Analytics 关闭 `jiadongli.online` 与 `organicchurch.dpdns.org` 的自动注入。
+5. 如需给其他账号后台权限：在 D1 `users.roles` 追加 `admin`；如需其查看具名用户数据，把该 users.id 追加到 `ANALYTICS_PII_ADMINS`（逗号分隔）。
 
 
