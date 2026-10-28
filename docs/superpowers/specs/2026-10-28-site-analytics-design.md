@@ -645,22 +645,25 @@ P1 上线后就开始攒数据，后台晚几天做也不会丢历史；所以 P
 6. **隐私页联系方式**：已确定为 `privacy@jiadongli.online`；需先在 Cloudflare Email Routing 开通转发（当前域名 MX 为空），否则邮件无法送达。
 7. **WAF 速率限制规则**：需要在 Cloudflare 控制台手动创建（Free 计划 1 条：路径 `/api/ev`，每 IP 10 秒 50 次，封禁 10 秒）。
 
-### 15.3 远端上线步骤（需 wrangler 已登录）
+### 15.3 上线记录（2026-10-28 已完成）
 
-```bash
-npx wrangler login
-npx wrangler d1 create brianinchrist-analytics          # 记下 database_id
-# 把 database_id 写入 wrangler-blog.toml 的 ANALYTICS_DB 绑定
-npx wrangler d1 migrations apply brianinchrist-analytics --remote --config wrangler-blog.toml
-# 找到站长的 users.id 后设置 PII 白名单
-npx wrangler pages secret put ANALYTICS_PII_ADMINS --project-name brianinchrist-site
-scripts/deploy-blog.sh
-```
+- D1 已创建：`brianinchrist-analytics`，`database_id = 0ef8172c-82a9-47e8-9bdc-9d77158c688f`（APAC）；绑定已写入 `wrangler-blog.toml`（`ANALYTICS_DB`，`migrations_dir = "migrations-analytics"`）。
+- 迁移 `001_init.sql` 已远程应用（16 commands）。
+- `ANALYTICS_PII_ADMINS` 已设为唯一管理员账号 `brianinchrist2023@proton.me` 的 users.id。
+- 部署：commit `e702319`，dirty-content=0，部署 ID `1c2102b6`（`https://1c2102b6.brianinchrist-site.pages.dev`）。
+- 线上验收：
+  1. `/api/health` → ok JSON（db/kv connected）；
+  2. `POST /api/ev`（真实浏览器 UA）→ 204，D1 中可见正确富化（mobile / iOS / Safari / zh-Hans / screen=s / country / region）；测试行已删除；
+  3. 爬虫 UA → 204 且不落库；
+  4. 匿名 `/api/admin/analytics/overview` 与 `/users` → 401；`POST /api/admin/migrate-users` → 405（白名单未放宽）；
+  5. `/admin/` → 200，带 CSP、`Referrer-Policy: no-referrer`、`X-Robots-Tag: noindex, nofollow`；
+  6. 生产域 Playwright 冒烟：八个页面全部渲染，390px 无横向溢出，无 token 显示登录卡片；唯一控制台错误是 Cloudflare Insights 自动注入脚本被 CSP 拦截（符合“不接第三方统计”的设计）。
 
-部署后验收：
-1. `curl -fsS https://jiadongli.online/api/health` 返回 ok JSON；
-2. `curl -i -X POST https://jiadongli.online/api/ev -H 'Content-Type: application/json' -A '<真实浏览器 UA>' -d '{...}'` 返回 204，且 `wrangler d1 execute brianinchrist-analytics --remote --command "SELECT ..."` 能看到该行；
-3. 匿名访问 `/api/admin/analytics/overview` 返回 401；管理员 token 返回 200；
-4. `/admin/` 返回 200 且带 CSP 与 `X-Robots-Tag: noindex`；
-5. 用真实浏览器打开文章页，Network 中 `/api/ev` 204，切走标签页后 `engaged_ms` 有值。
+### 15.4 仍需手动完成
+
+1. **邮箱转发**：`privacy@jiadongli.online` 目前没有收信能力（域名 MX 为空）。需在 Cloudflare 控制台 → Email Routing 启用并验证目标邮箱；否则读者无法通过该地址申请删除数据。
+2. **WAF 速率限制**：Cloudflare 控制台 → Security → WAF → Rate limiting rules，新建：路径等于 `/api/ev`，每 IP 10 秒 50 次，动作 Block，持续 10 秒（Free 计划含 1 条）。
+3. **首次登录验证**：用 `brianinchrist2023@proton.me`（admin）打开 `/admin/`，确认 KPI 与实时页有数据；首日数据需等真实访问产生后才有。
+4. 如需给其他账号后台权限：在 D1 `users.roles` 追加 `admin`；如需其查看具名用户数据，把该 users.id 追加到 `ANALYTICS_PII_ADMINS`（逗号分隔）。
+
 

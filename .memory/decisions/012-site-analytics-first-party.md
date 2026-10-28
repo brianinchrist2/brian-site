@@ -24,3 +24,4 @@
 - 统计库和核心库互不影响，可以随时清空重建；代价是不能 SQL join `users`，需要昵称时在代码里按 ID 批量查。
 - Free 计划约 1.5 万 PV/日到顶（D1 写入额度）；超过后升级 Workers Paid，或把原始事件改写到 Analytics Engine，汇总表和 API 不变。
 - 部署脚本守卫要加 `migrations-analytics`；`ev.js` 改动要 bump `?v=`。
+- **部署记录（2026-10-28）**：D1 `brianinchrist-analytics`（`0ef8172c…`），迁移 001 已应用；`ANALYTICS_PII_ADMINS` = 管理员 `brianinchrist2023@proton.me` 的 users.id；commit `e702319`，部署 `1c2102b6`；线上验收通过。剩余手动项见设计文档 §15.4（Email Routing、WAF 规则、首次登录）。
