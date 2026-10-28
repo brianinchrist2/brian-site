@@ -650,7 +650,7 @@ P1 上线后就开始攒数据，后台晚几天做也不会丢历史；所以 P
 - D1 已创建：`brianinchrist-analytics`，`database_id = 0ef8172c-82a9-47e8-9bdc-9d77158c688f`（APAC）；绑定已写入 `wrangler-blog.toml`（`ANALYTICS_DB`，`migrations_dir = "migrations-analytics"`）。
 - 迁移 `001_init.sql` 已远程应用（16 commands）。
 - `ANALYTICS_PII_ADMINS` 已设为唯一管理员账号 `brianinchrist2023@proton.me` 的 users.id。
-- 部署：commit `e702319`，dirty-content=0，部署 ID `1c2102b6`（`https://1c2102b6.brianinchrist-site.pages.dev`）。
+- 部署：commit `e702319`，dirty-content=0，部署 ID `1c2102b6`；随后隐私文案修复部署 `db230c2b`、`e64ea929`。
 - 线上验收：
   1. `/api/health` → ok JSON（db/kv connected）；
   2. `POST /api/ev`（真实浏览器 UA）→ 204，D1 中可见正确富化（mobile / iOS / Safari / zh-Hans / screen=s / country / region）；测试行已删除；

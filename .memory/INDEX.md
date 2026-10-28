@@ -19,7 +19,7 @@
 - ✅ **阅读器高亮 + 笔记 P0–P5 全部上线并验收**（2026-10-04）：设计 `docs/superpowers/specs/2026-10-03-reader-highlight-annotations-design.md`，ADR-011 已于 2026-10-03 获批（文件内为 Accepted）；代码 `a57a4e1`→`7dd5fc5`，迁移 016 已应用，线上验收矩阵全过（`sessions/2026-10-04_p5-acceptance.md`）。P-005（生产博客无 Functions）已由 `scripts/deploy-blog.sh` 解决，`/api/health` 返回 ok JSON
 - 🔍 **课件系统缺陷分析 + 构架更新**（2026-10-04，只读评审）：P1×4 / P2×9 / P3×6，报告 `sessions/2026-10-04_courseware-defects.md`；`project/architecture.md` 新增「课件系统」一节。要点：未同步草稿会丢、`?book=` DOM XSS、EN 课件管线只在 /tmp、zh 构建路径失效
 - 🔧 **课件系统修复**（2026-10-04）：第0步+第1批已复核并**部署上线**（`56f3fd5`→`478989c2`，线上实测 ✓）；第2批（i18n/指纹/同步）完成、复核通过、待部署——**EN 部署前先远端执行 017 迁移**；待决策：批注 UI 英文化
-- ✅ **站点访问分析系统：P1–P3 已上线**（2026-10-28，ADR-012 Accepted）：第一方 `ev.js` → `/api/ev`、独立 D1 `brianinchrist-analytics`（`0ef8172c…`）、惰性日汇总、`/admin/` 八页后台、P3 行为事件；vitest 472 全绿；commit `e702319`，部署 `1c2102b6`。线上验收通过（ev 204 + 正确富化、匿名 401、CSP/noindex）。**待手动**：Email Routing 开通 `privacy@jiadongli.online`、WAF `/api/ev` 速率规则、用 `brianinchrist2023@proton.me` 首登后台。详见设计文档 §15.4
+- ✅ **站点访问分析系统：P1–P3 已上线**（2026-10-28，ADR-012 Accepted）：第一方 `ev.js` → `/api/ev`、独立 D1 `brianinchrist-analytics`（`0ef8172c…`）、惰性日汇总、`/admin/` 八页后台、P3 行为事件；vitest 472 全绿；commit `e702319`，部署 `e64ea929`。线上验收通过（ev 204 + 正确富化、匿名 401、CSP/noindex）。**待手动**：Email Routing 开通 `privacy@jiadongli.online`、WAF `/api/ev` 速率规则、用 `brianinchrist2023@proton.me` 首登后台。详见设计文档 §15.4
 
 ## Memory Map
 | Layer | File | Status | Last Modified |
