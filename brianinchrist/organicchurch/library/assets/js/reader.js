@@ -706,9 +706,15 @@
     return Math.max(RCOL_MIN, window.innerWidth - lw - DIVIDER_W * 2 - CENTER_MIN);
   }
 
+  // Two breakpoints, two different behaviours:
+  //   ≤1023           both side columns are drawers (phone / portrait iPad)
+  //   1024–1279       left TOC is inline but collapsible, right courseware is a drawer
+  //   ≥1280           both columns inline and collapsible
   var mqNarrow = window.matchMedia('(max-width: 1279px)');
+  var mqDrawer = window.matchMedia('(max-width: 1023px)');
 
   function isNarrow() { return mqNarrow.matches; }
+  function isDrawer() { return mqDrawer.matches; }
 
   function clamp(value, min, max) { return Math.max(min, Math.min(max, value)); }
 
@@ -732,10 +738,14 @@
     }
     var rw = parseInt(read('reader_rcol_w', '360'), 10);
     if (isFinite(rw)) root.style.setProperty('--rdr-rcol-w', clamp(rw, RCOL_MIN, rcolMax()) + 'px');
-    if (!isNarrow()) {
-      document.body.classList.toggle('rdr-lcol-collapsed', read('reader_lcol_collapsed', 'false') === 'true');
-      document.body.classList.toggle('rdr-rcol-collapsed', read('reader_rcol_collapsed', 'false') === 'true');
-    }
+    // Left TOC collapse applies wherever the column is inline (tablet + desktop);
+    // the right column only collapses where it is inline (desktop).
+    var lInline = !isDrawer();
+    var rInline = !isNarrow();
+    document.body.classList.toggle('rdr-lcol-collapsed',
+      lInline && read('reader_lcol_collapsed', 'false') === 'true');
+    document.body.classList.toggle('rdr-rcol-collapsed',
+      rInline && read('reader_rcol_collapsed', 'false') === 'true');
   }
 
   function setColCollapsed(cls, collapsed) {
@@ -752,12 +762,15 @@
     var body = document.body;
     var menu = qs('#rdr-menu');
     var cw = qs('#rdr-courseware');
-    if (isNarrow()) {
+    if (isDrawer()) {
       if (menu) menu.setAttribute('aria-expanded', String(body.classList.contains('rdr-lcol-expanded')));
+    } else if (menu) {
+      menu.setAttribute('aria-expanded', String(!body.classList.contains('rdr-lcol-collapsed')));
+    }
+    if (isNarrow()) {
       if (cw) cw.setAttribute('aria-expanded', String(body.classList.contains('rdr-rcol-expanded')));
-    } else {
-      if (menu) menu.setAttribute('aria-expanded', String(!body.classList.contains('rdr-lcol-collapsed')));
-      if (cw) cw.setAttribute('aria-expanded', String(!body.classList.contains('rdr-rcol-collapsed')));
+    } else if (cw) {
+      cw.setAttribute('aria-expanded', String(!body.classList.contains('rdr-rcol-collapsed')));
     }
   }
 
@@ -791,7 +804,7 @@
   function wireTopbarToggles() {
     var menu = qs('#rdr-menu');
     if (menu) menu.addEventListener('click', function () {
-      if (isNarrow()) {
+      if (isDrawer()) {
         document.body.classList.toggle('rdr-lcol-expanded');
       } else {
         setColCollapsed('rdr-lcol-collapsed', !document.body.classList.contains('rdr-lcol-collapsed'));
@@ -809,18 +822,17 @@
       syncTopbarAria();
       syncScrim();
     });
-    mqNarrow.addEventListener('change', function () {
-      if (isNarrow()) {
-        document.body.classList.remove('rdr-lcol-expanded', 'rdr-rcol-expanded');
-        document.body.classList.remove('rdr-lcol-collapsed', 'rdr-rcol-collapsed');
-      } else {
-        document.body.classList.remove('rdr-lcol-expanded', 'rdr-rcol-expanded');
-        restoreLayoutState();
-      }
+    function onBreakpointChange() {
+      document.body.classList.remove('rdr-lcol-expanded', 'rdr-rcol-expanded');
+      // Rebuild collapse state for the mode we just entered: drawer modes drop
+      // the desktop collapse classes, inline modes restore them from storage.
+      restoreLayoutState();
       syncColAria();
       syncTopbarAria();
       syncScrim();
-    });
+    }
+    mqNarrow.addEventListener('change', onBreakpointChange);
+    mqDrawer.addEventListener('change', onBreakpointChange);
   }
 
   function wireDrawerClose() {

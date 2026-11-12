@@ -1476,13 +1476,16 @@ body.rdr-dragging {
     display: none;
   }
 
-  /* left TOC always visible — hide its toggle and its (unneeded) close button */
-  #rdr-topbar #rdr-menu {
+  /* Left TOC is inline here (not a drawer) but still collapsible: the
+     topbar menu button toggles body.rdr-lcol-collapsed exactly like
+     desktop, so iPad readers can free up the width for the text. */
+  #rdr-sidebar .rdr-drawer-close {
     display: none;
   }
 
-  #rdr-sidebar .rdr-drawer-close {
-    display: none;
+  /* Collapsed TOC must not leave its 1px rule behind on the reading edge */
+  body.rdr-lcol-collapsed .rdr-col-left {
+    border-right-width: 0;
   }
 }
 
