@@ -1184,12 +1184,14 @@ html[data-theme="olive"] .rdr-seg button[data-theme="olive"] {
   background: var(--rdr-surface);
 }
 
-/* Column collapse (desktop) */
+/* Column collapse (desktop + tablet) */
 body.rdr-lcol-collapsed .rdr-col-left,
 body.rdr-rcol-collapsed .rdr-col-right {
   flex-basis: 0 !important;
   width: 0 !important;
   min-width: 0 !important;
+  /* the left column's rule would otherwise keep a 1px spine when collapsed */
+  border-right-width: 0;
   overflow: hidden;
   opacity: 0;
   pointer-events: none;
@@ -1481,11 +1483,6 @@ body.rdr-dragging {
      desktop, so iPad readers can free up the width for the text. */
   #rdr-sidebar .rdr-drawer-close {
     display: none;
-  }
-
-  /* Collapsed TOC must not leave its 1px rule behind on the reading edge */
-  body.rdr-lcol-collapsed .rdr-col-left {
-    border-right-width: 0;
   }
 }
 
