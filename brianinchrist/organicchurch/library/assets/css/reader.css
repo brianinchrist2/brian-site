@@ -747,13 +747,20 @@ html[data-theme="olive"] .rdr-seg button[data-theme="olive"] {
   word-break: break-word;
 }
 
-/* paragraphs — consecutive paragraphs get the classic CJK 2em indent */
+/* paragraphs — every prose paragraph carries the classic CJK 2em indent,
+   including the first one under a heading (p + p alone left those flush) */
 .rdr-chapter-body p {
   margin: 0 0 1.15em;
+  text-indent: 2em;
 }
 
-.rdr-chapter-body p + p {
-  text-indent: 2em;
+/* quoted / listed / tabular text keeps a flush left edge */
+.rdr-chapter-body blockquote p,
+.rdr-chapter-body li p,
+.rdr-chapter-body td p,
+.rdr-chapter-body th p,
+.rdr-chapter-body figure p {
+  text-indent: 0;
 }
 
 .rdr-chapter-body h2 {
@@ -831,10 +838,6 @@ html[data-theme="olive"] .rdr-seg button[data-theme="olive"] {
 
 .rdr-chapter-body blockquote p:last-child {
   margin-bottom: 0;
-}
-
-.rdr-chapter-body blockquote p + p {
-  text-indent: 0;
 }
 
 /* hr — ornamental divider */
