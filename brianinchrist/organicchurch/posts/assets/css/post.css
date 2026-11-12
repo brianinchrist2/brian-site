@@ -449,8 +449,14 @@ html[data-theme="olive"] .pt-seg button[data-theme="olive"] {
   word-break: break-word;
 }
 
-.pt-body p { margin: 0 0 1.15em; }
-.pt-body p + p { text-indent: 2em; }
+.pt-body p { margin: 0 0 1.15em; text-indent: 2em; }
+
+/* quoted / listed / tabular text keeps a flush left edge */
+.pt-body blockquote p,
+.pt-body li p,
+.pt-body td p,
+.pt-body th p,
+.pt-body figure p { text-indent: 0; }
 
 .pt-body h2 {
   position: relative;
