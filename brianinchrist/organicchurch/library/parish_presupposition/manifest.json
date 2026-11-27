@@ -76,6 +76,16 @@
           "file": "manuscript/08_参考文献.md"
         }
       ]
+    },
+    {
+      "part": "附录",
+      "chapters": [
+        {
+          "id": "09",
+          "title": "附录：相关学术论文与学位论文导览",
+          "file": "manuscript/09_附录_相关学术文献导览.md"
+        }
+      ]
     }
   ]
 }

@@ -896,12 +896,12 @@ html[data-theme="olive"] .rdr-seg button[data-theme="olive"] {
   line-height: 1.85;
 }
 
-.rdr-chapter-body ul li {
+.rdr-chapter-body ul > li {
   position: relative;
   padding-left: 1.5em;
 }
 
-.rdr-chapter-body ul li::before {
+.rdr-chapter-body ul > li::before {
   content: "";
   position: absolute;
   left: 0.35em;
@@ -916,13 +916,15 @@ html[data-theme="olive"] .rdr-seg button[data-theme="olive"] {
   counter-reset: rdr-list;
 }
 
-.rdr-chapter-body ol li {
+/* 子选择器，不是后代选择器：ol > li > ul > li（条目下的子要点）不该被编号，
+   否则嵌套在有序列表里的无序子项会显示成 8. 9. 10. 并叠压在文字上。 */
+.rdr-chapter-body ol > li {
   counter-increment: rdr-list;
   position: relative;
   padding-left: 1.7em;
 }
 
-.rdr-chapter-body ol li::before {
+.rdr-chapter-body ol > li::before {
   content: counter(rdr-list) ".";
   position: absolute;
   left: 0;
