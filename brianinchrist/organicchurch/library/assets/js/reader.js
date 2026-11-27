@@ -388,6 +388,7 @@
         (m.subtitle ? '<p class="rdr-cover-subtitle">' + escapeHtml(m.subtitle) + '</p>' : '') +
         (m.desc ? '<p class="rdr-cover-desc">' + escapeHtml(m.desc) + '</p>' : '') +
         (m.stat ? '<p class="rdr-cover-stat">' + escapeHtml(m.stat) + '</p>' : '') +
+        (m.notice ? '<p class="rdr-cover-notice">' + escapeHtml(m.notice) + '</p>' : '') +
         '<a class="rdr-cover-resume"' + resumeAttr + '>' + escapeHtml(t('resume')) + '</a>' + ctaHtml +
         '<nav class="rdr-cover-toc">' + tocHtml + '</nav>' +
       '</div>';
