@@ -78,6 +78,7 @@ html[data-theme="light"] {
   --rdr-topbar-bg:    rgba(250, 246, 236, 0.88);
   --rdr-error-bg:     #FBEAE3;
   --rdr-error-fg:     #8A3517;
+  --rdr-notice:       #8A3517;
 }
 
 html[data-theme="sepia"] {
@@ -106,6 +107,7 @@ html[data-theme="sepia"] {
   --rdr-topbar-bg:    rgba(239, 223, 191, 0.90);
   --rdr-error-bg:     #F0D8C6;
   --rdr-error-fg:     #8A3517;
+  --rdr-notice:       #7C3113;
 }
 
 html[data-theme="dark"] {
@@ -134,6 +136,7 @@ html[data-theme="dark"] {
   --rdr-topbar-bg:    rgba(28, 26, 22, 0.86);
   --rdr-error-bg:     #3A2620;
   --rdr-error-fg:     #E8A98B;
+  --rdr-notice:       #E0885F;
 }
 
 html[data-theme="olive"] {
@@ -162,6 +165,7 @@ html[data-theme="olive"] {
   --rdr-topbar-bg:    rgba(244, 243, 232, 0.90);
   --rdr-error-bg:     #EDE8D6;
   --rdr-error-fg:     #5C4A26;
+  --rdr-notice:       #8A3517;
 }
 
 /* ---------- Measure ---------- */
@@ -618,6 +622,23 @@ html[data-theme="olive"] .rdr-seg button[data-theme="olive"] {
   color: var(--rdr-olive-ink);
 }
 
+/* 封面声明：manifest 的 notice 字段（如 AI 生成说明）。用 --rdr-notice 而非
+   --rdr-accent-ink——后者在 dark 主题是浅色鲑红，达不到"暗红"的要求。 */
+.rdr-cover-notice {
+  max-width: 34em;
+  margin: 1.6em auto 0;
+  padding: 0.85em 1.3em;
+  border: 1px solid var(--rdr-notice);
+  border-radius: var(--rdr-radius-sm);
+  background: var(--rdr-accent-soft);
+  font-family: var(--rdr-font-ui);
+  font-size: 0.92em;
+  font-weight: 600;
+  line-height: 1.85;
+  letter-spacing: 0.02em;
+  color: var(--rdr-notice);
+}
+
 .rdr-cover-resume,
 .rdr-cover-cta {
   display: inline-flex;
@@ -875,12 +896,12 @@ html[data-theme="olive"] .rdr-seg button[data-theme="olive"] {
   line-height: 1.85;
 }
 
-.rdr-chapter-body ul li {
+.rdr-chapter-body ul > li {
   position: relative;
   padding-left: 1.5em;
 }
 
-.rdr-chapter-body ul li::before {
+.rdr-chapter-body ul > li::before {
   content: "";
   position: absolute;
   left: 0.35em;
@@ -895,13 +916,15 @@ html[data-theme="olive"] .rdr-seg button[data-theme="olive"] {
   counter-reset: rdr-list;
 }
 
-.rdr-chapter-body ol li {
+/* 子选择器，不是后代选择器：ol > li > ul > li（条目下的子要点）不该被编号，
+   否则嵌套在有序列表里的无序子项会显示成 8. 9. 10. 并叠压在文字上。 */
+.rdr-chapter-body ol > li {
   counter-increment: rdr-list;
   position: relative;
   padding-left: 1.7em;
 }
 
-.rdr-chapter-body ol li::before {
+.rdr-chapter-body ol > li::before {
   content: counter(rdr-list) ".";
   position: absolute;
   left: 0;

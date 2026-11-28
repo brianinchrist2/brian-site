@@ -70,7 +70,8 @@
   var BOOKS = [
     ['lordship_gospel', '主权福音'],
     ['oikos_church', '家教会'],
-    ['oikos_church_en', '家教会·英文']
+    ['oikos_church_en', '家教会·英文'],
+    ['parish_presupposition', '解绑与重构']
   ];
   var EVENT_NAMES = ['outbound', 'download', 'search', 'auth_open', 'signup', 'signin', 'cw_open', 'cw_save', 'anno_create'];
   var EVENT_LABEL = {

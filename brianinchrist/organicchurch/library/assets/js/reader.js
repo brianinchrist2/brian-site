@@ -29,7 +29,8 @@
     measure: MEASURE_DEFAULT,
     coursewareData: null,  // parsed courseware.json
     coursewareReady: null, // promise resolving when courseware.json is loaded
-    coursewareError: null  // courseware.json 加载失败的错误（面板显示"加载失败 + 重试"）
+    coursewareError: null,  // courseware.json 加载失败的错误（面板显示"加载失败 + 重试"）
+    rcolNoCourseware: false // 本书无 courseware：右栏整列常隐，不受布局开关影响
   };
 
   // P3 行为事件去重：cw_open 同一章只报一次；cw_save 同一页同一题只报一次
@@ -39,7 +40,7 @@
 
   // 书目白名单：?book= 只接受 library/ 下真实存在的书（新增书目时同步这里）。
   // 名单外的值一律不发请求——否则 ?book=https://外站/x 会把外站的 manifest 和 MD 拉进来渲染（P1-3）。
-  var KNOWN_BOOKS = ['oikos_church', 'oikos_church_en', 'lordship_gospel'];
+  var KNOWN_BOOKS = ['oikos_church', 'oikos_church_en', 'lordship_gospel', 'parish_presupposition'];
   function isKnownBook(id) {
     return typeof id === 'string' && /^[a-z0-9_]+$/.test(id) && KNOWN_BOOKS.indexOf(id) !== -1;
   }
@@ -387,6 +388,7 @@
         (m.subtitle ? '<p class="rdr-cover-subtitle">' + escapeHtml(m.subtitle) + '</p>' : '') +
         (m.desc ? '<p class="rdr-cover-desc">' + escapeHtml(m.desc) + '</p>' : '') +
         (m.stat ? '<p class="rdr-cover-stat">' + escapeHtml(m.stat) + '</p>' : '') +
+        (m.notice ? '<p class="rdr-cover-notice">' + escapeHtml(m.notice) + '</p>' : '') +
         '<a class="rdr-cover-resume"' + resumeAttr + '>' + escapeHtml(t('resume')) + '</a>' + ctaHtml +
         '<nav class="rdr-cover-toc">' + tocHtml + '</nav>' +
       '</div>';
@@ -724,7 +726,10 @@
       var rw = parseInt(getComputedStyle(root).getPropertyValue('--rdr-rcol-w'), 10);
       localStorage.setItem('reader_rcol_w', String(isFinite(rw) && rw ? rw : 360));
       localStorage.setItem('reader_lcol_collapsed', String(document.body.classList.contains('rdr-lcol-collapsed')));
-      localStorage.setItem('reader_rcol_collapsed', String(document.body.classList.contains('rdr-rcol-collapsed')));
+      // 无课件的书强制收起右栏，不能把这个状态写回偏好（否则下一本书也会被收起）
+      if (!state.rcolNoCourseware) {
+        localStorage.setItem('reader_rcol_collapsed', String(document.body.classList.contains('rdr-rcol-collapsed')));
+      }
     } catch (e) { /* localStorage unavailable */ }
   }
 
@@ -745,7 +750,7 @@
     document.body.classList.toggle('rdr-lcol-collapsed',
       lInline && read('reader_lcol_collapsed', 'false') === 'true');
     document.body.classList.toggle('rdr-rcol-collapsed',
-      rInline && read('reader_rcol_collapsed', 'false') === 'true');
+      state.rcolNoCourseware || (rInline && read('reader_rcol_collapsed', 'false') === 'true'));
   }
 
   function setColCollapsed(cls, collapsed) {
@@ -1387,6 +1392,9 @@
       if (panel) panel.innerHTML =
         '<div class="rdr-cw-empty"><div class="rdr-cw-empty-title">' + escapeHtml(t('cwEmpty')) + '</div>' +
         '<p>' + escapeHtml(t('cwEmptyBook')) + '</p></div>';
+      // 无课件的书：整列隐藏，别留一块空面板（按钮由 updateCourseware 隐藏）
+      document.body.classList.add('rdr-rcol-collapsed');
+      state.rcolNoCourseware = true;
       return;
     }
     loadCoursewareData();
