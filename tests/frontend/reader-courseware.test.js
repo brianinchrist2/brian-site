@@ -493,3 +493,23 @@ describe('P2-4 题目指纹', () => {
     expect(flagOf(inputs(win)[0]).textContent).toBe('Question updated: this answer was written for an earlier version of the question');
   });
 });
+
+describe('manifest.backTo：目录底部返回链接', () => {
+  it('defaults to the bookshelf when the manifest has no backTo', async () => {
+    const server = makeServer();
+    const win = await openReader(server, 'book=lordship_gospel&ch=00');
+    const link = await waitFor(() => win.document.querySelector('#rdr-toc-bookshelf'));
+    expect(link.getAttribute('href')).toBe('../bookshelf/index.html');
+    expect(link.textContent).toBe('回到书籍总目录');
+  });
+
+  it('points a study material back to its own catalog', async () => {
+    const server = makeServer();
+    const win = await openReader(server, 'book=living_room_christ_body&ch=01');
+    const link = await waitFor(() => {
+      const el = win.document.querySelector('#rdr-toc-bookshelf');
+      return el && el.getAttribute('href') === '../materials/index.html' ? el : null;
+    });
+    expect(link.textContent).toBe('回到学习材料');
+  });
+});

@@ -1,0 +1,94 @@
+{
+  "id": "living_room_christ_body",
+  "title": "客厅里的基督身体",
+  "subtitle": "写给普通信徒的家教会阅读材料与客厅讨论手册",
+  "desc": "六课，每课两半：会前八分钟的个人阅读，和一场可以照着带完的客厅讨论。给正在家里聚会的普通弟兄姊妹。",
+  "lang": "zh-CN",
+  "stat": "全六课 · 阅读材料 + 讨论手册 · 约 2.2 万字",
+  "backTo": {
+    "href": "../materials/index.html",
+    "label": "回到学习材料"
+  },
+  "parts": [
+    {
+      "part": "使用说明",
+      "chapters": [
+        {
+          "id": "usage",
+          "title": "本手册使用说明",
+          "file": "manuscript/00_使用说明.md"
+        }
+      ]
+    },
+    {
+      "part": "第一课",
+      "chapters": [
+        {
+          "id": "01",
+          "title": "第一课：没有教堂，我们还是“正规教会”吗？",
+          "file": "manuscript/01_第一课_没有教堂我们还是正规教会吗.md"
+        }
+      ]
+    },
+    {
+      "part": "第二课",
+      "chapters": [
+        {
+          "id": "02",
+          "title": "第二课：走出“听众席”：从礼拜天观众到活的门徒",
+          "file": "manuscript/02_第二课_走出听众席.md"
+        }
+      ]
+    },
+    {
+      "part": "第三课",
+      "chapters": [
+        {
+          "id": "03",
+          "title": "第三课：回到第一世纪的饭桌：圣经里的教会什么样？",
+          "file": "manuscript/03_第三课_回到第一世纪的饭桌.md"
+        }
+      ]
+    },
+    {
+      "part": "第四课",
+      "chapters": [
+        {
+          "id": "04",
+          "title": "第四课：客厅里的真道与圣餐：没有讲台和按立牧师怎么办？",
+          "file": "manuscript/04_第四课_客厅里的真道与圣餐.md"
+        }
+      ]
+    },
+    {
+      "part": "第五课",
+      "chapters": [
+        {
+          "id": "05",
+          "title": "第五课：不靠章程靠生命：谁来带领？犯错了怎么办？",
+          "file": "manuscript/05_第五课_不靠章程靠生命.md"
+        }
+      ]
+    },
+    {
+      "part": "第六课",
+      "chapters": [
+        {
+          "id": "06",
+          "title": "第六课：当福音遇见“团圆饭”：扎根在华人生活里的家教会",
+          "file": "manuscript/06_第六课_当福音遇见团圆饭.md"
+        }
+      ]
+    },
+    {
+      "part": "结语",
+      "chapters": [
+        {
+          "id": "conclusion",
+          "title": "全书结语",
+          "file": "manuscript/07_全书结语.md"
+        }
+      ]
+    }
+  ]
+}

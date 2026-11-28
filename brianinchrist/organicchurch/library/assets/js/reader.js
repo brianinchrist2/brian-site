@@ -39,7 +39,7 @@
 
   // 书目白名单：?book= 只接受 library/ 下真实存在的书（新增书目时同步这里）。
   // 名单外的值一律不发请求——否则 ?book=https://外站/x 会把外站的 manifest 和 MD 拉进来渲染（P1-3）。
-  var KNOWN_BOOKS = ['oikos_church', 'oikos_church_en', 'lordship_gospel'];
+  var KNOWN_BOOKS = ['oikos_church', 'oikos_church_en', 'lordship_gospel', 'living_room_christ_body'];
   function isKnownBook(id) {
     return typeof id === 'string' && /^[a-z0-9_]+$/.test(id) && KNOWN_BOOKS.indexOf(id) !== -1;
   }
@@ -442,6 +442,15 @@
     }).join('');
     toc.innerHTML = html;
     renderExtras();
+  }
+
+  /* 目录底部的返回链接：默认回书籍总目录；manifest.backTo 可让一本书回到自己的目录页
+     （学习材料挂在 materials/ 下，与 bookshelf 不同源）。href 相对 reader.html 解析。 */
+  function applyBackLink(backTo) {
+    var el = qs('#rdr-toc-bookshelf');
+    if (!el || !backTo || !backTo.href) return;
+    el.setAttribute('href', backTo.href);
+    if (backTo.label) el.textContent = backTo.label;
   }
 
   /* 目录底部的附加资源（讲义、幻灯片等）。数据来自 manifest.json 的 extras：
@@ -1420,6 +1429,7 @@
       state.manifest = manifest;
       state.chapters = flattenChapters(manifest);
       setUiLang(manifest.lang);
+      applyBackLink(manifest.backTo);
       document.title = manifest.title || state.bookId;
       var titleEl = qs('#rdr-title');
       if (titleEl) titleEl.textContent = manifest.title || state.bookId;
