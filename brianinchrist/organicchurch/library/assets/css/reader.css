@@ -1725,6 +1725,30 @@ html[data-theme="olive"] {
   --rdr-hl-purple: rgba(156, 114, 208, 0.30);
 }
 
+/* 线条颜色 token：与底色独立；auto 见下方按底色的组合规则 */
+html[data-theme="light"], html[data-theme="sepia"], html[data-theme="olive"] {
+  --rdr-line-yellow: #C99A1E;
+  --rdr-line-green:  #4A8340;
+  --rdr-line-blue:   #3568AE;
+  --rdr-line-pink:   #BE4C79;
+  --rdr-line-purple: #7A56B0;
+  --rdr-line-red:    #B23A2A;
+  --rdr-line-amber:  #B96F14;
+  --rdr-line-teal:   #2C7472;
+  --rdr-line-ink:    #241B11;
+}
+html[data-theme="dark"] {
+  --rdr-line-yellow: #E5C066;
+  --rdr-line-green:  #8FC282;
+  --rdr-line-blue:   #89B6EE;
+  --rdr-line-pink:   #EE9DBB;
+  --rdr-line-purple: #BFA0EE;
+  --rdr-line-red:    #E88E7D;
+  --rdr-line-amber:  #E0A94E;
+  --rdr-line-teal:   #7FC0BA;
+  --rdr-line-ink:    #EDE4D2;
+}
+
 /* UA 默认 mark{color:black} 在深色主题下不可读，必须继承 */
 mark.rdr-hl {
   color: inherit;
@@ -1756,6 +1780,35 @@ mark.rdr-hl-fuzzy {
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
 }
+/* 线条：线型（下划线 / 双划线 / 曲线 / 虚线），厚度与基线偏移与"仅笔记"一致 */
+mark.rdr-hl[class*="rdr-hl-t-"] {
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  -webkit-text-decoration-skip-ink: none;
+  text-decoration-skip-ink: none;
+}
+mark.rdr-hl-t-solid  { text-decoration-style: solid; }
+mark.rdr-hl-t-double { text-decoration-style: double; }
+mark.rdr-hl-t-wavy   { text-decoration-style: wavy; }
+mark.rdr-hl-t-dashed { text-decoration-style: dashed; }
+/* 线条颜色：auto 跟随该条底色（仅笔记的 none 用主题强调色） */
+mark.rdr-hl-lc-yellow { text-decoration-color: var(--rdr-line-yellow); }
+mark.rdr-hl-lc-green  { text-decoration-color: var(--rdr-line-green); }
+mark.rdr-hl-lc-blue   { text-decoration-color: var(--rdr-line-blue); }
+mark.rdr-hl-lc-pink   { text-decoration-color: var(--rdr-line-pink); }
+mark.rdr-hl-lc-purple { text-decoration-color: var(--rdr-line-purple); }
+mark.rdr-hl-lc-red    { text-decoration-color: var(--rdr-line-red); }
+mark.rdr-hl-lc-amber  { text-decoration-color: var(--rdr-line-amber); }
+mark.rdr-hl-lc-teal   { text-decoration-color: var(--rdr-line-teal); }
+mark.rdr-hl-lc-ink    { text-decoration-color: var(--rdr-line-ink); }
+mark.rdr-hl-lc-auto   { text-decoration-color: var(--rdr-accent); }
+mark.rdr-hl-yellow.rdr-hl-lc-auto { text-decoration-color: var(--rdr-line-yellow); }
+mark.rdr-hl-green.rdr-hl-lc-auto  { text-decoration-color: var(--rdr-line-green); }
+mark.rdr-hl-blue.rdr-hl-lc-auto   { text-decoration-color: var(--rdr-line-blue); }
+mark.rdr-hl-pink.rdr-hl-lc-auto   { text-decoration-color: var(--rdr-line-pink); }
+mark.rdr-hl-purple.rdr-hl-lc-auto { text-decoration-color: var(--rdr-line-purple); }
+
 /* 有笔记：末段后一个小圆点；生成内容不进入文本模型，也不会被复制 */
 mark.rdr-hl-has-note.rdr-hl-tail::after {
   content: "";
@@ -1781,18 +1834,20 @@ mark.rdr-hl-has-note.rdr-hl-tail::after {
   position: fixed;
   z-index: 50;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   padding: 6px 10px;
   background: var(--rdr-surface);
   border: 1px solid var(--rdr-border);
-  border-radius: 999px;
+  border-radius: 16px;
   box-shadow: 0 8px 24px var(--rdr-shadow-deep);
   font-family: var(--rdr-font-ui);
   -webkit-user-select: none;
   user-select: none;
   -webkit-touch-callout: none;
 }
+.rdr-ann-row { display: flex; align-items: center; gap: 8px; }
 .rdr-ann-dot {
   flex: none;
   width: 26px;
@@ -1828,6 +1883,88 @@ mark.rdr-hl-has-note.rdr-hl-tail::after {
   white-space: nowrap;
 }
 .rdr-ann-note:hover { text-decoration: underline; }
+
+/* ---------- 线条控件（工具条第二行 + 笔记浮层）：线型样本 + 线条颜色 ---------- */
+.rdr-ann-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+  padding-top: 5px;
+  border-top: 1px solid var(--rdr-rule);
+}
+.rdr-ann-line-styles { display: flex; justify-content: center; gap: 2px; }
+.rdr-ann-line-colors {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  flex-wrap: wrap;
+}
+.rdr-ann-line {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 26px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  line-height: 1.2;
+  color: var(--rdr-fg);
+}
+.rdr-ann-line-a {
+  padding-bottom: 3px;
+  font-family: var(--rdr-font-latin);
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  -webkit-text-decoration-skip-ink: none;
+  text-decoration-skip-ink: none;
+}
+.rdr-ann-line-off-mark { font-size: 17px; line-height: 1; color: var(--rdr-muted); }
+.rdr-ann-line-solid .rdr-ann-line-a  { text-decoration-style: solid; }
+.rdr-ann-line-double .rdr-ann-line-a { text-decoration-style: double; }
+.rdr-ann-line-wavy .rdr-ann-line-a   { text-decoration-style: wavy; }
+.rdr-ann-line-dashed .rdr-ann-line-a { text-decoration-style: dashed; }
+.rdr-ann-line-solid .rdr-ann-line-a  { text-decoration-color: var(--rdr-line-ink); }
+.rdr-ann-line-double .rdr-ann-line-a { text-decoration-color: var(--rdr-line-ink); }
+.rdr-ann-line-wavy .rdr-ann-line-a   { text-decoration-color: var(--rdr-line-ink); }
+.rdr-ann-line-dashed .rdr-ann-line-a { text-decoration-color: var(--rdr-line-ink); }
+.rdr-ann-line:hover { background: var(--rdr-accent-soft); }
+.rdr-ann-line.is-current { border-color: var(--rdr-accent); color: var(--rdr-accent); }
+
+/* 线条颜色：一根小横条，视觉上就是"画在这段文字下面的那条线" */
+.rdr-ann-lc {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 22px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: var(--rdr-muted);
+}
+.rdr-ann-lc-bar {
+  width: 15px;
+  height: 3px;
+  border-radius: 2px;
+  background: currentColor;
+}
+.rdr-ann-lc:hover { background: var(--rdr-accent-soft); }
+.rdr-ann-lc.is-current { border-color: var(--rdr-accent); color: var(--rdr-accent); }
+.rdr-ann-lc-yellow .rdr-ann-lc-bar { background: #C99A1E; }
+.rdr-ann-lc-green  .rdr-ann-lc-bar { background: #4A8340; }
+.rdr-ann-lc-blue   .rdr-ann-lc-bar { background: #3568AE; }
+.rdr-ann-lc-pink   .rdr-ann-lc-bar { background: #BE4C79; }
+.rdr-ann-lc-purple .rdr-ann-lc-bar { background: #7A56B0; }
+.rdr-ann-lc-red    .rdr-ann-lc-bar { background: #B23A2A; }
+.rdr-ann-lc-amber  .rdr-ann-lc-bar { background: #B96F14; }
+.rdr-ann-lc-teal   .rdr-ann-lc-bar { background: #2C7472; }
+.rdr-ann-lc-ink    .rdr-ann-lc-bar { background: #241B11; }
+.rdr-ann-lc-auto   .rdr-ann-lc-bar {
+  background: linear-gradient(90deg, #F2C94C, #7CC27A, #6AA5E8, #EE8FAE, #AE8FE0);
+}
 
 /* ---------- 提示条（登录引导、保存失败、草稿上传确认） ---------- */
 #rdr-ann-toast {
@@ -2020,6 +2157,28 @@ a.rdr-note-main:hover { background: var(--rdr-accent-soft); }
 .rdr-note-swatch-pink   { background: var(--rdr-hl-pink); }
 .rdr-note-swatch-purple { background: var(--rdr-hl-purple); }
 .rdr-note-swatch-none   { background: transparent; border: 1px dotted var(--rdr-accent); }
+/* 线条：色块右侧并一条线型样本，与正文里的标注一致 */
+/* 线条标记：色块左侧的短横线（宽度计入布局，不靠绝对定位，避免被容器裁切） */
+.rdr-note-swatch-line {
+  flex: none;
+  width: 16px;
+  height: 10px;
+  border-bottom: 2px solid currentColor;
+  color: var(--rdr-accent);
+}
+.rdr-note-swatch-line-solid  { border-bottom-style: solid; }
+.rdr-note-swatch-line-double { border-bottom-style: double; border-bottom-width: 3px; }
+.rdr-note-swatch-line-wavy   { border-bottom-style: wavy; }
+.rdr-note-swatch-line-dashed { border-bottom-style: dashed; }
+.rdr-note-swatch-line.lc-yellow { color: var(--rdr-line-yellow); }
+.rdr-note-swatch-line.lc-green  { color: var(--rdr-line-green); }
+.rdr-note-swatch-line.lc-blue   { color: var(--rdr-line-blue); }
+.rdr-note-swatch-line.lc-pink   { color: var(--rdr-line-pink); }
+.rdr-note-swatch-line.lc-purple { color: var(--rdr-line-purple); }
+.rdr-note-swatch-line.lc-red    { color: var(--rdr-line-red); }
+.rdr-note-swatch-line.lc-amber  { color: var(--rdr-line-amber); }
+.rdr-note-swatch-line.lc-teal   { color: var(--rdr-line-teal); }
+.rdr-note-swatch-line.lc-ink    { color: var(--rdr-line-ink); }
 .rdr-note-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
 .rdr-note-quote, .rdr-note-text {
   display: -webkit-box;

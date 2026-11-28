@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { setupTestDB } from '../helpers/setup-db.js';
 
-const MIGRATIONS = ['001_init.sql', '016-reader-annotations.sql'];
+const MIGRATIONS = ['001_init.sql', '016-reader-annotations.sql', '018-reader-annotation-lines.sql'];
 const ISO_MS = /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{3}Z$/;
 
 const INSERT_USER = "INSERT INTO users (id, email, nickname, password_hash, salt, roles) VALUES ('u1','a@b.c','A','h','s','[\"student\"]')";
@@ -12,7 +12,7 @@ describe('migration 016-reader-annotations.sql', () => {
     const db = await setupTestDB(MIGRATIONS);
     const cols = (await db.prepare('PRAGMA table_info(reader_annotations)').all()).results;
     const names = cols.map(c => c.name);
-    for (const field of ['id','user_id','book_id','chapter_id','color','quote','note','anchor','pos_start','created_at','updated_at','deleted_at']) {
+    for (const field of ['id','user_id','book_id','chapter_id','color','quote','note','anchor','pos_start','style','line_color','created_at','updated_at','deleted_at']) {
       expect(names).toContain(field);
     }
   });
@@ -27,10 +27,12 @@ describe('migration 016-reader-annotations.sql', () => {
     const db = await setupTestDB(MIGRATIONS);
     await db.prepare(INSERT_USER).run();
     await db.prepare(INSERT_ANN).bind('a1', 'u1', 'lg', '11', 'q', '{}').run();
-    const row = await db.prepare("SELECT color, note, pos_start, created_at, updated_at, deleted_at FROM reader_annotations WHERE id='a1'").first();
+    const row = await db.prepare("SELECT color, note, pos_start, style, line_color, created_at, updated_at, deleted_at FROM reader_annotations WHERE id='a1'").first();
     expect(row.created_at).toMatch(ISO_MS);
     expect(row.updated_at).toMatch(ISO_MS);
     expect(row.color).toBe('yellow');
+    expect(row.style).toBe('');
+    expect(row.line_color).toBe('');
     expect(row.note).toBe('');
     expect(row.pos_start).toBe(0);
     expect(row.deleted_at).toBeNull();

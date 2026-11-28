@@ -6,6 +6,9 @@ const ID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{
 const BOOK_RE = /^[a-z0-9_]{1,64}$/;
 const CHAPTER_RE = /^[A-Za-z0-9_-]{1,64}$/;
 const COLORS = new Set(["yellow", "green", "blue", "pink", "purple", "none"]);
+const STYLES = new Set(["", "solid", "double", "wavy", "dashed"]);
+const LINE_COLORS = ["yellow", "green", "blue", "pink", "purple", "red", "amber", "teal", "ink"];
+const LINE_COLOR_OK = new Set(["", ...LINE_COLORS]);
 const MAX_QUOTE = 5000;
 const MAX_NOTE = 20000;
 const MAX_ANCHOR_BYTES = 4096;
@@ -62,10 +65,17 @@ function validateBody(body) {
   const note = body.note === undefined ? "" : body.note;
   if (typeof note !== "string") return { error: "invalid note" };
   if (note.length > MAX_NOTE) return { error: "note too long" };
+  const style = body.style === undefined ? "" : body.style;
+  if (!STYLES.has(style)) return { error: "invalid style" };
+  const lineColor = body.line_color === undefined ? "" : body.line_color;
+  if (!LINE_COLOR_OK.has(lineColor)) return { error: "invalid line color" };
   const anchorError = validateAnchor(body.anchor);
   if (anchorError) return { error: anchorError };
   return {
-    value: { book: body.book, chapter: body.chapter, color: body.color, quote: body.quote, note, anchor: body.anchor },
+    value: {
+      book: body.book, chapter: body.chapter, color: body.color, quote: body.quote, note, anchor: body.anchor,
+      style, line_color: style ? lineColor : "",        // 无线条时颜色不落库，免得留下无效字段
+    },
   };
 }
 
@@ -85,11 +95,12 @@ export async function onRequestPut(context) {
     }
     const v = validateBody(body);
     if (v.error) return jsonError(400, v.error);
-    const { book, chapter, color, quote, note, anchor } = v.value;
+    const { book, chapter, color, quote, note, anchor, style, line_color: lineColor } = v.value;
     const anchorJson = JSON.stringify(anchor);
     const ts = now();
     const annotation = (createdAt) => ({
       id: params.id, book_id: book, chapter_id: chapter, color, quote, note, anchor,
+      style, line_color: lineColor,
       created_at: createdAt, updated_at: ts,
     });
 
@@ -110,9 +121,9 @@ export async function onRequestPut(context) {
         await execute(
           env.DB,
           `INSERT INTO reader_annotations
-             (id, user_id, book_id, chapter_id, color, quote, note, anchor, pos_start, created_at, updated_at)
-           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-          [params.id, sub, book, chapter, color, quote, note, anchorJson, anchor.pos.start, ts, ts]
+             (id, user_id, book_id, chapter_id, color, quote, note, anchor, pos_start, style, line_color, created_at, updated_at)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+          [params.id, sub, book, chapter, color, quote, note, anchorJson, anchor.pos.start, style, lineColor, ts, ts]
         );
       } catch (err) {
         if (/UNIQUE constraint failed/i.test(err.message)) return jsonError(409, "conflict, retry");
@@ -130,9 +141,9 @@ export async function onRequestPut(context) {
     await execute(
       env.DB,
       `UPDATE reader_annotations
-       SET color = ?, quote = ?, note = ?, anchor = ?, pos_start = ?, updated_at = ?
+       SET color = ?, quote = ?, note = ?, anchor = ?, pos_start = ?, style = ?, line_color = ?, updated_at = ?
        WHERE id = ? AND user_id = ? AND deleted_at IS NULL`,
-      [color, quote, note, anchorJson, anchor.pos.start, ts, params.id, sub]
+      [color, quote, note, anchorJson, anchor.pos.start, style, lineColor, ts, params.id, sub]
     );
     return json(200, { success: true, annotation: annotation(existing.created_at) });
   } catch (err) {

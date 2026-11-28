@@ -18,7 +18,7 @@ export async function onRequestGet(context) {
     if (!BOOK_RE.test(book)) return jsonError(400, "invalid book");
     if (chapter !== null && !CHAPTER_RE.test(chapter)) return jsonError(400, "invalid chapter");
 
-    let sql = `SELECT id, book_id, chapter_id, color, quote, note, anchor, created_at, updated_at
+    let sql = `SELECT id, book_id, chapter_id, color, quote, note, anchor, style, line_color, created_at, updated_at
        FROM reader_annotations
        WHERE user_id = ? AND book_id = ?`;
     const binds = [auth.payload.sub, book];

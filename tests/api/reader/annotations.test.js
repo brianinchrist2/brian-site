@@ -6,7 +6,7 @@ import { onRequestGet } from '../../../functions/api/reader/annotations/index.js
 import { onRequestPut, onRequestDelete } from '../../../functions/api/reader/annotations/[id].js';
 
 const SECRET = 'test-secret';
-const MIGRATIONS = ['001_init.sql', '016-reader-annotations.sql'];
+const MIGRATIONS = ['001_init.sql', '016-reader-annotations.sql', '018-reader-annotation-lines.sql'];
 const ID1 = '6f1c2a3b-4d5e-4f60-8a7b-9c0d1e2f3a4b';
 const ID2 = '7a2d3b4c-5e6f-4071-9b8c-0d1e2f3a4b5c';
 const ISO = /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{3}Z$/;
@@ -132,6 +132,20 @@ describe('reader annotations API', () => {
       expect((await res.json()).annotation.note).toBe('');
     });
 
+    it('stores and returns style / line_color; defaults both to empty', async () => {
+      const db = await seed();
+      const plain = await (await doPut(db, ID1, body(), 'u1')).json();
+      expect(plain.annotation).toMatchObject({ style: '', line_color: '' });
+
+      const res = await doPut(db, ID2, body({ style: 'wavy', line_color: 'teal' }), 'u1');
+      expect(res.status).toBe(201);
+      expect((await res.json()).annotation).toMatchObject({ style: 'wavy', line_color: 'teal' });
+
+      const data = await (await doGet(db, 'book=lordship_gospel&chapter=11', 'u1')).json();
+      const row = data.annotations.find(a => a.id === ID2);
+      expect(row).toMatchObject({ style: 'wavy', line_color: 'teal' });
+    });
+
     it('takes user_id from the token, ignoring any user_id in the body', async () => {
       const db = await seed();
       await doPut(db, ID1, body({ user_id: 'u2' }), 'u1');
@@ -254,6 +268,36 @@ describe('reader annotations API', () => {
       const colors = ['yellow', 'green', 'blue', 'pink', 'purple', 'none'];
       for (let i = 0; i < colors.length; i++) {
         expect((await doPut(db, ids[i], body({ color: colors[i] }), 'u1')).status).toBe(201);
+      }
+    });
+
+    it('drops line_color when there is no line style', async () => {
+      const db = await seed();
+      const res = await doPut(db, ID1, body({ style: '', line_color: 'teal' }), 'u1');
+      expect(res.status).toBe(201);
+      expect((await res.json()).annotation).toMatchObject({ style: '', line_color: '' });
+    });
+
+    it('rejects invalid style and line color', async () => {
+      const db = await seed();
+      for (const style of ['bold', 'Wavy', null, 1]) {
+        expect((await doPut(db, ID1, body({ style }), 'u1')).status).toBe(400);
+      }
+      for (const line_color of ['black', 'red ', null, 2]) {
+        expect((await doPut(db, ID1, body({ line_color }), 'u1')).status).toBe(400);
+      }
+    });
+
+    it('accepts every whitelisted style and line color', async () => {
+      const db = await seed();
+      const styles = ['', 'solid', 'double', 'wavy', 'dashed'];
+      const colors = ['', 'yellow', 'green', 'blue', 'pink', 'purple', 'red', 'amber', 'teal', 'ink'];
+      let n = 0;
+      for (const style of styles) {
+        for (const line_color of colors) {
+          const id = '00000000-0000-4000-8000-' + String(++n).padStart(12, '0');
+          expect((await doPut(db, id, body({ style, line_color }), 'u1')).status, style + '/' + line_color).toBe(201);
+        }
       }
     });
 

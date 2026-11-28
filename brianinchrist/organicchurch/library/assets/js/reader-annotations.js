@@ -23,6 +23,16 @@
   var COLOR_LABEL = { zh: { yellow: '黄色', green: '绿色', blue: '蓝色', pink: '粉色', purple: '紫色' },
     en: { yellow: 'Yellow', green: 'Green', blue: 'Blue', pink: 'Pink', purple: 'Purple' } };
   var COLOR_OK = { yellow: 1, green: 1, blue: 1, pink: 1, purple: 1, none: 1 };
+  // 线条（与底色独立）：线型 + 线条颜色；'' 表示无线条 / 自动跟随底色
+  var LINE_STYLES = ['solid', 'double', 'wavy', 'dashed'];
+  var LINE_STYLE_LABEL = { zh: { solid: '下划线', double: '双划线', wavy: '曲线', dashed: '虚线' },
+    en: { solid: 'Underline', double: 'Double', wavy: 'Wavy', dashed: 'Dashed' } };
+  var LINE_COLORS = ['yellow', 'green', 'blue', 'pink', 'purple', 'red', 'amber', 'teal', 'ink'];
+  var LINE_COLOR_LABEL = {
+    zh: { yellow: '黄色', green: '绿色', blue: '蓝色', pink: '粉色', purple: '紫色', red: '红色', amber: '橙黄色', teal: '青色', ink: '墨色' },
+    en: { yellow: 'Yellow', green: 'Green', blue: 'Blue', pink: 'Pink', purple: 'Purple', red: 'Red', amber: 'Amber', teal: 'Teal', ink: 'Ink' }
+  };
+  var LINE_COLOR_OK = { yellow: 1, green: 1, blue: 1, pink: 1, purple: 1, red: 1, amber: 1, teal: 1, ink: 1 };
   var ID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
   var API = '/api/reader/annotations';
   var GUEST_KEY = 'rdr_ann_guest';
@@ -63,6 +73,9 @@
       ignore: '忽略',
       highlight: '高亮',
       highlightSuffix: '高亮',
+      linePrefix: '线条：',
+      lineAuto: '自动',
+      lineOff: '无线条',
       noteBtn: '✎ 笔记',
       addNote: '添加笔记',
       attachHere: '挂到这里',
@@ -144,6 +157,9 @@
       ignore: 'Ignore',
       highlight: 'Highlight',
       highlightSuffix: ' highlight',
+      linePrefix: 'Line: ',
+      lineAuto: 'Auto',
+      lineOff: 'No line',
       noteBtn: '✎ Note',
       addNote: 'Add a note',
       attachHere: 'Attach here',
@@ -215,6 +231,8 @@
     return vars ? s.replace(/\{(\w+)\}/g, function (m, k) { return vars[k] != null ? String(vars[k]) : m; }) : s;
   }
   function colorLabel(c) { var m = COLOR_LABEL[lang] || COLOR_LABEL.zh; return m[c] || COLOR_LABEL.zh[c]; }
+  function lineStyleLabel(st) { var m = LINE_STYLE_LABEL[lang] || LINE_STYLE_LABEL.zh; return m[st] || LINE_STYLE_LABEL.zh[st]; }
+  function lineColorLabel(c) { var m = LINE_COLOR_LABEL[lang] || LINE_COLOR_LABEL.zh; return m[c] || LINE_COLOR_LABEL.zh[c]; }
 
   var S = {
     bookId: null, chapter: null, manifest: null, body: null, onRendered: null,
@@ -553,11 +571,21 @@
   }
 
   function colorOf(a) { return COLOR_OK[a.color] ? a.color : 'yellow'; }
+  function styleOf(a) { return LINE_STYLES.indexOf(a.style) >= 0 ? a.style : ''; }
+  function lineColorOf(a) { return LINE_COLOR_OK[a.line_color] ? a.line_color : ''; }
+  function lineColorName(a) { return lineColorOf(a) || 'auto'; }   // 未指定：跟随底色
+
+  function markClass(a, status) {
+    var st = styleOf(a), lc = lineColorOf(a), cls = 'rdr-hl rdr-hl-' + colorOf(a);
+    if (st) cls += ' rdr-hl-t-' + st + ' rdr-hl-lc-' + (lc || 'auto');
+    if (a.draft || a.unsynced) cls += ' rdr-hl-draft';
+    if (status === 'fuzzy') cls += ' rdr-hl-fuzzy';              // fuzzy：虚线下划线（原文已修订，待确认）
+    return cls;
+  }
 
   function makeMark(a, status) {
     var m = document.createElement('mark');
-    m.className = 'rdr-hl rdr-hl-' + colorOf(a) + ((a.draft || a.unsynced) ? ' rdr-hl-draft' : '') +
-      (status === 'fuzzy' ? ' rdr-hl-fuzzy' : '');         // fuzzy：虚线下划线（原文已修订，待确认）
+    m.className = markClass(a, status);
     m.setAttribute('data-hl-id', a.id);
     return m;
   }
@@ -653,12 +681,13 @@
 
   function marksOf(id) { return S.body ? S.body.querySelectorAll('mark.rdr-hl[data-hl-id="' + id + '"]') : []; }
 
-  function setMarkColor(id, color) {                      // 换色只改 class，不重建 DOM
-    var ms = marksOf(id), cls = 'rdr-hl-' + (COLOR_OK[color] ? color : 'yellow');
+  // 改色 / 改线型 / 改线条颜色：只换 class，不重建 DOM（保留 fuzzy 与 draft 标记）
+  function setMarkStyle(id, a) {
+    var ms = marksOf(id), status = placedStatus(id), cls = markClass(a, status).split(' ');
     for (var i = 0; i < ms.length; i++) {
-      for (var k = 0; k < COLORS.length; k++) ms[i].classList.remove('rdr-hl-' + COLORS[k]);
-      ms[i].classList.remove('rdr-hl-none');
-      ms[i].classList.add(cls);
+      var keep = ms[i].classList.contains('rdr-hl-tail') ? ' rdr-hl-tail' : '';
+      var note = ms[i].classList.contains('rdr-hl-has-note') ? ' rdr-hl-has-note' : '';
+      ms[i].className = cls.join(' ') + keep + note;
     }
   }
   function setMarkDraft(id, draft) {
@@ -686,11 +715,12 @@
   function draftToItem(d) {
     var iso = new Date(d.ts || Date.now()).toISOString();
     return { id: d.id, book: d.book, chapter: d.chapter, color: d.color, quote: d.quote, note: d.note || '',
-      anchor: d.anchor, created_at: iso, updated_at: iso, draft: true };
+      anchor: d.anchor, style: d.style || '', line_color: d.line_color || '', created_at: iso, updated_at: iso, draft: true };
   }
   function saveGuestItem(a) {                             // upsert
     var list = readGuest(), d = { id: a.id, book: a.book, chapter: a.chapter, color: a.color, quote: a.quote,
-      note: a.note || '', anchor: a.anchor, ts: Date.parse(a.created_at) || Date.now() }, found = false;
+      note: a.note || '', anchor: a.anchor, style: a.style || '', line_color: a.line_color || '',
+      ts: Date.parse(a.created_at) || Date.now() }, found = false;
     for (var i = 0; i < list.length; i++) if (list[i].id === a.id) { list[i] = d; found = true; break; }
     if (!found) list.push(d);
     writeGuest(list);
@@ -708,7 +738,8 @@
     var anchor = x.anchor;
     if (typeof anchor === 'string') { try { anchor = JSON.parse(anchor); } catch (e) { anchor = null; } }
     return { id: x.id, book: x.book_id, chapter: x.chapter_id, color: x.color, quote: x.quote, note: x.note || '',
-      anchor: anchor, created_at: x.created_at || '', updated_at: x.updated_at || '' };
+      anchor: anchor, style: x.style || '', line_color: x.line_color || '',
+      created_at: x.created_at || '', updated_at: x.updated_at || '' };
   }
 
   /* 用户 id：JWT payload.sub（signin.js 签发）。同步解码，所以离线时也能给队列分区；
@@ -783,7 +814,8 @@
     var uid = uidNow();
     if (!uid) return false;
     return qSet(uid, a.id, { op: 'put', book: a.book, chapter: a.chapter, ts: tick(), created: a.created_at,
-      body: { book: a.book, chapter: a.chapter, color: a.color, quote: a.quote, note: a.note || '', anchor: a.anchor } });
+      body: { book: a.book, chapter: a.chapter, color: a.color, quote: a.quote, note: a.note || '', anchor: a.anchor,
+        style: a.style || '', line_color: a.line_color || '' } });
   }
 
   // 渲染合并（§6.9）：服务端列表 + 范围内的队列项（put 覆盖或插入，delete 移除）；撤销窗口内已删除的不再放回
@@ -803,6 +835,7 @@
       var b = e.body, cur = byId[id], iso = new Date(e.ts).toISOString();
       if (!cur) { cur = byId[id] = { id: id, book: e.book, chapter: e.chapter, created_at: e.created || iso }; out.push(cur); }
       cur.color = b.color; cur.quote = b.quote; cur.note = b.note || ''; cur.anchor = b.anchor;
+      cur.style = b.style || ''; cur.line_color = b.line_color || '';
       cur.updated_at = iso; cur.unsynced = true;
     });
     return out;
@@ -1225,6 +1258,43 @@
     S.toastTimer = setTimeout(hideToast, ms || (actions && actions.length ? 15000 : 4500));
   }
 
+  // 线型样本按钮：一个字母 + 该线型，直观显示"下划线/双划线/曲线/虚线"
+  function lineBtn(style) {
+    var b = btn('rdr-ann-line rdr-ann-line-' + style, '', tr('linePrefix') + lineStyleLabel(style));
+    b.setAttribute('data-style', style);
+    b.title = lineStyleLabel(style);
+    b.appendChild(mk('span', 'rdr-ann-line-a', 'A'));
+    return b;
+  }
+  // 无线条：清除线条（回到纯底色）；点了之后再点线型即可重新加上
+  function lineOffBtn() {
+    var b = btn('rdr-ann-line rdr-ann-line-off', '', tr('lineOff'));
+    b.setAttribute('data-style', '');
+    b.title = tr('lineOff');
+    b.appendChild(mk('span', 'rdr-ann-line-off-mark', '⌫'));
+    return b;
+  }
+  function lineColorBtn(c) {
+    var b = btn('rdr-ann-lc rdr-ann-lc-' + c, '', c === 'auto' ? tr('lineAuto') : lineColorLabel(c));
+    b.setAttribute('data-line', c);
+    b.title = c === 'auto' ? tr('lineAuto') : lineColorLabel(c);
+    b.appendChild(mk('span', 'rdr-ann-lc-bar', ''));
+    return b;
+  }
+  // 线条控件组：线型 4 个 + 分隔 + 线条颜色（自动 / 九色）。工具条与笔记浮层共用
+  function appendLineControls(parent) {
+    var wrap = mk('div', 'rdr-ann-lines');
+    var styles = mk('div', 'rdr-ann-line-styles');
+    styles.appendChild(lineOffBtn());
+    LINE_STYLES.forEach(function (st) { styles.appendChild(lineBtn(st)); });
+    wrap.appendChild(styles);
+    var cols = mk('div', 'rdr-ann-line-colors');
+    ['auto'].concat(LINE_COLORS).forEach(function (c) { cols.appendChild(lineColorBtn(c)); });
+    wrap.appendChild(cols);
+    parent.appendChild(wrap);
+    return wrap;
+  }
+
   function ensureToolbar() {
     if (S.toolbar) return S.toolbar;
     var t = document.createElement('div');
@@ -1232,23 +1302,26 @@
     t.setAttribute('role', 'toolbar');
     t.setAttribute('aria-label', tr('highlight'));
     t.hidden = true;
+    var row = mk('div', 'rdr-ann-row');
     COLORS.forEach(function (c) {
       var b = btn('rdr-ann-dot rdr-ann-dot-' + c, '', colorLabel(c) + tr('highlightSuffix'));
       b.setAttribute('data-color', c);
       b.title = colorLabel(c);
-      t.appendChild(b);
+      row.appendChild(b);
     });
     var note = btn('rdr-ann-note', tr('noteBtn'), tr('addNote'));     // 以 color:'none' 创建并打开笔记浮层；选区即已有高亮时直接打开它
     note.setAttribute('data-act', 'note');
-    t.appendChild(note);
+    row.appendChild(note);
     var loc = btn('rdr-ann-loc', tr('attachHere'), tr('attachAria'));   // 仅"重新定位"模式显示（§3.7）
     loc.setAttribute('data-act', 'relocate');
     loc.hidden = true;
-    t.appendChild(loc);
+    row.appendChild(loc);
     var del = btn('rdr-ann-del', tr('delete'));
     del.setAttribute('data-act', 'delete');
     del.hidden = true;
-    t.appendChild(del);
+    row.appendChild(del);
+    t.appendChild(row);
+    appendLineControls(t);
     // 不吞选区：按下时阻止默认行为（否则点击会先清掉选区），动作在 click 里执行
     t.addEventListener('pointerdown', function (e) { e.preventDefault(); });
     t.addEventListener('mousedown', function (e) { e.preventDefault(); });
@@ -1295,13 +1368,28 @@
   }
 
   function showToolbar(range, existing) {
-    var t = ensureToolbar(), reloc = !!S.reloc;
+    var t = ensureToolbar(), reloc = !!S.reloc, a = existing ? existing.a : null;
     var dots = t.querySelectorAll('.rdr-ann-dot');
     for (var i = 0; i < dots.length; i++) {
-      var cur = !reloc && !!existing && dots[i].getAttribute('data-color') === existing.a.color;
+      var cur = !reloc && !!a && dots[i].getAttribute('data-color') === a.color;
       dots[i].classList.toggle('is-current', cur);
       dots[i].setAttribute('aria-pressed', cur ? 'true' : 'false');
       dots[i].hidden = reloc;
+    }
+    var lines = t.querySelector('.rdr-ann-lines');
+    if (lines) lines.hidden = reloc;                       // 重新定位时不改样式，只挂位置
+    var curStyle = a ? styleOf(a) : '', curColor = a ? lineColorName(a) : 'auto';
+    var sb = t.querySelectorAll('.rdr-ann-line');
+    for (i = 0; i < sb.length; i++) {
+      var on = sb[i].getAttribute('data-style') === curStyle;
+      sb[i].classList.toggle('is-current', on && !reloc);
+      sb[i].setAttribute('aria-pressed', on && !reloc ? 'true' : 'false');
+    }
+    var cb = t.querySelectorAll('.rdr-ann-lc');
+    for (i = 0; i < cb.length; i++) {
+      var oc = cb[i].getAttribute('data-line') === curColor;
+      cb[i].classList.toggle('is-current', oc && !reloc);
+      cb[i].setAttribute('aria-pressed', oc && !reloc ? 'true' : 'false');
     }
     t.querySelector('.rdr-ann-note').hidden = reloc;
     t.querySelector('.rdr-ann-del').hidden = reloc || !existing;
@@ -1456,6 +1544,7 @@
     var del = btn('rdr-pop-del', tr('delete'), tr('deleteAria'));
     del.setAttribute('data-act', 'delete');
     head.appendChild(del);
+    var lines = appendLineControls(mk('div'));
     var ta = mk('textarea', 'rdr-pop-note');
     ta.placeholder = tr('notePlaceholder');
     ta.maxLength = 20000;                                  // 与后端 MAX_NOTE 一致
@@ -1472,13 +1561,26 @@
     var sync = mk('span', 'rdr-pop-sync');
     sync.setAttribute('role', 'status');
     foot.appendChild(sync);
-    [head, ta, quote, loc, guest, foot].forEach(function (n) { p.appendChild(n); });
+    [head, lines, ta, quote, loc, guest, foot].forEach(function (n) { p.appendChild(n); });
     head.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('button') : null;
       if (!b || !S.popId) return;
       var color = b.getAttribute('data-color');
       if (color) { var a = getItem(S.popId); if (a) recolor(a, color); }
       else if (b.getAttribute('data-act') === 'delete') { var d = getItem(S.popId); if (d) removeItems([d]); }
+    });
+    lines.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('button') : null;
+      if (!b || !S.popId) return;
+      var a = getItem(S.popId);
+      if (!a) return;
+      if (b.hasAttribute('data-style')) {
+        var st = b.getAttribute('data-style');
+        setLine(a, st, st && !lineColorOf(a) ? 'ink' : null);   // 加上线条但还没选颜色：给一个默认墨色
+      } else if (b.hasAttribute('data-line')) {
+        var lc = b.getAttribute('data-line');
+        setLine(a, styleOf(a) || 'solid', lc === 'auto' ? '' : lc);   // 尚未有线型：给一个默认下划线
+      }
     });
     guest.addEventListener('click', function () { openLogin(); });
     ta.addEventListener('input', onPopInput);
@@ -1491,11 +1593,23 @@
   function updatePopHead() {
     var a = S.popId ? getItem(S.popId) : null;
     if (!a || !S.pop) return;
-    var bs = S.pop.querySelectorAll('.rdr-pop-head button[data-color]');
-    for (var i = 0; i < bs.length; i++) {
+    var bs = S.pop.querySelectorAll('.rdr-pop-head button[data-color]'), i;
+    for (i = 0; i < bs.length; i++) {
       var cur = bs[i].getAttribute('data-color') === colorOf(a);
       bs[i].classList.toggle('is-current', cur);
       bs[i].setAttribute('aria-pressed', cur ? 'true' : 'false');
+    }
+    var sb = S.pop.querySelectorAll('.rdr-ann-lines .rdr-ann-line'), st = styleOf(a);
+    for (i = 0; i < sb.length; i++) {
+      var on = sb[i].getAttribute('data-style') === st;
+      sb[i].classList.toggle('is-current', on);
+      sb[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    var cb = S.pop.querySelectorAll('.rdr-ann-lines .rdr-ann-lc'), lc = lineColorName(a);
+    for (i = 0; i < cb.length; i++) {
+      var oc = cb[i].getAttribute('data-line') === lc;
+      cb[i].classList.toggle('is-current', oc);
+      cb[i].setAttribute('aria-pressed', oc ? 'true' : 'false');
     }
   }
   function updatePopLoc(a) {                               // 所在小节；原文已修订（fuzzy）时改为提示去面板确认
@@ -1718,6 +1832,12 @@
     li.setAttribute('data-id', a.id);
     var main = o.orphan ? mk('div', 'rdr-note-main') : mk('a', 'rdr-note-main');
     if (!o.orphan) { main.href = hlUrl(a); main.setAttribute('data-id', a.id); }
+    var st = styleOf(a), lc = lineColorOf(a);
+    if (st) {                                             // 有线型：色块左侧并一条同款短横线
+      var lm = mk('span', 'rdr-note-swatch-line rdr-note-swatch-line-' + st + ' lc-' + (lc || 'auto'));
+      lm.setAttribute('aria-hidden', 'true');
+      main.appendChild(lm);
+    }
     var sw = mk('span', 'rdr-note-swatch rdr-note-swatch-' + colorOf(a));
     sw.setAttribute('aria-hidden', 'true');
     main.appendChild(sw);
@@ -1958,13 +2078,17 @@
     else if (act === 'note') commitNote();
     else if (act === 'delete') removeExisting();
     else if (act === 'relocate') commitRelocate();
+    else if (b.hasAttribute('data-style')) commitLine({ style: b.getAttribute('data-style') });
+    else if (b.hasAttribute('data-line')) commitLine({ line: b.getAttribute('data-line') });
   }
 
   // 新建一条：登录态乐观渲染并入队；访客存草稿 → 虚线渲染 → 登录引导（§6.8）
-  function createItem(p, color) {
+  // o.style / o.line_color：在工具条上预选线型线条时随创建一并写入（不传则为空）
+  function createItem(p, color, o) {
+    o = o || {};
     var iso = nowISO();
     var a = { id: uuid(), book: S.bookId, chapter: S.chapter.id, color: color, quote: p.r.quote, note: '',
-      anchor: p.r.anchor, created_at: iso, updated_at: iso };
+      anchor: p.r.anchor, style: o.style || '', line_color: o.line_color || '', created_at: iso, updated_at: iso };
     evNew[a.id] = 1;   // 首次 PUT 成功后报 anno_create（编辑/删除不报）
     if (loggedIn()) {
       S.server.push(a);
@@ -1989,6 +2113,26 @@
     createItem(p, color);
   }
 
+  /* 线条：选区已是现有标注则就地改样式，否则沿用正文默认底色新建一条。
+     线型为 '' 时清除线条（回到纯底色）；线条颜色 'auto' = 跟随底色。 */
+  function commitLine(o) {
+    var p = S.pending;
+    S.pending = null;
+    clearSelection();
+    hideToolbar();
+    if (!p) return;
+    var style = o.style !== undefined ? o.style : null, color = o.line !== undefined ? (o.line === 'auto' ? '' : o.line) : null;
+    if (p.existing) {
+      var a = p.existing.a, cur = styleOf(a);
+      if (style !== null && cur === style && (color === null || lineColorOf(a) === color)) return;
+      if (style === null && !cur) style = 'solid';         // 只点颜色：先给一个线型，否则颜色无处可现
+      setLine(a, style, color);
+      return;
+    }
+    if (style === null) style = 'solid';                  // 只点颜色：给一个默认线型，否则线条无处可现
+    createItem(p, 'yellow', { style: style, line_color: color || '' });
+  }
+
   // "✎ 笔记"：以 color:'none' 创建并打开浮层；选区已是现有高亮则直接打开它
   function commitNote() {
     var p = S.pending;
@@ -2010,8 +2154,18 @@
     if (a.color === color) return;
     a.color = color;
     a.updated_at = nowISO();
-    setMarkColor(a.id, color);
+    setMarkStyle(a.id, a);
     persist(a, 0);                                         // 草稿保留 note 只改色；登录态入队
+    updatePopHead();
+  }
+
+  // 改线型 / 线条颜色（null = 不改）。空线型 = 去掉线条
+  function setLine(a, style, color) {
+    if (style !== null) a.style = style;
+    if (color !== null) a.line_color = color;
+    a.updated_at = nowISO();
+    setMarkStyle(a.id, a);
+    persist(a, 0);
     updatePopHead();
   }
 
