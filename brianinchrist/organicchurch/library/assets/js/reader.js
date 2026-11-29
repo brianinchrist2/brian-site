@@ -1390,6 +1390,15 @@
     }
   }
 
+  /* 整本书都没有互动课件时（如学习材料），收起右栏与分隔条：
+     否则会留下一条 360px 宽的空面板，占着正文的版面。若读者自己把右栏展开过，
+     回到有课件的书时仍按 rdr-rcol-expanded 显示。 */
+  function applyRightColumn(manifest) {
+    var hasCw = !!(manifest && manifest.courseware);
+    document.body.classList.toggle('rdr-no-cw', !hasCw);
+    if (!hasCw) document.body.classList.add('rdr-rcol-collapsed');
+  }
+
   function initCoursewarePanel() {
     var panel = qs('#rdr-cw-content');
     if (!state.manifest || !state.manifest.courseware) {
@@ -1430,6 +1439,7 @@
       state.chapters = flattenChapters(manifest);
       setUiLang(manifest.lang);
       applyBackLink(manifest.backTo);
+      applyRightColumn(manifest);
       document.title = manifest.title || state.bookId;
       var titleEl = qs('#rdr-title');
       if (titleEl) titleEl.textContent = manifest.title || state.bookId;

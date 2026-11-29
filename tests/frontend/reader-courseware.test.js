@@ -513,3 +513,20 @@ describe('manifest.backTo：目录底部返回链接', () => {
     expect(link.textContent).toBe('回到学习材料');
   });
 });
+
+describe('无互动课件书目：右栏收起', () => {
+  it('collapses the courseware column for a book without courseware', async () => {
+    const server = makeServer();
+    const win = await openReader(server, 'book=living_room_christ_body&ch=01');
+    await waitFor(() => win.document.body.classList.contains('rdr-no-cw'));
+    expect(win.document.body.classList.contains('rdr-rcol-collapsed')).toBe(true);
+  });
+
+  it('leaves the courseware column alone for a book that has courseware', async () => {
+    const server = makeServer();
+    const win = await openChapter01(server, { auth_token: jwt('u1') });
+    await waitFor(() => win.document.querySelector('#rdr-cw-content .rdr-cw-section-title'));
+    expect(win.document.body.classList.contains('rdr-no-cw')).toBe(false);
+    expect(win.document.body.classList.contains('rdr-rcol-collapsed')).toBe(false);
+  });
+});

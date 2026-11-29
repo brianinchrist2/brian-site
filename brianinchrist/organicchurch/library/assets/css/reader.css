@@ -2117,3 +2117,9 @@ a.rdr-note-main:hover { background: var(--rdr-accent-soft); }
   }
   mark.rdr-hl-draft { outline: none; }
 }
+
+/* 整本书没有互动课件时（body.rdr-no-cw）：把课件列与分隔条从布局里去掉，正文吃满宽度 */
+body.rdr-no-cw #rdr-courseware-panel,
+body.rdr-no-cw #rdr-divider-cr {
+  display: none !important;
+}
