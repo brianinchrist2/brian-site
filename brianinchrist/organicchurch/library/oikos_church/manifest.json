@@ -5,6 +5,13 @@
   "desc": "回到教会原本是什么——在脚手架搭起来之前。从圣经重新发现教会作为家的本体论：Oikos · Koinonia · Oikonomia。",
   "lang": "zh-CN",
   "stat": "全书 18 章 · 六部 · 约 20 万字",
+  "related": [
+    {
+      "href": "reader.html?book=living_room_christ_body",
+      "label": "《客厅里的基督身体》",
+      "note": "本书的实操版：六课阅读材料 + 客厅讨论手册，把同样的道理讲到普通弟兄姊妹能懂、能带。"
+    }
+  ],
   "extras": [
     {
       "title": "讲义 · 四讲讲座",

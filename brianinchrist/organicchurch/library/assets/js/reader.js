@@ -40,7 +40,8 @@
 
   // 书目白名单：?book= 只接受 library/ 下真实存在的书（新增书目时同步这里）。
   // 名单外的值一律不发请求——否则 ?book=https://外站/x 会把外站的 manifest 和 MD 拉进来渲染（P1-3）。
-  var KNOWN_BOOKS = ['oikos_church', 'oikos_church_en', 'lordship_gospel', 'parish_presupposition'];
+  var KNOWN_BOOKS = ['oikos_church', 'oikos_church_en', 'lordship_gospel',
+    'parish_presupposition', 'living_room_christ_body'];
   function isKnownBook(id) {
     return typeof id === 'string' && /^[a-z0-9_]+$/.test(id) && KNOWN_BOOKS.indexOf(id) !== -1;
   }
@@ -74,6 +75,7 @@
       themeOlive: '青橄榄',
       closeToc: '关闭目录',
       bookshelf: '回到书籍总目录',
+      related: '延伸阅读',
       backTop: '回到顶部',
       divider: '调整正文与课件的分隔',
       closeCourseware: '关闭课件',
@@ -141,6 +143,7 @@
       themeOlive: 'Olive',
       closeToc: 'Close contents',
       bookshelf: 'Back to all books',
+      related: 'Further Reading',
       backTop: 'Back to top',
       divider: 'Resize text and courseware panes',
       closeCourseware: 'Close courseware',
@@ -370,6 +373,25 @@
     return manifest;
   }
 
+  /* 延伸阅读（manifest.related）：把这本书与同一主题的另一份内容连起来。
+     related: [{ href, label, note? }]，缺省则整块不渲染。href 相对 reader.html 解析，
+     指向另一本书时用 reader.html?book=<id>。 */
+  function renderRelated() {
+    var m = state.manifest;
+    var items = m && Array.isArray(m.related) ? m.related.filter(function (r) { return r && r.href; }) : [];
+    if (!items.length) return '';
+    var links = items.map(function (r) {
+      return '<a class="rdr-related-item" href="' + escapeHtml(r.href) + '">' +
+        '<span class="rdr-related-label">' + escapeHtml(r.label || r.href) + '</span>' +
+        (r.note ? '<span class="rdr-related-note">' + escapeHtml(r.note) + '</span>' : '') +
+        '</a>';
+    }).join('');
+    return '<nav class="rdr-related">' +
+      '<div class="rdr-related-title">' + escapeHtml(t('related')) + '</div>' +
+      links +
+      '</nav>';
+  }
+
   function renderCover() {
     var m = state.manifest;
     var lastUrl = localStorage.getItem('reader_last_page');
@@ -390,6 +412,7 @@
         (m.stat ? '<p class="rdr-cover-stat">' + escapeHtml(m.stat) + '</p>' : '') +
         (m.notice ? '<p class="rdr-cover-notice">' + escapeHtml(m.notice) + '</p>' : '') +
         '<a class="rdr-cover-resume"' + resumeAttr + '>' + escapeHtml(t('resume')) + '</a>' + ctaHtml +
+        renderRelated() +
         '<nav class="rdr-cover-toc">' + tocHtml + '</nav>' +
       '</div>';
     document.title = m.title || state.bookId || '';
@@ -444,6 +467,15 @@
     }).join('');
     toc.innerHTML = html;
     renderExtras();
+  }
+
+  /* 目录底部的返回链接：默认回书籍总目录；manifest.backTo 可让一本书回到自己的目录页
+     （学习材料挂在 materials/ 下，与 bookshelf 不同源）。href 相对 reader.html 解析。 */
+  function applyBackLink(backTo) {
+    var el = qs('#rdr-toc-bookshelf');
+    if (!el || !backTo || !backTo.href) return;
+    el.setAttribute('href', backTo.href);
+    if (backTo.label) el.textContent = backTo.label;
   }
 
   /* 目录底部的附加资源（讲义、幻灯片等）。数据来自 manifest.json 的 extras：
@@ -1386,6 +1418,15 @@
     }
   }
 
+  /* 整本书都没有互动课件时（如学习材料），收起右栏与分隔条：
+     否则会留下一条 360px 宽的空面板，占着正文的版面。若读者自己把右栏展开过，
+     回到有课件的书时仍按 rdr-rcol-expanded 显示。 */
+  function applyRightColumn(manifest) {
+    var hasCw = !!(manifest && manifest.courseware);
+    document.body.classList.toggle('rdr-no-cw', !hasCw);
+    if (!hasCw) document.body.classList.add('rdr-rcol-collapsed');
+  }
+
   function initCoursewarePanel() {
     var panel = qs('#rdr-cw-content');
     if (!state.manifest || !state.manifest.courseware) {
@@ -1428,6 +1469,8 @@
       state.manifest = manifest;
       state.chapters = flattenChapters(manifest);
       setUiLang(manifest.lang);
+      applyBackLink(manifest.backTo);
+      applyRightColumn(manifest);
       document.title = manifest.title || state.bookId;
       var titleEl = qs('#rdr-title');
       if (titleEl) titleEl.textContent = manifest.title || state.bookId;

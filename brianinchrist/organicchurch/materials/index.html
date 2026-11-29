@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学习材料 — 有机教会</title>
+  <meta name="description" content="可以照着带的学习材料 — 阅读与讨论手册、查经材料，供客厅聚会与小组使用。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:#FAF6EC;--bg-grain:#F3ECDB;--surface:#F4EEDF;--surface-2:#EFE7D4;
+      --text:#241B11;--muted:#6A5C49;--faint:#94866F;
+      --accent:#8A3517;--accent-ink:#732A11;--accent2:#4A6741;
+      --border:#E2D8C3;--rule:#D9CDB4;--quote-bg:#F1E8D3;
+      --mark:rgba(138,53,23,0.10);--shadow:rgba(48,33,16,0.13);
+      --shadow-card:rgba(48,33,16,0.10);--shadow-deep:rgba(48,33,16,0.22);
+      --font-body:'Noto Serif SC','Songti SC','Source Han Serif SC',Georgia,serif;
+      --font-ui:'Noto Sans SC','PingFang SC',system-ui,sans-serif;
+      --font-latin:'EB Garamond','Noto Serif SC',Georgia,serif;
+      --space-xs:8px;--space-sm:14px;--space-md:22px;--space-lg:36px;
+      --space-xl:60px;--space-xxl:96px;
+      --measure:720px;--content-max:1180px;--nav-h:64px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:var(--font-body);background:var(--bg);color:var(--text);
+      line-height:1.85;font-size:17px;-webkit-font-smoothing:antialiased;
+      text-rendering:optimizeLegibility;
+      background-image:radial-gradient(circle at 18% 12%,var(--bg-grain) 0,transparent 42%),radial-gradient(circle at 82% 78%,var(--bg-grain) 0,transparent 46%);
+      background-attachment:fixed}
+    ::selection{background:var(--mark);color:var(--accent-ink)}
+    a{color:inherit;text-decoration:none}
+    ul{list-style:none}
+    :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+    .container{max-width:var(--content-max);margin:0 auto;padding:0 var(--space-lg);width:100%}
+
+    .ornament{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--rule);margin:var(--space-lg) 0}
+    .ornament::before,.ornament::after{content:"";height:1px;flex:1;max-width:120px;background:linear-gradient(90deg,transparent,var(--rule))}
+    .ornament::after{background:linear-gradient(90deg,var(--rule),transparent)}
+    .ornament-mark{font-family:var(--font-latin);color:var(--accent);font-size:18px;letter-spacing:0.3em}
+
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity 0.7s ease,transform 0.7s ease}
+    .reveal.in{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+    .top-nav{position:sticky;top:0;z-index:100;height:var(--nav-h);
+      background:color-mix(in srgb,var(--bg) 88%,transparent);
+      backdrop-filter:blur(10px) saturate(1.1);border-bottom:1px solid var(--border);
+      display:flex;align-items:center}
+    .nav-inner{width:100%;display:flex;justify-content:space-between;align-items:center;gap:var(--space-md)}
+    .brand{display:flex;align-items:center;gap:12px;font-family:var(--font-body);font-size:19px;font-weight:600;color:var(--text);letter-spacing:0.04em}
+    .brand-mark{width:30px;height:30px;border:1.5px solid var(--accent);border-radius:50%;display:grid;place-items:center;font-family:var(--font-latin);font-size:15px;font-weight:600;color:var(--accent);background:var(--surface)}
+    .brand small{display:block;font-family:var(--font-latin);font-size:11px;font-weight:400;font-style:italic;color:var(--faint);letter-spacing:0.08em;margin-top:-2px}
+    .nav-links{display:flex;gap:var(--space-lg);align-items:center}
+    .nav-link{font-family:var(--font-ui);font-size:14px;color:var(--muted);transition:color 0.2s;position:relative}
+    .nav-link:hover{color:var(--accent)}
+    .nav-link::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--accent);transition:width 0.25s ease}
+    .nav-link:hover::after{width:100%}
+    .nav-link.current{color:var(--text);font-weight:600}
+    .nav-link.current::after{width:100%;background:var(--accent)}
+    .mobile-menu-btn{display:none;background:transparent;border:1px solid var(--border);border-radius:8px;padding:6px;cursor:pointer;color:var(--text)}
+    .mobile-menu-btn:hover{background:var(--surface)}
+
+    .page-hero{padding:var(--space-xxl) 0 var(--space-xl)}
+    .section-label{font-family:var(--font-latin);font-size:12px;font-style:italic;color:var(--accent);letter-spacing:0.22em;text-transform:uppercase;margin-bottom:var(--space-sm);display:flex;align-items:center;gap:12px}
+    .section-label::before{content:"";width:28px;height:1px;background:var(--accent)}
+    .page-hero h1{font-family:var(--font-body);font-size:clamp(30px,4vw,44px);font-weight:600;line-height:1.2;color:var(--text);margin-bottom:var(--space-sm);max-width:var(--measure)}
+    .page-hero .hero-desc{font-size:17px;color:var(--muted);line-height:1.9;max-width:600px}
+
+    .catalog{padding-bottom:var(--space-xxl)}
+    .mat-entry{display:grid;grid-template-columns:110px 1fr;gap:var(--space-lg);padding:var(--space-xl) 0;border-bottom:1px solid var(--rule);align-items:start}
+    .mat-entry:first-of-type{border-top:1px solid var(--rule)}
+    .mat-num{font-family:var(--font-latin);font-size:44px;font-weight:500;font-style:italic;color:var(--accent);line-height:1}
+    .mat-kind{font-family:var(--font-ui);font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent2);margin-bottom:8px}
+    .mat-zh{font-family:var(--font-body);font-size:clamp(22px,2.6vw,30px);font-weight:600;color:var(--text);line-height:1.3;margin-bottom:6px}
+    .mat-sub{font-family:var(--font-latin);font-size:16px;font-style:italic;color:var(--muted);margin-bottom:var(--space-sm)}
+    .mat-desc{font-size:15px;color:var(--muted);line-height:1.8;max-width:640px;margin-bottom:var(--space-md)}
+    .mat-note{font-size:14px;color:var(--muted);line-height:1.8;max-width:640px;margin:-6px 0 var(--space-md);
+      padding-left:12px;border-left:2px solid var(--rule)}
+    .mat-note a{color:var(--accent);border-bottom:1px solid transparent;transition:border-color .2s}
+    .mat-note a:hover{border-bottom-color:var(--accent)}
+    .mat-meta{font-family:var(--font-ui);font-size:12px;color:var(--faint);letter-spacing:0.08em;margin-bottom:var(--space-md)}
+    .mat-links{display:flex;gap:var(--space-sm);flex-wrap:wrap}
+    .btn{font-family:var(--font-ui);font-size:14px;font-weight:500;padding:10px 20px;border-radius:999px;cursor:pointer;transition:all 0.25s ease;border:1px solid transparent;display:inline-flex;align-items:center;gap:8px}
+    .btn-primary{background:var(--accent);color:#fff}
+    .btn-primary:hover{background:var(--accent-ink);transform:translateY(-1px)}
+    .btn-ghost{background:transparent;color:var(--text);border-color:var(--border)}
+    .btn-ghost:hover{background:var(--bg);border-color:var(--accent);color:var(--accent)}
+
+    .mat-lessons{margin-top:var(--space-md);padding-top:var(--space-md);border-top:1px dashed var(--border);max-width:640px}
+    .mat-lessons-title{font-family:var(--font-ui);font-size:12px;color:var(--faint);letter-spacing:0.14em;margin-bottom:10px}
+    .mat-lesson-list{display:grid;gap:6px}
+    .mat-lesson-list a{font-family:var(--font-body);font-size:15px;color:var(--muted);display:flex;gap:10px;align-items:baseline;padding:2px 0;transition:color .2s}
+    .mat-lesson-list a:hover{color:var(--accent)}
+    .mat-lesson-list .n{font-family:var(--font-latin);font-style:italic;color:var(--accent);min-width:1.4em}
+
+    .footer{border-top:1px solid var(--rule);padding:var(--space-xl) 0 var(--space-lg);text-align:center}
+    .footer p{font-family:var(--font-ui);font-size:13px;color:var(--faint)}
+    .footer .soli{font-family:var(--font-latin);font-style:italic;color:var(--accent)}
+
+    .mobile-menu-overlay{position:fixed;inset:0;background:rgba(24,16,8,0.5);backdrop-filter:blur(3px);z-index:1000;display:flex;justify-content:flex-end;opacity:0;pointer-events:none;transition:opacity 0.25s ease}
+    .mobile-menu-overlay.show{opacity:1;pointer-events:auto}
+    .mobile-menu-card{background:var(--bg);width:280px;height:100%;box-shadow:-10px 0 40px -10px var(--shadow-deep);padding:var(--space-xl) var(--space-lg);display:flex;flex-direction:column;transform:translateX(100%);transition:transform 0.25s ease}
+    .mobile-menu-overlay.show .mobile-menu-card{transform:translateX(0)}
+    .mobile-menu-close{position:absolute;top:16px;right:16px;background:transparent;border:none;font-size:26px;color:var(--muted);cursor:pointer}
+    .mobile-menu-close:hover{color:var(--text)}
+    .mobile-menu-links{display:flex;flex-direction:column;gap:var(--space-md);margin-top:var(--space-lg)}
+    .mobile-menu-links a{font-family:var(--font-body);font-size:18px;color:var(--text);padding:8px 12px;border-radius:6px}
+    .mobile-menu-links a:hover{background:var(--surface);color:var(--accent)}
+
+    @media (max-width:768px){
+      :root{--space-xxl:64px;--space-xl:40px}
+      body{font-size:16px}
+      .nav-links{display:none}
+      .mobile-menu-btn{display:flex;align-items:center}
+      .page-hero{padding-top:var(--space-xl)}
+      .mat-entry{grid-template-columns:1fr;gap:var(--space-sm);padding:var(--space-lg) 0}
+      .mat-num{font-size:32px}
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/css/auth.css" />
+</head>
+<body>
+
+  <nav class="top-nav" aria-label="Main Navigation">
+    <div class="container nav-inner">
+      <a href="../../index.html" class="brand">
+        <span class="brand-mark">✝</span>
+        <span>有机教会<small>Organic Church</small></span>
+      </a>
+      <div style="display:flex;gap:18px;align-items:center;">
+        <div class="nav-links">
+          <a href="../index.html#book" class="nav-link">关于</a>
+          <a href="../index.html" class="nav-link">文章</a>
+          <a href="../bookshelf/" class="nav-link">著作</a>
+          <a href="#" class="nav-link current">学习材料</a>
+        </div>
+        <div id="auth-nav-container"></div>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" onclick="toggleMobileMenu(true)" aria-label="Toggle Navigation Menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="reveal in">
+        <div class="section-label">Materia Studii</div>
+        <h1>学习材料。</h1>
+        <p class="hero-desc">不是读完就算的书，而是可以照着带完的材料——个人阅读、客厅讨论、查经与操练，每一步都写好了。</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><div class="ornament"><span class="ornament-mark">✦ ✦ ✦</span></div></div>
+
+  <main class="container catalog">
+
+    <div class="mat-entry reveal">
+      <div class="mat-num">I</div>
+      <div>
+        <div class="mat-kind">阅读材料 + 客厅讨论手册</div>
+        <h2 class="mat-zh">客厅里的基督身体</h2>
+        <p class="mat-sub">写给普通信徒的家教会阅读材料与客厅讨论手册</p>
+        <p class="mat-desc">
+          没有教堂，我们还是“正规教会”吗？谁来带领、犯错了怎么办？六课，每课两半：会前八分钟的个人阅读，和一场可以照着带完的客厅讨论——破冰、读经、反思、情境演练、本周行动，连带领人小贴士都写好了。
+        </p>
+        <p class="mat-note">
+          本手册是《家教会的本体论革命》的实操版（该书学术版题为《解绑与重构》）：论证在那一本，这里讲怎么带。
+          <a href="../library/reader.html?book=oikos_church">读那本著作 →</a>
+        </p>
+        <p class="mat-meta">全六课 · 阅读材料 + 讨论手册 · 约 2.2 万字</p>
+        <div class="mat-links">
+          <a href="../library/reader.html?book=living_room_christ_body" class="btn btn-primary">在线阅读器</a>
+          <a href="../library/reader.html?book=living_room_christ_body&amp;ch=01" class="btn btn-ghost">从第一课开始</a>
+        </div>
+
+        <div class="mat-lessons">
+          <div class="mat-lessons-title">全六课 · 直接进入</div>
+          <div class="mat-lesson-list">
+            <a href="../library/reader.html?book=living_room_christ_body&amp;ch=usage"><span class="n">0</span><span>本手册使用说明</span></a>
+            <a href="../library/reader.html?book=living_room_christ_body&amp;ch=01"><span class="n">1</span><span>没有教堂，我们还是“正规教会”吗？</span></a>
+            <a href="../library/reader.html?book=living_room_christ_body&amp;ch=02"><span class="n">2</span><span>走出“听众席”：从礼拜天观众到活的门徒</span></a>
+            <a href="../library/reader.html?book=living_room_christ_body&amp;ch=03"><span class="n">3</span><span>回到第一世纪的饭桌：圣经里的教会什么样？</span></a>
+            <a href="../library/reader.html?book=living_room_christ_body&amp;ch=04"><span class="n">4</span><span>客厅里的真道与圣餐：没有讲台和按立牧师怎么办？</span></a>
+            <a href="../library/reader.html?book=living_room_christ_body&amp;ch=05"><span class="n">5</span><span>不靠章程靠生命：谁来带领？犯错了怎么办？</span></a>
+            <a href="../library/reader.html?book=living_room_christ_body&amp;ch=06"><span class="n">6</span><span>当福音遇见“团圆饭”：扎根在华人生活里的家教会</span></a>
+            <a href="../library/reader.html?book=living_room_christ_body&amp;ch=conclusion"><span class="n">·</span><span>全书结语</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <div class="container"><div class="ornament"><span class="ornament-mark">✦ ✦ ✦</span></div></div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 有机教会 · <span class="soli">Soli Deo Gloria</span> · <a href="/privacy" style="color:inherit;text-decoration:underline">隐私说明</a></p>
+    </div>
+  </footer>
+
+  <div id="mobile-menu-overlay" class="mobile-menu-overlay" onclick="toggleMobileMenu(false)">
+    <div class="mobile-menu-card" onclick="event.stopPropagation()">
+      <button class="mobile-menu-close" onclick="toggleMobileMenu(false)">&times;</button>
+      <div class="mobile-menu-links">
+        <a href="../index.html#book" onclick="toggleMobileMenu(false)">关于</a>
+        <a href="../index.html" onclick="toggleMobileMenu(false)">文章</a>
+        <a href="../bookshelf/" onclick="toggleMobileMenu(false)">著作</a>
+        <a href="#" onclick="toggleMobileMenu(false)">学习材料</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    function toggleMobileMenu(show) {
+      const el = document.getElementById('mobile-menu-overlay');
+      if (!el) return;
+      if (show === undefined) toggleMobileMenu(!el.classList.contains('show'));
+      else if (show) { el.style.display = 'flex'; el.offsetHeight; el.classList.add('show'); }
+      else { el.classList.remove('show'); setTimeout(() => { el.style.display = 'none'; }, 250); }
+    }
+  </script>
+  <script src="../assets/js/auth.js?v=1"></script>
+<script src="/organicchurch/assets/js/ev.js?v=2" defer></script>
+</body>
+</html>

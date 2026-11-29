@@ -493,3 +493,68 @@ describe('P2-4 题目指纹', () => {
     expect(flagOf(inputs(win)[0]).textContent).toBe('Question updated: this answer was written for an earlier version of the question');
   });
 });
+
+describe('manifest.backTo：目录底部返回链接', () => {
+  it('defaults to the bookshelf when the manifest has no backTo', async () => {
+    const server = makeServer();
+    const win = await openReader(server, 'book=lordship_gospel&ch=00');
+    const link = await waitFor(() => win.document.querySelector('#rdr-toc-bookshelf'));
+    expect(link.getAttribute('href')).toBe('../bookshelf/index.html');
+    expect(link.textContent).toBe('回到书籍总目录');
+  });
+
+  it('points a study material back to its own catalog', async () => {
+    const server = makeServer();
+    const win = await openReader(server, 'book=living_room_christ_body&ch=01');
+    const link = await waitFor(() => {
+      const el = win.document.querySelector('#rdr-toc-bookshelf');
+      return el && el.getAttribute('href') === '../materials/index.html' ? el : null;
+    });
+    expect(link.textContent).toBe('回到学习材料');
+  });
+});
+
+describe('无互动课件书目：右栏收起', () => {
+  it('collapses the courseware column for a book without courseware', async () => {
+    const server = makeServer();
+    const win = await openReader(server, 'book=living_room_christ_body&ch=01');
+    await waitFor(() => win.document.body.classList.contains('rdr-no-cw'));
+    expect(win.document.body.classList.contains('rdr-rcol-collapsed')).toBe(true);
+  });
+
+  it('leaves the courseware column alone for a book that has courseware', async () => {
+    const server = makeServer();
+    const win = await openChapter01(server, { auth_token: jwt('u1') });
+    await waitFor(() => win.document.querySelector('#rdr-cw-content .rdr-cw-section-title'));
+    expect(win.document.body.classList.contains('rdr-no-cw')).toBe(false);
+    expect(win.document.body.classList.contains('rdr-rcol-collapsed')).toBe(false);
+  });
+});
+
+describe('manifest.related：封面延伸阅读', () => {
+  async function coverOf(server, book) {
+    const win = await openReader(server, 'book=' + book);
+    await waitFor(() => win.document.querySelector('.rdr-cover-title'));
+    return win;
+  }
+
+  it('links the handbook to the book it is the practical companion of', async () => {
+    const win = await coverOf(makeServer(), 'living_room_christ_body');
+    const link = win.document.querySelector('.rdr-related-item');
+    expect(link.getAttribute('href')).toBe('reader.html?book=oikos_church');
+    expect(link.textContent).toContain('家教会的本体论革命');
+    expect(win.document.querySelector('.rdr-related-title').textContent).toBe('延伸阅读');
+  });
+
+  it('links the book back to the handbook', async () => {
+    const win = await coverOf(makeServer(), 'oikos_church');
+    const link = win.document.querySelector('.rdr-related-item');
+    expect(link.getAttribute('href')).toBe('reader.html?book=living_room_christ_body');
+    expect(link.textContent).toContain('客厅里的基督身体');
+  });
+
+  it('renders no related block for a book without a related list', async () => {
+    const win = await coverOf(makeServer(), 'lordship_gospel');
+    expect(win.document.querySelector('.rdr-related')).toBeNull();
+  });
+});
