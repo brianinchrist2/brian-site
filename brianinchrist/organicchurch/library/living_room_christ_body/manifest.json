@@ -9,6 +9,13 @@
     "href": "../materials/index.html",
     "label": "回到学习材料"
   },
+  "related": [
+    {
+      "href": "reader.html?book=oikos_church",
+      "label": "《家教会的本体论革命》",
+      "note": "同一主题的完整神学论证——即《解绑与重构》。这本手册每一课背后的本体论根据：Oikos、Koinonia、Oikonomia。"
+    }
+  ],
   "parts": [
     {
       "part": "使用说明",

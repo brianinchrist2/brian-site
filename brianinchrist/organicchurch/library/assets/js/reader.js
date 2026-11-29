@@ -73,6 +73,7 @@
       themeOlive: '青橄榄',
       closeToc: '关闭目录',
       bookshelf: '回到书籍总目录',
+      related: '延伸阅读',
       backTop: '回到顶部',
       divider: '调整正文与课件的分隔',
       closeCourseware: '关闭课件',
@@ -140,6 +141,7 @@
       themeOlive: 'Olive',
       closeToc: 'Close contents',
       bookshelf: 'Back to all books',
+      related: 'Further Reading',
       backTop: 'Back to top',
       divider: 'Resize text and courseware panes',
       closeCourseware: 'Close courseware',
@@ -369,6 +371,25 @@
     return manifest;
   }
 
+  /* 延伸阅读（manifest.related）：把这本书与同一主题的另一份内容连起来。
+     related: [{ href, label, note? }]，缺省则整块不渲染。href 相对 reader.html 解析，
+     指向另一本书时用 reader.html?book=<id>。 */
+  function renderRelated() {
+    var m = state.manifest;
+    var items = m && Array.isArray(m.related) ? m.related.filter(function (r) { return r && r.href; }) : [];
+    if (!items.length) return '';
+    var links = items.map(function (r) {
+      return '<a class="rdr-related-item" href="' + escapeHtml(r.href) + '">' +
+        '<span class="rdr-related-label">' + escapeHtml(r.label || r.href) + '</span>' +
+        (r.note ? '<span class="rdr-related-note">' + escapeHtml(r.note) + '</span>' : '') +
+        '</a>';
+    }).join('');
+    return '<nav class="rdr-related">' +
+      '<div class="rdr-related-title">' + escapeHtml(t('related')) + '</div>' +
+      links +
+      '</nav>';
+  }
+
   function renderCover() {
     var m = state.manifest;
     var lastUrl = localStorage.getItem('reader_last_page');
@@ -388,6 +409,7 @@
         (m.desc ? '<p class="rdr-cover-desc">' + escapeHtml(m.desc) + '</p>' : '') +
         (m.stat ? '<p class="rdr-cover-stat">' + escapeHtml(m.stat) + '</p>' : '') +
         '<a class="rdr-cover-resume"' + resumeAttr + '>' + escapeHtml(t('resume')) + '</a>' + ctaHtml +
+        renderRelated() +
         '<nav class="rdr-cover-toc">' + tocHtml + '</nav>' +
       '</div>';
     document.title = m.title || state.bookId || '';

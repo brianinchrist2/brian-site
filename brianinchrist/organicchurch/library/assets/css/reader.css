@@ -2123,3 +2123,50 @@ body.rdr-no-cw #rdr-courseware-panel,
 body.rdr-no-cw #rdr-divider-cr {
   display: none !important;
 }
+
+/* 封面页的「延伸阅读」：把一本书与同主题的另一份内容连起来 */
+.rdr-related {
+  max-width: 34em;
+  margin: 2.6em auto 0;
+  padding: 1.3em 1.6em;
+  border: 1px solid var(--rdr-rule);
+  border-radius: 10px;
+  background: var(--rdr-surface);
+  text-align: left;
+}
+
+.rdr-related-title {
+  margin-bottom: 0.7em;
+  font-family: var(--rdr-font-ui);
+  font-size: 0.8em;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: var(--rdr-faint);
+}
+
+.rdr-related-item {
+  display: block;
+  padding: 0.55em 0;
+  text-decoration: none;
+  color: var(--rdr-accent);
+  border-top: 1px solid var(--rdr-rule);
+}
+
+.rdr-related-item:first-of-type { border-top: 0; }
+
+.rdr-related-item:hover .rdr-related-label { text-decoration: underline; }
+
+.rdr-related-label {
+  display: block;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.rdr-related-note {
+  display: block;
+  margin-top: 0.15em;
+  font-family: var(--rdr-font-ui);
+  font-size: 0.85em;
+  line-height: 1.6;
+  color: var(--rdr-muted);
+}

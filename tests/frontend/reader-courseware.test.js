@@ -530,3 +530,31 @@ describe('无互动课件书目：右栏收起', () => {
     expect(win.document.body.classList.contains('rdr-rcol-collapsed')).toBe(false);
   });
 });
+
+describe('manifest.related：封面延伸阅读', () => {
+  async function coverOf(server, book) {
+    const win = await openReader(server, 'book=' + book);
+    await waitFor(() => win.document.querySelector('.rdr-cover-title'));
+    return win;
+  }
+
+  it('links the handbook to the book it is the practical companion of', async () => {
+    const win = await coverOf(makeServer(), 'living_room_christ_body');
+    const link = win.document.querySelector('.rdr-related-item');
+    expect(link.getAttribute('href')).toBe('reader.html?book=oikos_church');
+    expect(link.textContent).toContain('家教会的本体论革命');
+    expect(win.document.querySelector('.rdr-related-title').textContent).toBe('延伸阅读');
+  });
+
+  it('links the book back to the handbook', async () => {
+    const win = await coverOf(makeServer(), 'oikos_church');
+    const link = win.document.querySelector('.rdr-related-item');
+    expect(link.getAttribute('href')).toBe('reader.html?book=living_room_christ_body');
+    expect(link.textContent).toContain('客厅里的基督身体');
+  });
+
+  it('renders no related block for a book without a related list', async () => {
+    const win = await coverOf(makeServer(), 'lordship_gospel');
+    expect(win.document.querySelector('.rdr-related')).toBeNull();
+  });
+});
