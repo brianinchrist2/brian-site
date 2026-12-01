@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAF6EC">
+<title>Markdown 本地阅读器</title>
+
+<!-- Theme pre-apply: must run before CSS paint to avoid theme flash -->
+<!-- 与 reader.html 保持完全一致，复用 _headers 中的 sha256 CSP 放行 -->
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('reader_theme');
+    var m = localStorage.getItem('reader_measure');
+    var f = localStorage.getItem('reader_font');
+    var d = document.documentElement;
+    d.dataset.theme = (t === 'sepia' || t === 'dark' || t === 'olive') ? t : 'light';
+    var msr = (m === 'narrow') ? 30 : (m === 'standard') ? 38 : (m === 'wide') ? 48 : parseInt(m, 10);
+    if (!(msr >= 26 && msr <= 76)) { msr = 38; }
+    d.style.setProperty('--rdr-measure', msr + 'em');
+    var size = parseInt(f, 10);
+    if (!(size >= 14 && size <= 28)) { size = 18; }
+    d.style.setProperty('--rdr-font-size', size + 'px');
+  } catch (e) { /* localStorage unavailable: keep defaults */ }
+})();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/reader.css?v=12">
+<style>
+  /* 隐藏右栏与分隔条，正文吃满宽度 */
+  #rdr-divider-cr,
+  #rdr-courseware-panel {
+    display: none !important;
+  }
+
+  /* 空白上传区样式 */
+  .mdr-dropzone {
+    max-width: var(--rdr-measure, 38em);
+    margin: 12vh auto 0;
+    padding: 48px 32px;
+    border: 2px dashed var(--rdr-border, rgba(138, 53, 23, 0.25));
+    border-radius: 12px;
+    text-align: center;
+    background: var(--rdr-surface, rgba(255, 255, 255, 0.45));
+    transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+    cursor: pointer;
+  }
+  .mdr-dropzone.is-dragover {
+    border-color: var(--rdr-accent, #8A3517);
+    background: rgba(138, 53, 23, 0.06);
+    transform: scale(1.01);
+  }
+  .mdr-dropzone-icon {
+    color: var(--rdr-accent, #8A3517);
+    margin-bottom: 16px;
+    opacity: 0.85;
+  }
+  .mdr-dropzone-title {
+    font-size: 1.25em;
+    font-weight: 600;
+    margin: 0 0 8px;
+    color: var(--rdr-fg);
+  }
+  .mdr-dropzone-desc {
+    font-size: 0.9em;
+    color: var(--rdr-faint);
+    margin: 0 0 24px;
+    line-height: 1.6;
+  }
+  .mdr-upload-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 22px;
+    border-radius: 8px;
+    border: 1px solid var(--rdr-accent, #8A3517);
+    background: var(--rdr-accent, #8A3517);
+    color: #fff;
+    font-size: 0.92em;
+    font-weight: 500;
+    cursor: pointer;
+    transition: opacity 0.15s ease;
+  }
+  .mdr-upload-btn:hover {
+    opacity: 0.9;
+  }
+  .mdr-top-upload {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 6px;
+    border: 1px solid var(--rdr-border, rgba(0, 0, 0, 0.15));
+    background: transparent;
+    color: var(--rdr-fg);
+    font-size: 0.85em;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+  }
+  .mdr-top-upload:hover {
+    border-color: var(--rdr-accent, #8A3517);
+    color: var(--rdr-accent, #8A3517);
+  }
+  #rdr-toc .mdr-toc-h2 {
+    padding-left: 20px;
+    font-size: 0.92em;
+  }
+  #rdr-toc .mdr-toc-h3 {
+    padding-left: 32px;
+    font-size: 0.86em;
+    color: var(--rdr-faint);
+  }
+</style>
+</head>
+<body>
+
+  <!-- Reading progress -->
+  <div id="rdr-progress" role="progressbar" aria-label="阅读进度" aria-valuemin="0" aria-valuemax="100"></div>
+
+  <!-- Top bar -->
+  <header id="rdr-topbar">
+    <button id="rdr-menu" type="button" aria-label="目录" aria-expanded="true" aria-controls="rdr-sidebar">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+
+    <span id="rdr-title" aria-live="polite">Markdown 本地阅读器</span>
+
+    <nav id="rdr-topnav" aria-label="工具栏">
+      <button id="mdr-reupload-btn" class="mdr-top-upload" type="button" aria-label="打开 Markdown 文件">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+        <span>打开 MD</span>
+      </button>
+      <button id="rdr-settings-btn" type="button" aria-label="阅读设置" aria-expanded="false" aria-controls="rdr-settings">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Settings popover -->
+  <aside id="rdr-settings" aria-label="阅读设置" aria-hidden="true">
+    <div class="rdr-setting-row">
+      <span class="rdr-setting-label">字号</span>
+      <div class="rdr-setting-group">
+        <button id="rdr-font-minus" type="button" aria-label="减小字号">A−</button>
+        <span id="rdr-font-label">18</span>
+        <button id="rdr-font-plus" type="button" aria-label="增大字号">A+</button>
+      </div>
+    </div>
+    <div class="rdr-setting-row">
+      <span class="rdr-setting-label">行宽</span>
+      <div class="rdr-setting-group">
+        <button id="rdr-measure-minus" type="button" aria-label="减小行宽">−</button>
+        <span id="rdr-measure-label">38em</span>
+        <button id="rdr-measure-plus" type="button" aria-label="增大行宽">+</button>
+      </div>
+    </div>
+    <div class="rdr-setting-row">
+      <span class="rdr-setting-label">主题</span>
+      <div class="rdr-seg" role="group" aria-label="主题">
+        <button type="button" data-theme="light" class="active">浅色</button>
+        <button type="button" data-theme="sepia">羊皮</button>
+        <button type="button" data-theme="dark">深色</button>
+        <button type="button" data-theme="olive">青橄榄</button>
+      </div>
+    </div>
+  </aside>
+
+  <div id="rdr-layout">
+    <div id="rdr-scrim" hidden></div>
+
+    <!-- Left column: table of contents -->
+    <aside id="rdr-sidebar" class="rdr-col rdr-col-left" aria-label="目录">
+      <button class="rdr-drawer-close" type="button" aria-label="关闭目录">×</button>
+      <div class="rdr-col-header">
+        <span class="rdr-col-title">文档大纲</span>
+      </div>
+      <div id="rdr-toc-scroll" class="rdr-col-body">
+        <ul id="rdr-toc"></ul>
+      </div>
+      <a id="rdr-toc-bookshelf" href="../bookshelf/index.html">回到书籍总目录</a>
+    </aside>
+
+    <!-- Center column: reading pane -->
+    <main id="rdr-main" class="rdr-col rdr-col-center" tabindex="-1">
+      <div id="rdr-content" class="rdr-col-body">
+        <div id="mdr-dropzone" class="mdr-dropzone" role="button" tabindex="0" aria-label="选择或拖拽 Markdown 文件">
+          <div class="mdr-dropzone-icon">
+            <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="12" y1="18" x2="12" y2="12"/>
+              <polyline points="9 15 12 12 15 15"/>
+            </svg>
+          </div>
+          <h2 class="mdr-dropzone-title">上传 Markdown 文件即可阅读</h2>
+          <p class="mdr-dropzone-desc">支持将 <code>.md</code> / <code>.markdown</code> / <code>.txt</code> 文件拖拽到此处，或点击下方按钮选择文件。<br>文件仅在本地浏览器解析，不会上传至任何服务器。</p>
+          <button id="mdr-choose-btn" class="mdr-upload-btn" type="button">选择 Markdown 文件</button>
+        </div>
+      </div>
+
+      <button id="rdr-back-top" type="button" aria-label="回到顶部">↑</button>
+    </main>
+  </div>
+
+  <input id="mdr-file-input" type="file" accept=".md,.markdown,.txt,text/markdown,text/plain" hidden>
+
+  <script src="assets/js/marked.min.js"></script>
+  <script src="assets/js/purify.min.js"></script>
+  <script src="assets/js/md-reader.js"></script>
+</body>
+</html>
